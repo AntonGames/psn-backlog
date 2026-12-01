@@ -1,5 +1,68 @@
 [
  {
+  "npCommunicationId": "NPWR12583_00",
+  "name": "F1™ 2017",
+  "platform": "PS4",
+  "npServiceName": "trophy",
+  "progress": 97,
+  "defined": {
+   "bronze": 38,
+   "silver": 10,
+   "gold": 2,
+   "platinum": 1
+  },
+  "earned": {
+   "bronze": 38,
+   "silver": 9,
+   "gold": 2,
+   "platinum": 0
+  },
+  "lastUpdated": "2026-12-01T21:37:34Z",
+  "icon": "https://image.api.playstation.com/trophy/np/NPWR12583_00_00FF422ACFCC616B82A09632A0F4D31B4730DFCAF0/075DB9B25971282FBC85ACCD37BC94B16A8C8856.PNG"
+ },
+ {
+  "npCommunicationId": "NPWR01796_00",
+  "name": "ULTIMATE MARVEL VS. CAPCOM 3",
+  "platform": "PS3",
+  "npServiceName": "trophy",
+  "progress": 59,
+  "defined": {
+   "bronze": 33,
+   "silver": 11,
+   "gold": 2,
+   "platinum": 1
+  },
+  "earned": {
+   "bronze": 22,
+   "silver": 9,
+   "gold": 0,
+   "platinum": 0
+  },
+  "lastUpdated": "2026-12-01T10:44:57Z",
+  "icon": "https://image.api.playstation.com/trophy/np/NPWR01796_00_0043EC2C09755885A570C0FCBE710BE2716CD21AE1/D1B1E0BCBABF7F4DD9496962FF5C0D7A63467773.PNG"
+ },
+ {
+  "npCommunicationId": "NPWR10646_00",
+  "name": "ULTIMATE MARVEL VS. CAPCOM® 3",
+  "platform": "PS4",
+  "npServiceName": "trophy",
+  "progress": 47,
+  "defined": {
+   "bronze": 33,
+   "silver": 11,
+   "gold": 2,
+   "platinum": 1
+  },
+  "earned": {
+   "bronze": 24,
+   "silver": 4,
+   "gold": 0,
+   "platinum": 0
+  },
+  "lastUpdated": "2026-12-01T10:34:44Z",
+  "icon": "https://image.api.playstation.com/trophy/np/NPWR10646_00_00F8C86729D6D61068C1DB7C48E2E6D3B9BAEA0FD5/18CD6CF85AFB67A0C0219D25DD5D50490998D4A2.PNG"
+ },
+ {
   "npCommunicationId": "NPWR13993_00",
   "name": "Kingdom Come: Deliverance",
   "platform": "PS4",
@@ -21,48 +84,6 @@
   "icon": "https://image.api.playstation.com/trophy/np/NPWR13993_00_00695E1B2A81C8D8739EE6201E5BB03D090093A3F6/472BD30AD8B8A81D2CE4A79D1D01C4264C36EC06.PNG"
  },
  {
-  "npCommunicationId": "NPWR10646_00",
-  "name": "ULTIMATE MARVEL VS. CAPCOM® 3",
-  "platform": "PS4",
-  "npServiceName": "trophy",
-  "progress": 43,
-  "defined": {
-   "bronze": 33,
-   "silver": 11,
-   "gold": 2,
-   "platinum": 1
-  },
-  "earned": {
-   "bronze": 21,
-   "silver": 4,
-   "gold": 0,
-   "platinum": 0
-  },
-  "lastUpdated": "2026-12-01T05:31:03Z",
-  "icon": "https://image.api.playstation.com/trophy/np/NPWR10646_00_00F8C86729D6D61068C1DB7C48E2E6D3B9BAEA0FD5/18CD6CF85AFB67A0C0219D25DD5D50490998D4A2.PNG"
- },
- {
-  "npCommunicationId": "NPWR01796_00",
-  "name": "ULTIMATE MARVEL VS. CAPCOM 3",
-  "platform": "PS3",
-  "npServiceName": "trophy",
-  "progress": 50,
-  "defined": {
-   "bronze": 33,
-   "silver": 11,
-   "gold": 2,
-   "platinum": 1
-  },
-  "earned": {
-   "bronze": 20,
-   "silver": 7,
-   "gold": 0,
-   "platinum": 0
-  },
-  "lastUpdated": "2026-11-30T20:10:53Z",
-  "icon": "https://image.api.playstation.com/trophy/np/NPWR01796_00_0043EC2C09755885A570C0FCBE710BE2716CD21AE1/D1B1E0BCBABF7F4DD9496962FF5C0D7A63467773.PNG"
- },
- {
   "npCommunicationId": "NPWR21085_00",
   "name": "Grand Theft Auto VI",
   "platform": "PS5",
@@ -82,27 +103,6 @@
   },
   "lastUpdated": "2026-11-29T14:48:56Z",
   "icon": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR21085_00/a71143e7-a67a-434e-b61d-38653cf9608f.png"
- },
- {
-  "npCommunicationId": "NPWR12583_00",
-  "name": "F1™ 2017",
-  "platform": "PS4",
-  "npServiceName": "trophy",
-  "progress": 95,
-  "defined": {
-   "bronze": 38,
-   "silver": 10,
-   "gold": 2,
-   "platinum": 1
-  },
-  "earned": {
-   "bronze": 37,
-   "silver": 9,
-   "gold": 2,
-   "platinum": 0
-  },
-  "lastUpdated": "2026-11-27T06:17:18Z",
-  "icon": "https://image.api.playstation.com/trophy/np/NPWR12583_00_00FF422ACFCC616B82A09632A0F4D31B4730DFCAF0/075DB9B25971282FBC85ACCD37BC94B16A8C8856.PNG"
  },
  {
   "npCommunicationId": "NPWR08934_00",

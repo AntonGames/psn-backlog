@@ -387,8 +387,8 @@
    "detail": "Surpass the rank of Fighter.",
    "group": "default",
    "hidden": false,
-   "earned": false,
-   "earnedAt": null,
+   "earned": true,
+   "earnedAt": "2026-12-01T05:41:32Z",
    "rarity": 5.6
   },
   {
@@ -398,8 +398,8 @@
    "detail": "Surpass the 6th rank of any class.",
    "group": "default",
    "hidden": false,
-   "earned": false,
-   "earnedAt": null,
+   "earned": true,
+   "earnedAt": "2026-12-01T07:48:32Z",
    "rarity": 1.7
   },
   {
@@ -420,8 +420,8 @@
    "detail": "Win 50 battles in Ranked Match.",
    "group": "default",
    "hidden": false,
-   "earned": false,
-   "earnedAt": null,
+   "earned": true,
+   "earnedAt": "2026-12-01T06:50:54Z",
    "rarity": 3.2
   },
   {
@@ -431,8 +431,8 @@
    "detail": "Win 100 battles in Ranked Match.",
    "group": "default",
    "hidden": false,
-   "earned": false,
-   "earnedAt": null,
+   "earned": true,
+   "earnedAt": "2026-12-01T08:13:18Z",
    "rarity": 2.4
   },
   {

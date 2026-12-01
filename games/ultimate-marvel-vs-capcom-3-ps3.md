@@ -2,12 +2,12 @@
 
 <img src="https://image.api.playstation.com/trophy/np/NPWR01796_00_0043EC2C09755885A570C0FCBE710BE2716CD21AE1/D1B1E0BCBABF7F4DD9496962FF5C0D7A63467773.PNG" height="96" alt="">
 
-**Прогресс:** 27/47 (50%) `█████░░░░░` · **Платина:** ❌
+**Прогресс:** 31/47 (59%) `██████░░░░` · **Платина:** ❌
 
 | Параметр | Значение |
 |---|---|
-| Осталось (оценка) | **~28 ч** (разброс 35–75 ч) |
-| Из них офлайн / онлайн | 17 ч / 11 ч |
+| Осталось (оценка) | **~21 ч** (разброс 35–75 ч) |
+| Из них офлайн / онлайн | 17 ч / 4 ч |
 | Время на 100% по гайду | 60-70 ч |
 | Сложность по гайду | 8/10 (PlatPrices lists 10/10) |
 | Онлайн-сервера | 🟢 работают Проверено 01.12.2026: новых анонсов закрытия нет (также 23.11, 16.11 и 11.11). Ранее (09.11.2026): На PS3 ранкед до сих пор работает: платины (нужны 100 побед в Ranked Match и 30 часов онлайна) получали 01.05.2025, 17.09.2025 и 30.04.2026 (Stratege). Capcom закрытие не объявляла, но игроков почти нет, нужен партнёр для буста. |
@@ -21,7 +21,7 @@
 
 ## Невыбитые трофеи
 
-### Основная игра — 27/47
+### Основная игра — 31/47
 
 | | Трофей | Описание | Категория | ~ч | Редкость | Заметка |
 |---|---|---|---|---|---|---|
@@ -40,10 +40,6 @@
 | 🥉 | Big Bang Theory | Perform 30 Hyper Combo Finishes. (Arcade/online only) | офлайн |  | 18.3% | Arcade/online-only stat: do it in offline Arcade runs |
 | 🥉 | Hard Corps | Perform 30 Crossover Combination Finishes. (Arcade/online only) | офлайн | 0.5 | 5% | Arcade/online-only stat: do it in offline Arcade runs |
 | 🥈 | Rivals Welcome | Play in Online Mode for over 30 hours. | 🌐 онлайн | 4 | 2.4% | [MP] 30h online mode time (300 matches already done); ranked boosting + lobby idling |
-| 🥉 | Crazy Good | Surpass the rank of Fighter. | 🌐 онлайн |  | 5.6% | [MP] Ranked rank |
-| 🥈 | Mega Good | Surpass the 6th rank of any class. | 🌐 онлайн | 1 | 1.7% | [MP] Surpass 6th rank of a class |
-| 🥉 | Slam Master | Win 50 battles in Ranked Match. | 🌐 онлайн |  | 3.2% | [MP] |
-| 🥈 | Fighting Machine | Win 100 battles in Ranked Match. | 🌐 онлайн | 6 | 2.4% | [MP] 100 Ranked wins; win-trade with partner |
 | 🥇 | Comic Collector | Unlock all items in the Gallery. | офлайн | 1 | 3% | All Gallery items |
 
 ---

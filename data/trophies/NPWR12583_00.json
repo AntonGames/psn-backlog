@@ -101,8 +101,8 @@
    "detail": "Apply all vehicle upgrades from one department",
    "group": "default",
    "hidden": false,
-   "earned": false,
-   "earnedAt": null,
+   "earned": true,
+   "earnedAt": "2026-12-01T21:37:30Z",
    "rarity": 1.1
   },
   {

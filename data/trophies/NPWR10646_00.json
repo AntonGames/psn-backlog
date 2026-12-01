@@ -46,8 +46,8 @@
    "detail": "Beat Arcade mode without using any continues.",
    "group": "default",
    "hidden": false,
-   "earned": false,
-   "earnedAt": null,
+   "earned": true,
+   "earnedAt": "2026-12-01T10:24:24Z",
    "rarity": 15.1
   },
   {
@@ -211,8 +211,8 @@
    "detail": "Use X-Factor 50 times. (Arcade/Online only)",
    "group": "default",
    "hidden": false,
-   "earned": false,
-   "earnedAt": null,
+   "earned": true,
+   "earnedAt": "2026-12-01T08:14:58Z",
    "rarity": 8.8
   },
   {
@@ -244,8 +244,8 @@
    "detail": "Perform 30 Hyper Combo Finishes. (Arcade/online only)",
    "group": "default",
    "hidden": false,
-   "earned": false,
-   "earnedAt": null,
+   "earned": true,
+   "earnedAt": "2026-12-01T06:45:07Z",
    "rarity": 6.8
   },
   {
