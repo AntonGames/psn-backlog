@@ -1,8 +1,8 @@
 # 🌐 Невыбитый онлайн
 
-Только трофеи, которые **ещё не получены** (данные PSN от 2026-11-29) и требуют онлайна: другие игроки, онлайн-режимы, кооп, онлайн-рейтинг или таблицы рекордов. Уже выбитый онлайн сюда не попадает. Трофеи, онлайн которых закрыт, вынесены в [⛔ Недоступно](UNOBTAINABLE.md#сервера-закрыты).
+Только трофеи, которые **ещё не получены** (данные PSN от 2026-12-01) и требуют онлайна: другие игроки, онлайн-режимы, кооп, онлайн-рейтинг или таблицы рекордов. Уже выбитый онлайн сюда не попадает. Трофеи, онлайн которых закрыт, вынесены в [⛔ Недоступно](UNOBTAINABLE.md#сервера-закрыты).
 
-**Итого:** 143 трофея в 16 играх, ~241 ч.
+**Итого:** 140 трофеев в 16 играх, ~240 ч.
 
 | Игра | Платформа | Не выбито онлайн | ~ч | Сервера |
 |---|---|---|---:|---|
@@ -16,7 +16,7 @@
 | [Journey](games/journey-ps4.md) | PS4 | **3**: Crossing, Companion, Wonder | 2.5 | 🟢 работают |
 | [Uncharted 4: A Thief’s End](games/uncharted-4-a-thiefs-end-ps4.md) | PS4 | **1**: Trials by Fire | 3 | 🟢 работают |
 | [NARUTO SHIPPUDEN: Ultimate Ninja STORM 2](games/naruto-shippuden-ultimate-ninja-storm-2-ps4.md) | PS4 | **1**: Which name shall I use? | 3.6 | 🟢 работают |
-| [ULTIMATE MARVEL VS. CAPCOM 3](games/ultimate-marvel-vs-capcom-3-ps3.md) | PS3 | **8**: Rivals Welcome, Incredible, Crazy Good, Mega Good, Hotshot, Slam Master и ещё 2 | 11 | 🟢 работают |
+| [ULTIMATE MARVEL VS. CAPCOM 3](games/ultimate-marvel-vs-capcom-3-ps3.md) | PS3 | **5**: Rivals Welcome, Crazy Good, Mega Good, Slam Master, Fighting Machine | 11 | 🟢 работают |
 | [ULTIMATE MARVEL VS. CAPCOM 3](games/ultimate-marvel-vs-capcom-3-ps4.md) | PS4 | **8**: Seductive Embrace, Rivals Welcome, Hellbent, Dreaded Opponent, Forged From Steel, Mega Good и ещё 2 | 21 | 🟢 работают |
 | [The Last of Us Remastered](games/the-last-of-us-remastered-ps4.md) | PS4 | **17**: Knowing the Basics, Populace, Firefly, Hunter, Wharf, Capitol и ещё 11 | 39 | 🟢 работают |
 | [Need for Speed](games/need-for-speed-ps4.md) | PS4 | **44**: Platinum Trophy, Early Days, Getting Noticed, Can I Get Your Autograph?, Guidance From Amy, RWB и ещё 38 | 42 | 🟢 работают |
@@ -127,20 +127,17 @@
 
 [Страница игры →](games/naruto-shippuden-ultimate-ninja-storm-2-ps4.md)
 
-## ULTIMATE MARVEL VS. CAPCOM 3 · PS3 — 8 трофеев
+## ULTIMATE MARVEL VS. CAPCOM 3 · PS3 — 5 трофеев
 
 Сервера: 🟢 работают Проверено 01.12.2026: новых анонсов закрытия нет (также 23.11, 16.11 и 11.11). Ранее (09.11.2026): На PS3 ранкед до сих пор работает: платины (нужны 100 побед в Ranked Match и 30 часов онлайна) получали 01.05.2025, 17.09.2025 и 30.04.2026 (Stratege). Capcom закрытие не объявляла, но игроков почти нет, нужен партнёр для буста. ([источник](https://www.stratege.ru/ps3/games/ultimate_marvel_vs_capcom_3/trophies))
 
 | | Трофей | Описание | Вид | ~ч |
 |---|---|---|---|---:|
 | 🥈 | Rivals Welcome | Play in Online Mode for over 30 hours. | MP | 4 |
-| 🥉 | Incredible | Win without calling your partners or switching out in an online match. | MP | 0.3 |
 | 🥉 | Crazy Good | Surpass the rank of Fighter. | MP |  |
 | 🥈 | Mega Good | Surpass the 6th rank of any class. | MP | 1 |
-| 🥉 | Hotshot | Win 10 battles in Ranked Match. | MP |  |
 | 🥉 | Slam Master | Win 50 battles in Ranked Match. | MP |  |
 | 🥈 | Fighting Machine | Win 100 battles in Ranked Match. | MP | 6 |
-| 🥉 | Noble Effort | Get a 5-game win streak in Ranked Match. | MP |  |
 
 [Страница игры →](games/ultimate-marvel-vs-capcom-3-ps3.md)
 

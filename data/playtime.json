@@ -1,17 +1,24 @@
 [
  {
+  "titleId": "CUSA04543_00",
+  "name": "Ultimate Marvel vs. Capcom 3",
+  "category": "ps4_game",
+  "playDuration": "PT44H43M16S",
+  "lastPlayed": "2026-11-30T19:29:52.730000Z"
+ },
+ {
   "titleId": "CUSA07557_00",
   "name": "F1™ 2017",
   "category": "ps4_game",
-  "playDuration": "PT44H57M1S",
-  "lastPlayed": "2026-11-29T12:39:27.970000Z"
+  "playDuration": "PT50H45M13S",
+  "lastPlayed": "2026-11-30T19:01:29.780000Z"
  },
  {
   "titleId": "PPSA01547_00",
   "name": "Grand Theft Auto VI",
   "category": "ps5_native_game",
-  "playDuration": "PT49H26M54S",
-  "lastPlayed": "2026-11-29T12:05:22.370000Z"
+  "playDuration": "PT52H18M26S",
+  "lastPlayed": "2026-11-29T14:58:11.110000Z"
  },
  {
   "titleId": "CUSA14909_00",
@@ -978,13 +985,6 @@
   "category": "ps4_game",
   "playDuration": "PT107H40M32S",
   "lastPlayed": "2023-01-22T20:35:04.290000Z"
- },
- {
-  "titleId": "CUSA04543_00",
-  "name": "Ultimate Marvel vs. Capcom 3",
-  "category": "ps4_game",
-  "playDuration": "PT44H32M48S",
-  "lastPlayed": "2023-01-22T20:23:44.580000Z"
  },
  {
   "titleId": "CUSA23978_00",

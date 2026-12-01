@@ -48,7 +48,7 @@
    "hidden": false,
    "earned": false,
    "earnedAt": null,
-   "rarity": 15.2
+   "rarity": 15.1
   },
   {
    "id": 4,
@@ -79,8 +79,8 @@
    "detail": "Clear 120 missions in Mission mode.",
    "group": "default",
    "hidden": false,
-   "earned": false,
-   "earnedAt": null,
+   "earned": true,
+   "earnedAt": "2026-11-30T21:39:49Z",
    "rarity": 1.5
   },
   {
@@ -90,8 +90,8 @@
    "detail": "Clear 240 missions in Mission mode.",
    "group": "default",
    "hidden": false,
-   "earned": false,
-   "earnedAt": null,
+   "earned": true,
+   "earnedAt": "2026-11-30T22:40:59Z",
    "rarity": 0.7
   },
   {
@@ -101,8 +101,8 @@
    "detail": "Clear 480 missions in Mission mode.",
    "group": "default",
    "hidden": false,
-   "earned": false,
-   "earnedAt": null,
+   "earned": true,
+   "earnedAt": "2026-12-01T05:31:01Z",
    "rarity": 0.1
   },
   {
@@ -114,7 +114,7 @@
    "hidden": false,
    "earned": true,
    "earnedAt": "2017-12-30T19:45:52Z",
-   "rarity": 57.3
+   "rarity": 57.2
   },
   {
    "id": 10,
@@ -266,8 +266,8 @@
    "detail": "Play in Offline Mode for over 5 hours.",
    "group": "default",
    "hidden": false,
-   "earned": false,
-   "earnedAt": null,
+   "earned": true,
+   "earnedAt": "2026-12-01T02:27:22Z",
    "rarity": 7.9
   },
   {
