@@ -1,5 +1,12 @@
 [
   {
+    "date": "2026-12-01",
+    "title": "PSN: токен PSN_NPSSO не работает — синк стоит",
+    "details": "С 30.11.2026 Update backlog падает: Sony не принимает NPSSO. Войти на playstation.com под Anton_games337 → https://ca.account.sony.com/api/v1/ssocookie → скопировать значение npsso → GitHub → Settings → Secrets and variables → Actions → PSN_NPSSO → Update → запустить Update backlog вручную. После замены сдвинуть дедлайн продления (2027-01-05) на ~60 дней от новой даты.",
+    "url": "https://github.com/AntonGames/psn-backlog/settings/secrets/actions",
+    "added": "2026-12-01"
+  },
+  {
     "date": "2027-01-05",
     "title": "PSN: продлить токен PSN_NPSSO",
     "details": "Токен NPSSO живёт ~60 дней (взят 9–11 ноября 2026). Новый: playstation.com → https://ca.account.sony.com/api/v1/ssocookie → GitHub → Settings → Secrets and variables → Actions → PSN_NPSSO → Update. После замены сдвиньте эту дату в data/deadlines.json.",

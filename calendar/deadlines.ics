@@ -8,6 +8,42 @@ X-WR-TIMEZONE:Europe/Vilnius
 X-WR-CALDESC:Закрытие серверов · делистинг · д
  ругие сроки из трекера psn-backlog
 BEGIN:VEVENT
+UID:2026-12-01-psn-psn-npsso@psn-backlog
+DTSTAMP:20261201T000000Z
+DTSTART;VALUE=DATE:20261201
+DTEND;VALUE=DATE:20261202
+SUMMARY:PSN: токен PSN_NPSSO не работает — синк ст
+ оит
+DESCRIPTION:С 30.11.2026 Update backlog падает: Sony не прин
+ имает NPSSO. Войти на playstation.com под Anton_games337 
+ → https://ca.account.sony.com/api/v1/ssocookie → скопироват
+ ь значение npsso → GitHub → Settings → Secrets and variabl
+ es → Actions → PSN_NPSSO → Update → запустить Update bac
+ klog вручную. После замены сдвинуть дедла
+ йн продления (2027-01-05) на ~60 дней от новой д
+ аты. https://github.com/AntonGames/psn-backlog/settings/secrets/action
+ s
+URL:https://github.com/AntonGames/psn-backlog/settings/secrets/actions
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:PSN: токен PSN_NPSSO не работает — синк 
+ стоит
+TRIGGER:-P30D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:PSN: токен PSN_NPSSO не работает — синк 
+ стоит
+TRIGGER:-P7D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:PSN: токен PSN_NPSSO не работает — синк 
+ стоит
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:2027-01-05-psn-psn-npsso@psn-backlog
 DTSTAMP:20261111T000000Z
 DTSTART;VALUE=DATE:20270105
