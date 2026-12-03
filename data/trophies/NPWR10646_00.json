@@ -24,8 +24,8 @@
    "detail": "View all endings in Arcade mode.",
    "group": "default",
    "hidden": false,
-   "earned": false,
-   "earnedAt": null,
+   "earned": true,
+   "earnedAt": "2026-12-01T21:31:06Z",
    "rarity": 0.6
   },
   {
@@ -35,8 +35,8 @@
    "detail": "Beat Arcade mode on the hardest difficulty.",
    "group": "default",
    "hidden": false,
-   "earned": false,
-   "earnedAt": null,
+   "earned": true,
+   "earnedAt": "2026-12-02T10:30:51Z",
    "rarity": 1.8
   },
   {
@@ -57,8 +57,8 @@
    "detail": "Earn 400,000 points in Arcade mode.",
    "group": "default",
    "hidden": false,
-   "earned": false,
-   "earnedAt": null,
+   "earned": true,
+   "earnedAt": "2026-12-02T09:34:46Z",
    "rarity": 0.2
   },
   {
@@ -68,8 +68,8 @@
    "detail": "Earn 500,000 points in Arcade mode.",
    "group": "default",
    "hidden": false,
-   "earned": false,
-   "earnedAt": null,
+   "earned": true,
+   "earnedAt": "2026-12-02T20:30:25Z",
    "rarity": 0.1
   },
   {
@@ -134,8 +134,8 @@
    "detail": "Use 1,000 Hyper Combo Gauge bars. (Arcade/online only)",
    "group": "default",
    "hidden": false,
-   "earned": false,
-   "earnedAt": null,
+   "earned": true,
+   "earnedAt": "2026-12-01T16:35:20Z",
    "rarity": 3.8
   },
   {
@@ -200,8 +200,8 @@
    "detail": "Perform 50 Crossover Counters. (Arcade/Online only)",
    "group": "default",
    "hidden": false,
-   "earned": false,
-   "earnedAt": null,
+   "earned": true,
+   "earnedAt": "2026-12-02T01:06:29Z",
    "rarity": 0.2
   },
   {
@@ -233,8 +233,8 @@
    "detail": "Land 30 Team Aerial Counters. (Arcade/Online only)",
    "group": "default",
    "hidden": false,
-   "earned": false,
-   "earnedAt": null,
+   "earned": true,
+   "earnedAt": "2026-12-02T21:18:23Z",
    "rarity": 0.9
   },
   {
@@ -255,8 +255,8 @@
    "detail": "Perform 30 Crossover Combination Finishes. (Arcade/online only)",
    "group": "default",
    "hidden": false,
-   "earned": false,
-   "earnedAt": null,
+   "earned": true,
+   "earnedAt": "2026-12-01T11:28:22Z",
    "rarity": 1.3
   },
   {
@@ -288,8 +288,8 @@
    "detail": "Play in Online Mode for over 5 hours.",
    "group": "default",
    "hidden": false,
-   "earned": false,
-   "earnedAt": null,
+   "earned": true,
+   "earnedAt": "2026-12-03T02:57:45Z",
    "rarity": 1.6
   },
   {
@@ -321,8 +321,8 @@
    "detail": "Participate in 100 matches online.",
    "group": "default",
    "hidden": false,
-   "earned": false,
-   "earnedAt": null,
+   "earned": true,
+   "earnedAt": "2026-12-02T21:29:47Z",
    "rarity": 2.1
   },
   {
@@ -332,8 +332,8 @@
    "detail": "Participate in 200 matches online.",
    "group": "default",
    "hidden": false,
-   "earned": false,
-   "earnedAt": null,
+   "earned": true,
+   "earnedAt": "2026-12-03T02:25:33Z",
    "rarity": 1.2
   },
   {
@@ -398,8 +398,8 @@
    "detail": "Surpass the 6th rank of any class.",
    "group": "default",
    "hidden": false,
-   "earned": false,
-   "earnedAt": null,
+   "earned": true,
+   "earnedAt": "2026-12-02T21:39:33Z",
    "rarity": 0.2
   },
   {
@@ -431,8 +431,8 @@
    "detail": "Win 100 battles in Ranked Match.",
    "group": "default",
    "hidden": false,
-   "earned": false,
-   "earnedAt": null,
+   "earned": true,
+   "earnedAt": "2026-12-02T22:29:16Z",
    "rarity": 0.3
   },
   {
@@ -497,8 +497,8 @@
    "detail": "Earn 100,000 Player Points (PP).",
    "group": "default",
    "hidden": false,
-   "earned": false,
-   "earnedAt": null,
+   "earned": true,
+   "earnedAt": "2026-12-01T14:33:32Z",
    "rarity": 3.7
   },
   {
@@ -508,8 +508,8 @@
    "detail": "Unlock all items in the Gallery.",
    "group": "default",
    "hidden": false,
-   "earned": false,
-   "earnedAt": null,
+   "earned": true,
+   "earnedAt": "2026-12-01T21:32:26Z",
    "rarity": 0.6
   },
   {

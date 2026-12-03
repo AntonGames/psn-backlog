@@ -2,7 +2,7 @@
 
 <img src="https://image.api.playstation.com/trophy/np/NPWR07329_00_006694C3537CED0546995BE4DDD7AE9252860918B2/13C671601661D6D9567DF77A4CCB70BDA153A4BD.PNG" height="96" alt="">
 
-**Прогресс:** 8/45 (14%) `█░░░░░░░░░` · **Платина:** ❌
+**Прогресс:** 9/45 (15%) `██░░░░░░░░` · **Платина:** ❌
 
 | Параметр | Значение |
 |---|---|
@@ -21,7 +21,7 @@
 
 ## Невыбитые трофеи
 
-### Основная игра — 8/45
+### Основная игра — 9/45
 
 | | Трофей | Описание | Категория | ~ч | Редкость | Заметка |
 |---|---|---|---|---|---|---|
@@ -54,7 +54,6 @@
 | 🥉 | Emergency Stop | Braked to a standstill from 100-0 km/h within 2 secs | офлайн | 0.1 | 26.7% |  |
 | 🥉 | No Roads Needed | Got all four wheels in the air for more than 0.88 secs | офлайн | 0.2 | 31.9% |  |
 | 🥉 | Do You Smell Somethin'? | Made your brakes reach a temperature of 1000° C | офлайн | 0.2 | 35.4% |  |
-| 🥉 | On Your Left | Lapped an opponent in a race | офлайн | 0.2 | 37.7% |  |
 | 🥉 | Reversa Corsa | Completed a Quick Race Weekend lap of Azure Circuit in reverse from cockpit view without collisions | офлайн | 0.3 | 0.5% |  |
 | 🥉 | Gladiator | Won a Quick Race Weekend with Full Damage, Mechanical Failures, and Tire Wear (must be 5+ laps) | офлайн | 0.5 | 3.1% |  |
 | 🥉 | Sunday Driver | Driven the speed limit (50 km/h) in an Italian car and appreciated the Azure coastal scenery | офлайн | 0.3 | 0.6% |  |

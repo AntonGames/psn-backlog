@@ -46,8 +46,8 @@
    "detail": "Beat Arcade mode without using any continues.",
    "group": "default",
    "hidden": false,
-   "earned": false,
-   "earnedAt": null,
+   "earned": true,
+   "earnedAt": "2026-12-02T23:05:28Z",
    "rarity": 30
   },
   {
@@ -233,8 +233,8 @@
    "detail": "Land 30 Team Aerial Counters. (Arcade/Online only)",
    "group": "default",
    "hidden": false,
-   "earned": false,
-   "earnedAt": null,
+   "earned": true,
+   "earnedAt": "2026-12-02T22:16:20Z",
    "rarity": 4.6
   },
   {
@@ -299,8 +299,8 @@
    "detail": "Play in Online Mode for over 30 hours.",
    "group": "default",
    "hidden": false,
-   "earned": false,
-   "earnedAt": null,
+   "earned": true,
+   "earnedAt": "2026-12-01T14:44:46Z",
    "rarity": 2.4
   },
   {

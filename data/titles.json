@@ -1,31 +1,10 @@
 [
  {
-  "npCommunicationId": "NPWR12583_00",
-  "name": "F1™ 2017",
+  "npCommunicationId": "NPWR10646_00",
+  "name": "ULTIMATE MARVEL VS. CAPCOM® 3",
   "platform": "PS4",
   "npServiceName": "trophy",
-  "progress": 97,
-  "defined": {
-   "bronze": 38,
-   "silver": 10,
-   "gold": 2,
-   "platinum": 1
-  },
-  "earned": {
-   "bronze": 38,
-   "silver": 9,
-   "gold": 2,
-   "platinum": 0
-  },
-  "lastUpdated": "2026-12-01T21:37:34Z",
-  "icon": "https://image.api.playstation.com/trophy/np/NPWR12583_00_00FF422ACFCC616B82A09632A0F4D31B4730DFCAF0/075DB9B25971282FBC85ACCD37BC94B16A8C8856.PNG"
- },
- {
-  "npCommunicationId": "NPWR01796_00",
-  "name": "ULTIMATE MARVEL VS. CAPCOM 3",
-  "platform": "PS3",
-  "npServiceName": "trophy",
-  "progress": 59,
+  "progress": 91,
   "defined": {
    "bronze": 33,
    "silver": 11,
@@ -33,20 +12,20 @@
    "platinum": 1
   },
   "earned": {
-   "bronze": 22,
-   "silver": 9,
-   "gold": 0,
+   "bronze": 33,
+   "silver": 8,
+   "gold": 2,
    "platinum": 0
   },
-  "lastUpdated": "2026-12-01T10:44:57Z",
-  "icon": "https://image.api.playstation.com/trophy/np/NPWR01796_00_0043EC2C09755885A570C0FCBE710BE2716CD21AE1/D1B1E0BCBABF7F4DD9496962FF5C0D7A63467773.PNG"
+  "lastUpdated": "2026-12-03T02:57:48Z",
+  "icon": "https://image.api.playstation.com/trophy/np/NPWR10646_00_00F8C86729D6D61068C1DB7C48E2E6D3B9BAEA0FD5/18CD6CF85AFB67A0C0219D25DD5D50490998D4A2.PNG"
  },
  {
-  "npCommunicationId": "NPWR10646_00",
-  "name": "ULTIMATE MARVEL VS. CAPCOM® 3",
-  "platform": "PS4",
+  "npCommunicationId": "NPWR01796_00",
+  "name": "ULTIMATE MARVEL VS. CAPCOM 3",
+  "platform": "PS3",
   "npServiceName": "trophy",
-  "progress": 47,
+  "progress": 65,
   "defined": {
    "bronze": 33,
    "silver": 11,
@@ -55,12 +34,54 @@
   },
   "earned": {
    "bronze": 24,
-   "silver": 4,
+   "silver": 10,
    "gold": 0,
    "platinum": 0
   },
-  "lastUpdated": "2026-12-01T10:34:44Z",
-  "icon": "https://image.api.playstation.com/trophy/np/NPWR10646_00_00F8C86729D6D61068C1DB7C48E2E6D3B9BAEA0FD5/18CD6CF85AFB67A0C0219D25DD5D50490998D4A2.PNG"
+  "lastUpdated": "2026-12-02T23:07:13Z",
+  "icon": "https://image.api.playstation.com/trophy/np/NPWR01796_00_0043EC2C09755885A570C0FCBE710BE2716CD21AE1/D1B1E0BCBABF7F4DD9496962FF5C0D7A63467773.PNG"
+ },
+ {
+  "npCommunicationId": "NPWR07329_00",
+  "name": "PROJECT CARS PERFECT EDITION",
+  "platform": "PS4",
+  "npServiceName": "trophy",
+  "progress": 15,
+  "defined": {
+   "bronze": 34,
+   "silver": 6,
+   "gold": 4,
+   "platinum": 1
+  },
+  "earned": {
+   "bronze": 7,
+   "silver": 2,
+   "gold": 0,
+   "platinum": 0
+  },
+  "lastUpdated": "2026-12-02T19:44:39Z",
+  "icon": "https://image.api.playstation.com/trophy/np/NPWR07329_00_006694C3537CED0546995BE4DDD7AE9252860918B2/13C671601661D6D9567DF77A4CCB70BDA153A4BD.PNG"
+ },
+ {
+  "npCommunicationId": "NPWR12583_00",
+  "name": "F1™ 2017",
+  "platform": "PS4",
+  "npServiceName": "trophy",
+  "progress": 100,
+  "defined": {
+   "bronze": 38,
+   "silver": 10,
+   "gold": 2,
+   "platinum": 1
+  },
+  "earned": {
+   "bronze": 38,
+   "silver": 10,
+   "gold": 2,
+   "platinum": 1
+  },
+  "lastUpdated": "2026-12-02T18:26:43Z",
+  "icon": "https://image.api.playstation.com/trophy/np/NPWR12583_00_00FF422ACFCC616B82A09632A0F4D31B4730DFCAF0/075DB9B25971282FBC85ACCD37BC94B16A8C8856.PNG"
  },
  {
   "npCommunicationId": "NPWR13993_00",
@@ -5668,27 +5689,6 @@
   },
   "lastUpdated": "2019-07-19T13:16:40Z",
   "icon": "https://image.api.playstation.com/trophy/np/NPWR12222_00_00B2D8C14E9FA8EDF1296B5F96F1980549312385EE/08D86294EE0BAFB5EDF82A473ECF599F6A491F2F.PNG"
- },
- {
-  "npCommunicationId": "NPWR07329_00",
-  "name": "PROJECT CARS PERFECT EDITION",
-  "platform": "PS4",
-  "npServiceName": "trophy",
-  "progress": 14,
-  "defined": {
-   "bronze": 34,
-   "silver": 6,
-   "gold": 4,
-   "platinum": 1
-  },
-  "earned": {
-   "bronze": 6,
-   "silver": 2,
-   "gold": 0,
-   "platinum": 0
-  },
-  "lastUpdated": "2019-07-05T18:55:27Z",
-  "icon": "https://image.api.playstation.com/trophy/np/NPWR07329_00_006694C3537CED0546995BE4DDD7AE9252860918B2/13C671601661D6D9567DF77A4CCB70BDA153A4BD.PNG"
  },
  {
   "npCommunicationId": "NPWR06937_00",

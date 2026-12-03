@@ -343,8 +343,8 @@
    "detail": "Lapped an opponent in a race",
    "group": "default",
    "hidden": false,
-   "earned": false,
-   "earnedAt": null,
+   "earned": true,
+   "earnedAt": "2026-12-02T19:44:37Z",
    "rarity": 37.7
   },
   {
