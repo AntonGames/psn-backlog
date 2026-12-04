@@ -24,8 +24,8 @@
    "detail": "View all endings in Arcade mode.",
    "group": "default",
    "hidden": false,
-   "earned": false,
-   "earnedAt": null,
+   "earned": true,
+   "earnedAt": "2026-12-03T11:57:14Z",
    "rarity": 2.9
   },
   {
@@ -35,8 +35,8 @@
    "detail": "Beat Arcade mode on the hardest difficulty.",
    "group": "default",
    "hidden": false,
-   "earned": false,
-   "earnedAt": null,
+   "earned": true,
+   "earnedAt": "2026-12-03T15:26:36Z",
    "rarity": 6.4
   },
   {
@@ -57,8 +57,8 @@
    "detail": "Earn 400,000 points in Arcade mode.",
    "group": "default",
    "hidden": false,
-   "earned": false,
-   "earnedAt": null,
+   "earned": true,
+   "earnedAt": "2026-12-03T22:57:12Z",
    "rarity": 1.2
   },
   {
@@ -68,8 +68,8 @@
    "detail": "Earn 500,000 points in Arcade mode.",
    "group": "default",
    "hidden": false,
-   "earned": false,
-   "earnedAt": null,
+   "earned": true,
+   "earnedAt": "2026-12-04T04:26:17Z",
    "rarity": 0.9
   },
   {
@@ -123,8 +123,8 @@
    "detail": "Land an Uncanny Combo. (Arcade/online only)",
    "group": "default",
    "hidden": false,
-   "earned": false,
-   "earnedAt": null,
+   "earned": true,
+   "earnedAt": "2026-12-03T09:03:24Z",
    "rarity": 26.2
   },
   {
@@ -189,8 +189,8 @@
    "detail": "Perform 50 Snap Backs. (Arcade/Online only)",
    "group": "default",
    "hidden": false,
-   "earned": false,
-   "earnedAt": null,
+   "earned": true,
+   "earnedAt": "2026-12-03T12:47:14Z",
    "rarity": 3.3
   },
   {
@@ -222,8 +222,8 @@
    "detail": "Land 50 Team Aerial Combos. (Arcade/Online only)",
    "group": "default",
    "hidden": false,
-   "earned": false,
-   "earnedAt": null,
+   "earned": true,
+   "earnedAt": "2026-12-03T12:43:05Z",
    "rarity": 18.7
   },
   {
@@ -244,8 +244,8 @@
    "detail": "Perform 30 Hyper Combo Finishes. (Arcade/online only)",
    "group": "default",
    "hidden": false,
-   "earned": false,
-   "earnedAt": null,
+   "earned": true,
+   "earnedAt": "2026-12-03T00:12:37Z",
    "rarity": 18.3
   },
   {
@@ -255,8 +255,8 @@
    "detail": "Perform 30 Crossover Combination Finishes. (Arcade/online only)",
    "group": "default",
    "hidden": false,
-   "earned": false,
-   "earnedAt": null,
+   "earned": true,
+   "earnedAt": "2026-12-03T10:28:34Z",
    "rarity": 5
   },
   {
@@ -508,8 +508,8 @@
    "detail": "Unlock all items in the Gallery.",
    "group": "default",
    "hidden": false,
-   "earned": false,
-   "earnedAt": null,
+   "earned": true,
+   "earnedAt": "2026-12-03T11:57:10Z",
    "rarity": 3
   },
   {

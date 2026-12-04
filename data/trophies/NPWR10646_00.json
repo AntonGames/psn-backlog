@@ -343,8 +343,8 @@
    "detail": "Participate in 300 matches online.",
    "group": "default",
    "hidden": false,
-   "earned": false,
-   "earnedAt": null,
+   "earned": true,
+   "earnedAt": "2026-12-03T07:09:02Z",
    "rarity": 0.9
   },
   {
