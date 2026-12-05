@@ -1,0 +1,252 @@
+{
+ "groups": [
+  {
+   "id": "default",
+   "name": "FARCRY CLASSIC"
+  }
+ ],
+ "trophies": [
+  {
+   "id": 0,
+   "type": "platinum",
+   "name": "Paradise Memoirs",
+   "detail": "Unlock All Trophies in FarCry Classic.",
+   "group": "default",
+   "hidden": false,
+   "earned": false,
+   "earnedAt": null,
+   "rarity": 9
+  },
+  {
+   "id": 1,
+   "type": "gold",
+   "name": "Wildlife Safari",
+   "detail": "Complete Dam level without equipping a weapon on person (mounted weapons are allowed).",
+   "group": "default",
+   "hidden": false,
+   "earned": false,
+   "earnedAt": null,
+   "rarity": 9.7
+  },
+  {
+   "id": 2,
+   "type": "gold",
+   "name": "SpecOps Training",
+   "detail": "Do not die while Doyle hacks the entry gates.",
+   "group": "default",
+   "hidden": false,
+   "earned": false,
+   "earnedAt": null,
+   "rarity": 40.7
+  },
+  {
+   "id": 3,
+   "type": "gold",
+   "name": "In the Zoo",
+   "detail": "Complete Treehouse without dying.",
+   "group": "default",
+   "hidden": false,
+   "earned": false,
+   "earnedAt": null,
+   "rarity": 10.8
+  },
+  {
+   "id": 4,
+   "type": "gold",
+   "name": "Hot Zone Date",
+   "detail": "Do not let Valerie die even once in Swamp.",
+   "group": "default",
+   "hidden": false,
+   "earned": false,
+   "earnedAt": null,
+   "rarity": 11.1
+  },
+  {
+   "id": 5,
+   "type": "gold",
+   "name": "Carver Style",
+   "detail": "Complete the game in Hard or Realistic difficulty.",
+   "group": "default",
+   "hidden": false,
+   "earned": false,
+   "earnedAt": null,
+   "rarity": 9.9
+  },
+  {
+   "id": 6,
+   "type": "gold",
+   "name": "Ninja Jack",
+   "detail": "Collect the Key card in Research without alerting anybody!",
+   "group": "default",
+   "hidden": false,
+   "earned": false,
+   "earnedAt": null,
+   "rarity": 9.9
+  },
+  {
+   "id": 7,
+   "type": "gold",
+   "name": "Contained Evolution",
+   "detail": "Defeat Krieger.",
+   "group": "default",
+   "hidden": false,
+   "earned": false,
+   "earnedAt": null,
+   "rarity": 19.2
+  },
+  {
+   "id": 8,
+   "type": "silver",
+   "name": "Call Drops",
+   "detail": "Kill the Traitor with a melee attack.",
+   "group": "default",
+   "hidden": false,
+   "earned": false,
+   "earnedAt": null,
+   "rarity": 10.7
+  },
+  {
+   "id": 9,
+   "type": "silver",
+   "name": "\"Hurt? Who me?\"",
+   "detail": "Complete a level with full health and armor.",
+   "group": "default",
+   "hidden": false,
+   "earned": false,
+   "earnedAt": null,
+   "rarity": 31.4
+  },
+  {
+   "id": 10,
+   "type": "silver",
+   "name": "Of Ravens And Crowes",
+   "detail": "Kill Crowe with a headshot.",
+   "group": "default",
+   "hidden": false,
+   "earned": false,
+   "earnedAt": null,
+   "rarity": 13.7
+  },
+  {
+   "id": 11,
+   "type": "silver",
+   "name": "Reenlisted",
+   "detail": "Complete Training mission.",
+   "group": "default",
+   "hidden": false,
+   "earned": true,
+   "earnedAt": "2026-04-19T19:18:47Z",
+   "rarity": 62.9
+  },
+  {
+   "id": 12,
+   "type": "silver",
+   "name": "Offline Interaction",
+   "detail": "Complete Pier Mission.",
+   "group": "default",
+   "hidden": false,
+   "earned": false,
+   "earnedAt": null,
+   "rarity": 34.9
+  },
+  {
+   "id": 13,
+   "type": "silver",
+   "name": "Mean Steam Machine",
+   "detail": "Complete Steam Mission.",
+   "group": "default",
+   "hidden": false,
+   "earned": false,
+   "earnedAt": null,
+   "rarity": 26.9
+  },
+  {
+   "id": 14,
+   "type": "silver",
+   "name": "Differing Opinions",
+   "detail": "Complete Rebellion Mission.",
+   "group": "default",
+   "hidden": false,
+   "earned": false,
+   "earnedAt": null,
+   "rarity": 23.8
+  },
+  {
+   "id": 15,
+   "type": "silver",
+   "name": "Operation We Want Peace",
+   "detail": "Complete Swamp Mission.",
+   "group": "default",
+   "hidden": false,
+   "earned": false,
+   "earnedAt": null,
+   "rarity": 20.3
+  },
+  {
+   "id": 16,
+   "type": "silver",
+   "name": "Unleashed Fury",
+   "detail": "Complete Volcano Mission.",
+   "group": "default",
+   "hidden": false,
+   "earned": false,
+   "earnedAt": null,
+   "rarity": 18.7
+  },
+  {
+   "id": 17,
+   "type": "bronze",
+   "name": "Uneven Terrain",
+   "detail": "Run over 5 enemies while driving a vehicle.",
+   "group": "default",
+   "hidden": false,
+   "earned": true,
+   "earnedAt": "2026-04-19T19:14:36Z",
+   "rarity": 33.3
+  },
+  {
+   "id": 18,
+   "type": "bronze",
+   "name": "Flight Simulation",
+   "detail": "Fall over 150m and survive.",
+   "group": "default",
+   "hidden": false,
+   "earned": false,
+   "earnedAt": null,
+   "rarity": 18.3
+  },
+  {
+   "id": 19,
+   "type": "bronze",
+   "name": "Long Distance Correspondence",
+   "detail": "Get a headshot kill from 500m.",
+   "group": "default",
+   "hidden": false,
+   "earned": false,
+   "earnedAt": null,
+   "rarity": 12.7
+  },
+  {
+   "id": 20,
+   "type": "bronze",
+   "name": "Oceanic Vista",
+   "detail": "Score 1 kill each from a land, maritime and aerial vehicle.",
+   "group": "default",
+   "hidden": false,
+   "earned": false,
+   "earnedAt": null,
+   "rarity": 17.6
+  },
+  {
+   "id": 21,
+   "type": "bronze",
+   "name": "Bonding Experiences",
+   "detail": "In Bunker, make the Mercs and the caged Trigens mingle with each other",
+   "group": "default",
+   "hidden": false,
+   "earned": false,
+   "earnedAt": null,
+   "rarity": 17.6
+  }
+ ]
+}

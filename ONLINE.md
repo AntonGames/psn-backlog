@@ -1,14 +1,13 @@
 # 🌐 Невыбитый онлайн
 
-Только трофеи, которые **ещё не получены** (данные PSN от 2026-12-04) и требуют онлайна: другие игроки, онлайн-режимы, кооп, онлайн-рейтинг или таблицы рекордов. Уже выбитый онлайн сюда не попадает. Трофеи, онлайн которых закрыт, вынесены в [⛔ Недоступно](UNOBTAINABLE.md#сервера-закрыты).
+Только трофеи, которые **ещё не получены** (данные PSN от 2026-12-05) и требуют онлайна: другие игроки, онлайн-режимы, кооп, онлайн-рейтинг или таблицы рекордов. Уже выбитый онлайн сюда не попадает. Трофеи, онлайн которых закрыт, вынесены в [⛔ Недоступно](UNOBTAINABLE.md#сервера-закрыты).
 
-**Итого:** 128 трофеев в 15 играх, ~213 ч.
+**Итого:** 126 трофеев в 13 играх, ~208 ч.
 
 | Игра | Платформа | Не выбито онлайн | ~ч | Сервера |
 |---|---|---|---:|---|
 | [HITMAN 2](games/hitman-2-ps4.md) | PS4 | **1**: Top of the Class | 0.2 | 🟡 частично |
 | [METAL GEAR SOLID V: THE PHANTOM PAIN](games/metal-gear-solid-v-the-phantom-pain-ps4.md) | PS4 | **1**: Intruder | 0.5 | 🟡 частично |
-| [PROJECT CARS PERFECT EDITION](games/project-cars-perfect-edition-ps4.md) | PS4 | **1**: Exorcist | 0.5 | 🟢 работают |
 | [Titanfall 2](games/titanfall-2-ps4.md) | PS4 | **1**: Free Association | 0.5 | 🟢 работают |
 | [Far Cry 5](games/far-cry-5-ps4.md) | PS4 | **1**: Hitting it Off | 1 | 🟢 работают |
 | [Middle-earth: Shadow of War](games/middle-earth-shadow-of-war-ps4.md) | PS4 | **2**: Such Great Heights, Elven Conquest | 1 | 🟢 работают |
@@ -16,7 +15,6 @@
 | [Journey](games/journey-ps4.md) | PS4 | **3**: Crossing, Companion, Wonder | 2.5 | 🟢 работают |
 | [Uncharted 4: A Thief’s End](games/uncharted-4-a-thiefs-end-ps4.md) | PS4 | **1**: Trials by Fire | 3 | 🟢 работают |
 | [NARUTO SHIPPUDEN: Ultimate Ninja STORM 2](games/naruto-shippuden-ultimate-ninja-storm-2-ps4.md) | PS4 | **1**: Which name shall I use? | 3.6 | 🟢 работают |
-| [ULTIMATE MARVEL VS. CAPCOM 3](games/ultimate-marvel-vs-capcom-3-ps4.md) | PS4 | **1**: Rivals Welcome | 5 | 🟢 работают |
 | [The Last of Us Remastered](games/the-last-of-us-remastered-ps4.md) | PS4 | **17**: Knowing the Basics, Populace, Firefly, Hunter, Wharf, Capitol и ещё 11 | 39 | 🟢 работают |
 | [Need for Speed](games/need-for-speed-ps4.md) | PS4 | **44**: Platinum Trophy, Early Days, Getting Noticed, Can I Get Your Autograph?, Guidance From Amy, RWB и ещё 38 | 42 | 🟢 работают |
 | [Red Dead Redemption](games/red-dead-redemption-ps3.md) | PS3 | **35**: Have Gun Will Travel, Slow on the Draw, Hit the Trail, The Quick and Everyone Else..., How the West Was Won, Go Team! и ещё 29 | 46 | 🟢 работают |
@@ -41,16 +39,6 @@
 | 🥉 | Intruder | Play an "Infiltration" FOB mission. | MP | 0.5 |
 
 [Страница игры →](games/metal-gear-solid-v-the-phantom-pain-ps4.md)
-
-## PROJECT CARS PERFECT EDITION · PS4 — 1 трофей
-
-Сервера: 🟢 работают Проверено 01.12.2026: новых анонсов закрытия нет (также 23.11 и 16.11). Ранее (09.11.2026): О закрытии онлайна Project CARS 1 не объявлялось: закрыт только Project CARS 3 (24.02.2026), а EA лишь убрала PC1 из EA Play в 2022. По данным PSNProfiles из поиска, Exorcist открывали в 2026 году (последний — около 29.09.2026), последняя платина на Stratege — 23.12.2025. Прямого подтверждения, что лидерборды PS4 грузятся, нет, уверенность средняя. ([источник](https://psnprofiles.com/trophy/3543-project-cars/43-exorcist))
-
-| | Трофей | Описание | Вид | ~ч |
-|---|---|---|---|---:|
-| 🥉 | Exorcist | Beat a Ghost from the Time Trial Leaderboards | leaderboard | 0.5 |
-
-[Страница игры →](games/project-cars-perfect-edition-ps4.md)
 
 ## Titanfall 2 · PS4 — 1 трофей
 
@@ -125,16 +113,6 @@
 | 🥇 | Which name shall I use? | You've acquired all titles. | MP | 3.5 |
 
 [Страница игры →](games/naruto-shippuden-ultimate-ninja-storm-2-ps4.md)
-
-## ULTIMATE MARVEL VS. CAPCOM 3 · PS4 — 1 трофей
-
-Сервера: 🟢 работают Проверено 01.12.2026: новых анонсов закрытия нет (также 23.11, 16.11 и 11.11). Ранее (09.11.2026): Официального закрытия нет, матчи идут P2P через PSN. Последняя платина на Stratege (нужны 100 побед в ранкеде) получена 21.03.2025, а на PC онлайн-матчи работали в мае 2026. Игроков на PS4 почти нет, нужен партнёр для буста. ([источник](https://www.stratege.ru/ps4/games/ultimate_marvel_vs_capcom_3/trophies))
-
-| | Трофей | Описание | Вид | ~ч |
-|---|---|---|---|---:|
-| 🥈 | Rivals Welcome | Play in Online Mode for over 30 hours. | MP | 5 |
-
-[Страница игры →](games/ultimate-marvel-vs-capcom-3-ps4.md)
 
 ## The Last of Us Remastered · PS4 — 17 трофеев
 

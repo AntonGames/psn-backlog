@@ -106,8 +106,8 @@
    "detail": "Sabotage the Soviet space program.",
    "group": "default",
    "hidden": false,
-   "earned": false,
-   "earnedAt": null,
+   "earned": true,
+   "earnedAt": "2026-09-12T09:09:59Z",
    "rarity": 41.3
   },
   {
@@ -403,8 +403,8 @@
    "detail": "Complete \"Operation 40,\" \"Vorkuta,\" and \"Executive Order\" on Veteran difficulty.",
    "group": "default",
    "hidden": false,
-   "earned": false,
-   "earnedAt": null,
+   "earned": true,
+   "earnedAt": "2026-09-12T09:09:56Z",
    "rarity": 1.7
   },
   {

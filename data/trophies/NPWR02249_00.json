@@ -35,8 +35,8 @@
    "detail": "Holly Luya, the Music Nymph is Free!",
    "group": "default",
    "hidden": false,
-   "earned": false,
-   "earnedAt": null,
+   "earned": true,
+   "earnedAt": "2026-10-17T20:48:27Z",
    "rarity": 68.9
   },
   {
@@ -46,8 +46,8 @@
    "detail": "Edith Up, the Gourmet Fairy is Free!",
    "group": "default",
    "hidden": false,
-   "earned": false,
-   "earnedAt": null,
+   "earned": true,
+   "earnedAt": "2026-11-29T14:11:35Z",
    "rarity": 52.3
   },
   {
@@ -90,9 +90,9 @@
    "detail": "You found 10 hidden cages.",
    "group": "default",
    "hidden": false,
-   "earned": false,
-   "earnedAt": null,
-   "rarity": 52.2
+   "earned": true,
+   "earnedAt": "2026-10-17T20:55:00Z",
+   "rarity": 52.1
   },
   {
    "id": 8,
@@ -136,7 +136,7 @@
    "hidden": false,
    "earned": false,
    "earnedAt": null,
-   "rarity": 3.3
+   "rarity": 3.4
   },
   {
    "id": 12,
@@ -147,7 +147,7 @@
    "hidden": false,
    "earned": false,
    "earnedAt": null,
-   "rarity": 2.2
+   "rarity": 2.3
   },
   {
    "id": 13,
@@ -189,8 +189,8 @@
    "detail": "Earned 1 Skull Tooth.",
    "group": "default",
    "hidden": false,
-   "earned": false,
-   "earnedAt": null,
+   "earned": true,
+   "earnedAt": "2026-11-29T13:07:34Z",
    "rarity": 52.7
   },
   {
@@ -255,8 +255,8 @@
    "detail": "Completed a level without taking a hit!",
    "group": "default",
    "hidden": false,
-   "earned": false,
-   "earnedAt": null,
+   "earned": true,
+   "earnedAt": "2026-10-17T20:34:26Z",
    "rarity": 72.4
   },
   {
@@ -310,8 +310,8 @@
    "detail": "Crushed 50 Enemies.",
    "group": "default",
    "hidden": false,
-   "earned": false,
-   "earnedAt": null,
+   "earned": true,
+   "earnedAt": "2026-10-17T20:54:49Z",
    "rarity": 41.4
   },
   {
@@ -365,8 +365,8 @@
    "detail": "Sprinted for an Entire Level!",
    "group": "default",
    "hidden": false,
-   "earned": false,
-   "earnedAt": null,
+   "earned": true,
+   "earnedAt": "2026-10-17T20:35:27Z",
    "rarity": 10.1
   },
   {

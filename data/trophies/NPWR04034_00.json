@@ -147,7 +147,7 @@
    "hidden": false,
    "earned": true,
    "earnedAt": "2021-09-25T10:28:21Z",
-   "rarity": 42.4
+   "rarity": 42.3
   },
   {
    "id": 13,
@@ -158,7 +158,7 @@
    "hidden": false,
    "earned": true,
    "earnedAt": "2021-09-25T12:06:15Z",
-   "rarity": 34.3
+   "rarity": 34.2
   },
   {
    "id": 14,
@@ -191,7 +191,7 @@
    "hidden": false,
    "earned": true,
    "earnedAt": "2021-04-06T16:02:58Z",
-   "rarity": 3.4
+   "rarity": 3.3
   },
   {
    "id": 17,
@@ -202,7 +202,7 @@
    "hidden": false,
    "earned": true,
    "earnedAt": "2021-04-06T16:09:26Z",
-   "rarity": 1.8
+   "rarity": 1.7
   },
   {
    "id": 18,
@@ -268,7 +268,7 @@
    "hidden": false,
    "earned": true,
    "earnedAt": "2021-03-29T15:08:53Z",
-   "rarity": 28.1
+   "rarity": 28
   },
   {
    "id": 24,
@@ -345,7 +345,7 @@
    "hidden": false,
    "earned": true,
    "earnedAt": "2021-04-03T07:47:31Z",
-   "rarity": 67.9
+   "rarity": 67.8
   },
   {
    "id": 31,
@@ -387,8 +387,8 @@
    "detail": "Perform every character's supermove",
    "group": "default",
    "hidden": false,
-   "earned": false,
-   "earnedAt": null,
+   "earned": true,
+   "earnedAt": "2026-12-04T07:20:52Z",
    "rarity": 7.3
   },
   {
@@ -532,7 +532,7 @@
    "hidden": false,
    "earned": true,
    "earnedAt": "2021-04-05T19:15:49Z",
-   "rarity": 22.7
+   "rarity": 22.6
   },
   {
    "id": 48,
@@ -554,7 +554,7 @@
    "hidden": false,
    "earned": true,
    "earnedAt": "2021-04-05T19:16:03Z",
-   "rarity": 26.1
+   "rarity": 26
   },
   {
    "id": 50,
@@ -565,7 +565,7 @@
    "hidden": false,
    "earned": true,
    "earnedAt": "2021-04-03T10:54:36Z",
-   "rarity": 23.4
+   "rarity": 23.3
   }
  ]
 }
