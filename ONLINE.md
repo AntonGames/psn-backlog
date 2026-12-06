@@ -1,8 +1,8 @@
 # 🌐 Невыбитый онлайн
 
-Только трофеи, которые **ещё не получены** (данные PSN от 2026-12-05) и требуют онлайна: другие игроки, онлайн-режимы, кооп, онлайн-рейтинг или таблицы рекордов. Уже выбитый онлайн сюда не попадает. Трофеи, онлайн которых закрыт, вынесены в [⛔ Недоступно](UNOBTAINABLE.md#сервера-закрыты).
+Только трофеи, которые **ещё не получены** (данные PSN от 2026-12-06) и требуют онлайна: другие игроки, онлайн-режимы, кооп, онлайн-рейтинг или таблицы рекордов. Уже выбитый онлайн сюда не попадает. Трофеи, онлайн которых закрыт, вынесены в [⛔ Недоступно](UNOBTAINABLE.md#сервера-закрыты).
 
-**Итого:** 126 трофеев в 13 играх, ~208 ч.
+**Итого:** 123 трофея в 13 играх, ~208 ч.
 
 | Игра | Платформа | Не выбито онлайн | ~ч | Сервера |
 |---|---|---|---:|---|
@@ -16,7 +16,7 @@
 | [Uncharted 4: A Thief’s End](games/uncharted-4-a-thiefs-end-ps4.md) | PS4 | **1**: Trials by Fire | 3 | 🟢 работают |
 | [NARUTO SHIPPUDEN: Ultimate Ninja STORM 2](games/naruto-shippuden-ultimate-ninja-storm-2-ps4.md) | PS4 | **1**: Which name shall I use? | 3.6 | 🟢 работают |
 | [The Last of Us Remastered](games/the-last-of-us-remastered-ps4.md) | PS4 | **17**: Knowing the Basics, Populace, Firefly, Hunter, Wharf, Capitol и ещё 11 | 39 | 🟢 работают |
-| [Need for Speed](games/need-for-speed-ps4.md) | PS4 | **44**: Platinum Trophy, Early Days, Getting Noticed, Can I Get Your Autograph?, Guidance From Amy, RWB и ещё 38 | 42 | 🟢 работают |
+| [Need for Speed](games/need-for-speed-ps4.md) | PS4 | **41**: Platinum Trophy, Getting Noticed, Can I Get Your Autograph?, Guidance From Amy, RWB, Iconic Builder и ещё 35 | 42 | 🟢 работают |
 | [Red Dead Redemption](games/red-dead-redemption-ps3.md) | PS3 | **35**: Have Gun Will Travel, Slow on the Draw, Hit the Trail, The Quick and Everyone Else..., How the West Was Won, Go Team! и ещё 29 | 46 | 🟢 работают |
 | [Red Dead Redemption 2](games/red-dead-redemption-2-ps4.md) | PS4 | **17**: Breakout, Series Major, Gun For Hire, Eventful, Buckle Up, The Real Deal и ещё 11 | 67 | 🟢 работают |
 
@@ -140,14 +140,13 @@
 
 [Страница игры →](games/the-last-of-us-remastered-ps4.md)
 
-## Need for Speed · PS4 — 44 трофея
+## Need for Speed · PS4 — 41 трофей
 
 Сервера: 🟢 работают Проверено 01.12.2026: новых анонсов закрытия нет (также 23.11, 16.11 и 11.11). Ранее (09.11.2026): Серверы NFS (2015) работают: платину на PS4 получали 19.10, 22.10, 26.10 и 06.11.2026 (Stratege), а без серверов игра даже не запускается. Игры нет в списке закрытий EA, TechTimes (17.10.2026) пишет, что даты закрытия нет. Риск остаётся: Rivals EA закрыла 07.10.2025, так что платину лучше не откладывать. ([источник](https://www.stratege.ru/ps4/games/need_for_speed/trophies))
 
 | | Трофей | Описание | Вид | ~ч |
 |---|---|---|---|---:|
 | 🏆 | Platinum Trophy | Earn all Need for Speed™ Trophies | always-online |  |
-| 🥈 | Early Days | Reach REP Level 10 | always-online |  |
 | 🥈 | Getting Noticed | Reach REP Level 25 | always-online |  |
 | 🥇 | Can I Get Your Autograph? | Reach REP Level 50 | always-online |  |
 | 🥉 | Guidance From Amy | Compete against Amy's high horsepower contacts | always-online | 1 |
@@ -165,14 +164,12 @@
 | 🥈 | Choo Choo! | Complete the drift train mission with the Risky Devil crew | always-online | 0.5 |
 | 🥈 | ... And All For One | Reach the top with your crew | always-online | 1 |
 | 🥇 | The Ultimate Icon | Become the Ultimate Icon | always-online | 0.5 |
-| 🥉 | Tuned For Excellence | Win any event with a tuned car | always-online |  |
 | 🥈 | Beyond Extreme | Tune a car to max drift or grip settings | always-online | 0.1 |
 | 🥈 | Triple Crown | Win three events in a row | always-online |  |
 | 🥈 | Social Scene | Get called out by other racers 50 times for your skills | always-online |  |
 | 🥈 | Full House | Fill each spot in your garage | always-online | 1 |
 | 🥈 | Building Your stable | Purchase another car for your garage | always-online |  |
 | 🥇 | Serious Fun | Complete 15 daily challenges | always-online | 3 |
-| 🥉 | No Filter | Take your first snapshot | always-online |  |
 | 🥈 | That Perfect Moment | Max out all 5 scoring styles in a single moment | always-online |  |
 | 🥈 | Full Power | Equip top end performance parts to each category of a car | always-online | 0.5 |
 | 🥉 | Training Wheels Off | Learn to drive with style | always-online |  |

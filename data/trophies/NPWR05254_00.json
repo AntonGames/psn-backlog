@@ -198,7 +198,7 @@
    "hidden": false,
    "earned": true,
    "earnedAt": "2015-09-05T08:32:37Z",
-   "rarity": 56.4
+   "rarity": 56.3
   },
   {
    "id": 10,
@@ -220,7 +220,7 @@
    "hidden": false,
    "earned": true,
    "earnedAt": "2015-09-05T08:29:50Z",
-   "rarity": 34.1
+   "rarity": 34
   },
   {
    "id": 12,
@@ -306,8 +306,8 @@
    "detail": "Win a Race in each class of vehicle: Hot Hatch, Performance, Sports, Super and Hyper.",
    "group": "default",
    "hidden": false,
-   "earned": false,
-   "earnedAt": null,
+   "earned": true,
+   "earnedAt": "2026-12-05T18:39:05Z",
    "rarity": 9.3
   },
   {
@@ -427,8 +427,8 @@
    "detail": "Win 'The Professional Trophy' event in Tour on gold star difficulty.",
    "group": "001",
    "hidden": false,
-   "earned": false,
-   "earnedAt": null,
+   "earned": true,
+   "earnedAt": "2026-12-05T18:32:44Z",
    "rarity": 3.9
   },
   {

@@ -1,5 +1,47 @@
 [
  {
+  "npCommunicationId": "NPWR05254_00",
+  "name": "DRIVECLUB™",
+  "platform": "PS4",
+  "npServiceName": "trophy",
+  "progress": 21,
+  "defined": {
+   "bronze": 54,
+   "silver": 47,
+   "gold": 26,
+   "platinum": 1
+  },
+  "earned": {
+   "bronze": 13,
+   "silver": 11,
+   "gold": 5,
+   "platinum": 0
+  },
+  "lastUpdated": "2026-12-05T19:25:35Z",
+  "icon": "https://image.api.playstation.com/trophy/np/NPWR05254_00_0035A0268243FACE848A78FC8876CECE4F7ECECBD3/09000885A1AA03C74FC05EBD176F00295738B386.PNG"
+ },
+ {
+  "npCommunicationId": "NPWR08538_00",
+  "name": "Need for Speed™",
+  "platform": "PS4",
+  "npServiceName": "trophy",
+  "progress": 7,
+  "defined": {
+   "bronze": 23,
+   "silver": 19,
+   "gold": 3,
+   "platinum": 1
+  },
+  "earned": {
+   "bronze": 4,
+   "silver": 1,
+   "gold": 0,
+   "platinum": 0
+  },
+  "lastUpdated": "2026-12-05T18:52:24Z",
+  "icon": "https://image.api.playstation.com/trophy/np/NPWR08538_00_005BCD0C95E2E5EDAB4E272262983CCE2406A84C56/9E030E907739B174AB95B8B95645FBBDADB659BB.PNG"
+ },
+ {
   "npCommunicationId": "NPWR07329_00",
   "name": "PROJECT CARS PERFECT EDITION",
   "platform": "PS4",
@@ -5250,27 +5292,6 @@
   "icon": "https://image.api.playstation.com/trophy/np/NPWR11629_00_008804AD8953D495F63FAB9F791C3A32308F7212D1/D34FF296EA42DF62CC7E06AFF00A40D6E44FCD51.PNG"
  },
  {
-  "npCommunicationId": "NPWR05254_00",
-  "name": "DRIVECLUB™",
-  "platform": "PS4",
-  "npServiceName": "trophy",
-  "progress": 20,
-  "defined": {
-   "bronze": 54,
-   "silver": 47,
-   "gold": 26,
-   "platinum": 1
-  },
-  "earned": {
-   "bronze": 13,
-   "silver": 9,
-   "gold": 5,
-   "platinum": 0
-  },
-  "lastUpdated": "2020-02-09T18:46:00Z",
-  "icon": "https://image.api.playstation.com/trophy/np/NPWR05254_00_0035A0268243FACE848A78FC8876CECE4F7ECECBD3/09000885A1AA03C74FC05EBD176F00295738B386.PNG"
- },
- {
   "npCommunicationId": "NPWR09396_00",
   "name": "DRIVECLUB™ BIKES",
   "platform": "PS4",
@@ -6697,27 +6718,6 @@
   },
   "lastUpdated": "2018-05-26T20:31:07Z",
   "icon": "https://image.api.playstation.com/trophy/np/NPWR10022_00_00360B148D42256E87111919541FC4A40FE3150385/505EB6D326B5B37ED7FA91D7A47957B9A83ABBBF.PNG"
- },
- {
-  "npCommunicationId": "NPWR08538_00",
-  "name": "Need for Speed™",
-  "platform": "PS4",
-  "npServiceName": "trophy",
-  "progress": 2,
-  "defined": {
-   "bronze": 23,
-   "silver": 19,
-   "gold": 3,
-   "platinum": 1
-  },
-  "earned": {
-   "bronze": 2,
-   "silver": 0,
-   "gold": 0,
-   "platinum": 0
-  },
-  "lastUpdated": "2018-05-23T08:23:56Z",
-  "icon": "https://image.api.playstation.com/trophy/np/NPWR08538_00_005BCD0C95E2E5EDAB4E272262983CCE2406A84C56/9E030E907739B174AB95B8B95645FBBDADB659BB.PNG"
  },
  {
   "npCommunicationId": "NPWR04671_00",

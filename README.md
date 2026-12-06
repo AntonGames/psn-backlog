@@ -1,21 +1,21 @@
 # PSN бэклог · Anton_games337
 
-Уровень **563** · 🏆 225 · 🥇 1157 · 🥈 3278 · 🥉 8677  
+Уровень **564** · 🏆 225 · 🥇 1157 · 🥈 3281 · 🥉 8679  
 Списков трофеев: **373**, закрыто на 100%: **243**, в бэклоге: **130**  
-Данные PSN: 2026-12-05
+Данные PSN: 2026-12-06
 
 ## Итого осталось
 
 | | Трофеев | Время (оценка) |
 |---|---:|---:|
-| Можно выбить офлайн | 4522 | ~4422 ч |
-| [🌐 Невыбитый онлайн (сервера живы)](ONLINE.md) | 126 | ~208 ч |
-| **Всего выбиваемо** | **4713** | **~4630 ч** |
+| Можно выбить офлайн | 4520 | ~4421 ч |
+| [🌐 Невыбитый онлайн (сервера живы)](ONLINE.md) | 123 | ~208 ч |
+| **Всего выбиваемо** | **4708** | **~4629 ч** |
 | [⛔ Недоступно сейчас (DLC: The Division 2, Astro's Playroom)](UNOBTAINABLE.md#недоступно-сейчас) | 23 | ~21 ч |
 | [💀 Сервера закрыты](UNOBTAINABLE.md#сервера-закрыты) | 0 | — |
 | [🐞 Глючные](UNOBTAINABLE.md#глючные-трофеи) | 0 | — |
 | ❔ Без оценки | 65 | — |
-| Всего невыбитых | 4736 | |
+| Всего невыбитых | 4731 | |
 
 ## ⏰ Ближайшие дедлайны
 
@@ -25,7 +25,7 @@
 
 ## 📉 Динамика
 
-При 20 ч в неделю текущий остаток — это **~232 недель** (≈ 4.4 года).
+При 20 ч в неделю текущий остаток — это **~231 недель** (≈ 4.4 года).
 
 ![Осталось часов в бэклоге](charts/burndown.svg)
 
@@ -33,6 +33,7 @@
 
 | Дата | Выбиваемых трофеев | Осталось ч | Офлайн ч | Онлайн ч | Платин |
 |---|---:|---:|---:|---:|---:|
+| 2026-12-06 | 4708 | 4629 | 4421 | 208 | 225 |
 | 2026-12-05 | 4713 | 4630 | 4422 | 208 | 225 |
 | 2026-12-04 | 4698 | 4742 | 4528 | 213 | 223 |
 | 2026-12-03 | 4709 | 4768 | 4543 | 225 | 223 |
@@ -44,7 +45,6 @@
 | 2026-11-25 | 4754 | 4873 | 4610 | 263 | 222 |
 | 2026-11-24 | 4755 | 4874 | 4611 | 263 | 222 |
 | 2026-11-23 | 4756 | 4882 | 4611 | 271 | 222 |
-| 2026-11-22 | 4757 | 4722 | 4451 | 271 | 222 |
 
 Вся история — в [`data/history.csv`](data/history.csv).
 
@@ -106,7 +106,7 @@
 
 | Платформа | Игр в бэклоге | Выбиваемых трофеев | ~ч |
 |---|---:|---:|---:|
-| PS4 | 75 | 3008 | 3004 |
+| PS4 | 75 | 3003 | 3003 |
 | PS3 | 24 | 832 | 742 |
 | PS5 | 15 | 474 | 486 |
 | PS Vita | 16 | 399 | 399 |
@@ -192,9 +192,9 @@
 | 73 | [Uncharted 4: A Thief’s End](games/uncharted-4-a-thiefs-end-ps4.md) ⚠ | PS4 | 16/68 (20%) | ❌ | **34 ч** | 31 | 3 |  |  | 4-5/10 |
 | 74 | [Sleeping Dogs: Definitive Edition](games/sleeping-dogs-definitive-edition-ps4.md) | PS4 | 12/60 (13%) | ❌ | **34 ч** | 34 | 0 |  | 8.5 ч | 4/10 |
 | 75 | [Uncharted 2: Among Thieves Remastered](games/uncharted-2-among-thieves-remastered-ps4.md) | PS4 | 7/53 (9%) | ❌ | **34 ч** | 34 | 0 |  |  | 4/10 (plat); Brutal + <3:30 speedrun ~6/10 |
-| 76 | [Marvel Ultimate Alliance](games/marvel-ultimate-alliance-ps4.md) | PS4 | 5/59 (6%) | ❌ | **35 ч** | 35 | 0 |  |  | 4/10 (grindy, not hard) |
-| 77 | [Far Cry 2](games/far-cry-2-ps3.md) | PS3 | 15/49 (35%) | ❌ | **36 ч** | 36 | 0 |  |  |  |
-| 78 | [DRIVECLUB](games/driveclub-ps4.md) | PS4 | 27/128 (20%) | ❌ | **36 ч** | 36 | 0 |  | 67 ч |  |
+| 76 | [DRIVECLUB](games/driveclub-ps4.md) | PS4 | 29/128 (21%) | ❌ | **35 ч** | 35 | 0 |  | 67 ч |  |
+| 77 | [Marvel Ultimate Alliance](games/marvel-ultimate-alliance-ps4.md) | PS4 | 5/59 (6%) | ❌ | **35 ч** | 35 | 0 |  |  | 4/10 (grindy, not hard) |
+| 78 | [Far Cry 2](games/far-cry-2-ps3.md) | PS3 | 15/49 (35%) | ❌ | **36 ч** | 36 | 0 |  |  |  |
 | 79 | [Far Cry 4](games/far-cry-4-ps3.md) | PS3 | 10/58 (15%) | ❌ | **36 ч** | 36 | 0 |  |  | 4/10 |
 | 80 | [Assassin's Creed III](games/assassins-creed-iii-ps3.md) | PS3 | 31/65 (51%) | ❌ | **37 ч** | 37 | 0 |  |  | 5/10 |
 | 81 | [DEAD OR ALIVE Xtreme 3 Venus](games/dead-or-alive-xtreme-3-venus-psvita.md) | PSVITA | 24/50 (38%) | ❌ | **38 ч** | 38 | 0 |  |  |  |
@@ -203,7 +203,7 @@
 | 84 | [虚拟现实乐园](games/game-ps4.md) | PS4 | 2/22 (4%) | ❌ | **38 ч** | 38 | 0 |  |  | 6/10 (PlatPrices) |
 | 85 | [AC Brotherhood](games/ac-brotherhood-ps3.md) | PS3 | 10/61 (14%) | ❌ | **39 ч** | 39 | 0 |  |  | 3/10 |
 | 86 | [Deus Ex: Mankind Divided](games/deus-ex-mankind-divided-ps4.md) | PS4 | 18/82 (16%) | ❌ | **40 ч** | 40 | 0 |  | 19 ч | 4.5/10 |
-| 87 | [Need for Speed](games/need-for-speed-ps4.md) ⚠ | PS4 | 2/46 (2%) | ❌ | **42 ч** | 0 | 42 |  | 0.8 ч | 4/10 |
+| 87 | [Need for Speed](games/need-for-speed-ps4.md) ⚠ | PS4 | 5/46 (7%) | ❌ | **42 ч** | 0 | 42 |  | 6.1 ч | 4/10 |
 | 88 | [Assassin's Creed Chronicles](games/assassins-creed-chronicles-psvita.md) | PSVITA | 1/55 (1%) | ❌ | **42 ч** | 42 | 0 |  |  | 6/10 |
 | 89 | [Tom Clancy's Splinter Cell Blacklist](games/tom-clancys-splinter-cell-blacklist-ps3.md) | PS3 | 15/48 (34%) | ❌ | **43 ч** | 43 | 0 |  |  |  |
 | 90 | [Assassin's Creed IV Black Flag](games/assassins-creed-iv-black-flag-ps4.md) | PS4 | 27/61 (34%) | ❌ | **43 ч** | 43 | 0 |  | 95 ч | 4/10 |

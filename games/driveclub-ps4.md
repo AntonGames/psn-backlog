@@ -2,12 +2,12 @@
 
 <img src="https://image.api.playstation.com/trophy/np/NPWR05254_00_0035A0268243FACE848A78FC8876CECE4F7ECECBD3/09000885A1AA03C74FC05EBD176F00295738B386.PNG" height="96" alt="">
 
-**Прогресс:** 27/128 (20%) `██░░░░░░░░` · **Платина:** ❌
+**Прогресс:** 29/128 (21%) `██░░░░░░░░` · **Платина:** ❌
 
 | Параметр | Значение |
 |---|---|
-| Осталось (оценка) | **~36 ч** (разброс 25–50 ч) |
-| Из них офлайн / онлайн | 36 ч / 0 ч |
+| Осталось (оценка) | **~35 ч** (разброс 25–50 ч) |
+| Из них офлайн / онлайн | 35 ч / 0 ч |
 | Время на 100% по гайду | ~54 base plat (PlatPursuit est.); 90-110 incl. all DLC (est.) ч |
 | Сложность по гайду | ? |
 | Онлайн-сервера | 🔴 закрыты Sony shut down DRIVECLUB / DRIVECLUB VR / DRIVECLUB Bikes servers on 31 Mar 2020 (announced Mar 2019; store delisting of games + all DLC/season passes on 31 Aug 2019). Offline/single-player and trophies for offline modes still work (gtplanet, pushsquare, gamesradar). User already has all base online trophies (23/27 base), remaining ones are offline. |
@@ -21,20 +21,18 @@
 
 ## Невыбитые трофеи
 
-### Основная игра — 23/27
+### Основная игра — 24/27
 
 | | Трофей | Описание | Категория | ~ч | Редкость | Заметка |
 |---|---|---|---|---|---|---|
 | 🏆 | #UniteInSpeed | Collect all of the other trophies. | офлайн |  | 0.4% | Platinum - base group only; all online base trophies already earned, so still obtainable |
-| 🥈 | Full House | Win a Race in each class of vehicle: Hot Hatch, Performance, Sports, Super and Hyper. | офлайн | 0.5 | 9.3% | Win a race in each car class (single events/Tour) |
 | 🥇 | Hoon-a-tic | Rack up 1 million drift points in total. | офлайн | 2 | 3.4% | Cumulative 1M drift points; drift events / long drift sections |
 | 🥇 | Welcome To The Limit | Reach Driver Level 50 | офлайн | 6 | 2% | Driver Level 50 - grind fame offline; DLC tours give a lot of fame (residual hours shown) |
 
-### DLC: DRIVECLUB™ Tour — 3/5
+### DLC: DRIVECLUB™ Tour — 4/5
 
 | | Трофей | Описание | Категория | ~ч | Редкость | Заметка |
 |---|---|---|---|---|---|---|
-| 🥈 | The Professional Trophy | Win 'The Professional Trophy' event in Tour on gold star difficulty. | офлайн | 0.5 | 3.9% | DLC: free (DRIVECLUB Tour). Tour championship on gold star difficulty (hard AI) |
 | 🥇 | The Legend Trophy | Win 'The Legend Trophy' event in Tour on gold star difficulty. | офлайн | 1.5 | 2.8% | DLC: free (DRIVECLUB Tour). Tour championship on gold star difficulty (hard AI) |
 
 ### DLC: Ignition — 0/5

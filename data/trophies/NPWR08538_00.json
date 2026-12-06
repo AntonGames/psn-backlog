@@ -43,9 +43,9 @@
    "detail": "Reach REP Level 10",
    "group": "default",
    "hidden": false,
-   "earned": false,
-   "earnedAt": null,
-   "rarity": 55.1
+   "earned": true,
+   "earnedAt": "2026-12-05T18:52:22Z",
+   "rarity": 55
   },
   {
    "id": 3,
@@ -56,7 +56,7 @@
    "hidden": false,
    "earned": false,
    "earnedAt": null,
-   "rarity": 39.9
+   "rarity": 39.8
   },
   {
    "id": 4,
@@ -67,7 +67,7 @@
    "hidden": false,
    "earned": false,
    "earnedAt": null,
-   "rarity": 17.2
+   "rarity": 17.1
   },
   {
    "id": 5,
@@ -155,7 +155,7 @@
    "hidden": false,
    "earned": false,
    "earnedAt": null,
-   "rarity": 22.2
+   "rarity": 22.1
   },
   {
    "id": 13,
@@ -241,8 +241,8 @@
    "detail": "Win any event with a tuned car",
    "group": "default",
    "hidden": false,
-   "earned": false,
-   "earnedAt": null,
+   "earned": true,
+   "earnedAt": "2026-12-05T17:33:48Z",
    "rarity": 55.4
   },
   {
@@ -276,7 +276,7 @@
    "hidden": false,
    "earned": false,
    "earnedAt": null,
-   "rarity": 35.5
+   "rarity": 35.4
   },
   {
    "id": 24,
@@ -287,7 +287,7 @@
    "hidden": false,
    "earned": false,
    "earnedAt": null,
-   "rarity": 20.9
+   "rarity": 20.8
   },
   {
    "id": 25,
@@ -298,7 +298,7 @@
    "hidden": false,
    "earned": false,
    "earnedAt": null,
-   "rarity": 49
+   "rarity": 48.9
   },
   {
    "id": 26,
@@ -318,8 +318,8 @@
    "detail": "Take your first snapshot",
    "group": "default",
    "hidden": false,
-   "earned": false,
-   "earnedAt": null,
+   "earned": true,
+   "earnedAt": "2026-12-05T13:53:36Z",
    "rarity": 72
   },
   {
@@ -331,7 +331,7 @@
    "hidden": false,
    "earned": false,
    "earnedAt": null,
-   "rarity": 35
+   "rarity": 34.9
   },
   {
    "id": 29,
@@ -353,7 +353,7 @@
    "hidden": false,
    "earned": false,
    "earnedAt": null,
-   "rarity": 35.8
+   "rarity": 35.7
   },
   {
    "id": 31,
@@ -364,7 +364,7 @@
    "hidden": false,
    "earned": false,
    "earnedAt": null,
-   "rarity": 13.4
+   "rarity": 13.3
   },
   {
    "id": 32,
@@ -463,7 +463,7 @@
    "hidden": false,
    "earned": false,
    "earnedAt": null,
-   "rarity": 12.4
+   "rarity": 12.3
   },
   {
    "id": 41,
