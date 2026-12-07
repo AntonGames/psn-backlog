@@ -2,16 +2,16 @@
 
 <img src="https://image.api.playstation.com/trophy/np/NPWR08538_00_005BCD0C95E2E5EDAB4E272262983CCE2406A84C56/9E030E907739B174AB95B8B95645FBBDADB659BB.PNG" height="96" alt="">
 
-**Прогресс:** 5/46 (7%) `█░░░░░░░░░` · **Платина:** ❌
+**Прогресс:** 7/46 (10%) `█░░░░░░░░░` · **Платина:** ❌
 
 | Параметр | Значение |
 |---|---|
-| Осталось (оценка) | **~42 ч** (разброс 32–60 ч) |
-| Из них офлайн / онлайн | 0 ч / 42 ч |
+| Осталось (оценка) | **~41 ч** (разброс 32–60 ч) |
+| Из них офлайн / онлайн | 0 ч / 41 ч |
 | Время на 100% по гайду | 30-45 ч |
 | Сложность по гайду | 4/10 |
 | Онлайн-сервера | 🟢 работают Проверено 01.12.2026: новых анонсов закрытия нет (также 23.11, 16.11 и 11.11). Ранее (09.11.2026): Серверы NFS (2015) работают: платину на PS4 получали 19.10, 22.10, 26.10 и 06.11.2026 (Stratege), а без серверов игра даже не запускается. Игры нет в списке закрытий EA, TechTimes (17.10.2026) пишет, что даты закрытия нет. Риск остаётся: Rivals EA закрыла 07.10.2025, так что платину лучше не откладывать. |
-| Наиграно (PSN) | 6.1 ч |
+| Наиграно (PSN) | 8.1 ч |
 | Нужен интернет даже для соло | да |
 | Уверенность оценки | medium |
 
@@ -21,7 +21,7 @@
 
 ## Невыбитые трофеи
 
-### Основная игра — 4/31
+### Основная игра — 5/31
 
 | | Трофей | Описание | Категория | ~ч | Редкость | Заметка |
 |---|---|---|---|---|---|---|
@@ -36,7 +36,6 @@
 | 🥈 | Fulfilling The Need | Become a Speed Icon | 🌐 онлайн | 1.5 | 15.1% | [always-online] Speed Icon |
 | 🥈 | The Hoonigan | Become a Style Icon | 🌐 онлайн | 1.5 | 15.5% | [always-online] Style Icon |
 | 🥈 | Single Take Star | Complete a single-take of Ken's Gymkhana | 🌐 онлайн | 1 | 22.1% | [always-online] Gymkhana single take |
-| 🥉 | Unstoppable | Beat the Outlaw's "2 roadblocks in a pursuit" challenge | 🌐 онлайн | 0.5 | 19.4% | [always-online] Outlaw story |
 | 🥈 | Surprised? Me Neither | Uncover the truth about the Outlaw | 🌐 онлайн | 1 | 12.9% | [always-online] Outlaw story |
 | 🥈 | Above The Law | Become an Outlaw Icon | 🌐 онлайн | 1 | 10.4% | [always-online] Outlaw Icon |
 | 🥉 | One For All... | Find yourself a crew | 🌐 онлайн | 0.5 | 37% | [always-online] Crew story |
@@ -53,7 +52,7 @@
 | 🥈 | Full Power | Equip top end performance parts to each category of a car | 🌐 онлайн | 0.5 | 12.4% | [always-online] |
 | 🥉 | Training Wheels Off | Learn to drive with style | 🌐 онлайн |  | 35.7% | [always-online] |
 
-### DLC: Living Game — 1/12
+### DLC: Living Game — 2/12
 
 | | Трофей | Описание | Категория | ~ч | Редкость | Заметка |
 |---|---|---|---|---|---|---|
@@ -65,7 +64,6 @@
 | 🥉 | Zero To Hero | Win an event in Eddie's Car | 🌐 онлайн | 0.3 | 3.4% | DLC: free update. [always-online] |
 | 🥉 | Wrap Artist | Share a Wrap with the Need for Speed™ Community | 🌐 онлайн | 0.3 | 10.8% | DLC: free update. [always-online] Share a wrap (online feature, solo) |
 | 🥉 | Climbing the Ranks | Reach Monthly Rank 10 by Completing Daily Challenges | 🌐 онлайн | 1 | 11.3% | DLC: free update. [always-online] Monthly rank 10 via dailies within one month: time-gated |
-| 🥉 | Filter Addict | Take a Snapshot with a Filter in Snapshot Pro Mode | 🌐 онлайн | 0.1 | 5.4% | DLC: free update. [always-online] |
 | 🥉 | Kustom Kar | Buy your first Hot Rod | 🌐 онлайн | 0.2 | 12.3% | DLC: free update. [always-online] |
 | 🥉 | Drag Queen | Win five Drag Race events | 🌐 онлайн | 0.5 | 11.4% | DLC: free update. [always-online] 5 drag wins |
 

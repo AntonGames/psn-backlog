@@ -164,8 +164,8 @@
    "detail": "Beat the Outlaw's \"2 roadblocks in a pursuit\" challenge",
    "group": "default",
    "hidden": false,
-   "earned": false,
-   "earnedAt": null,
+   "earned": true,
+   "earnedAt": "2026-12-06T15:52:49Z",
    "rarity": 19.4
   },
   {
@@ -450,8 +450,8 @@
    "detail": "Take a Snapshot with a Filter in Snapshot Pro Mode",
    "group": "001",
    "hidden": false,
-   "earned": false,
-   "earnedAt": null,
+   "earned": true,
+   "earnedAt": "2026-12-06T14:44:25Z",
    "rarity": 5.4
   },
   {

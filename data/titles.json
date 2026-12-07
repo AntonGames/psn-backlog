@@ -1,5 +1,68 @@
 [
  {
+  "npCommunicationId": "NPWR21085_00",
+  "name": "Grand Theft Auto VI",
+  "platform": "PS5",
+  "npServiceName": "trophy2",
+  "progress": 17,
+  "defined": {
+   "bronze": 46,
+   "silver": 6,
+   "gold": 2,
+   "platinum": 1
+  },
+  "earned": {
+   "bronze": 12,
+   "silver": 0,
+   "gold": 0,
+   "platinum": 0
+  },
+  "lastUpdated": "2026-12-06T19:54:53Z",
+  "icon": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR21085_00/a71143e7-a67a-434e-b61d-38653cf9608f.png"
+ },
+ {
+  "npCommunicationId": "NPWR08538_00",
+  "name": "Need for Speed™",
+  "platform": "PS4",
+  "npServiceName": "trophy",
+  "progress": 10,
+  "defined": {
+   "bronze": 23,
+   "silver": 19,
+   "gold": 3,
+   "platinum": 1
+  },
+  "earned": {
+   "bronze": 6,
+   "silver": 1,
+   "gold": 0,
+   "platinum": 0
+  },
+  "lastUpdated": "2026-12-06T15:52:51Z",
+  "icon": "https://image.api.playstation.com/trophy/np/NPWR08538_00_005BCD0C95E2E5EDAB4E272262983CCE2406A84C56/9E030E907739B174AB95B8B95645FBBDADB659BB.PNG"
+ },
+ {
+  "npCommunicationId": "NPWR07329_00",
+  "name": "PROJECT CARS PERFECT EDITION",
+  "platform": "PS4",
+  "npServiceName": "trophy",
+  "progress": 100,
+  "defined": {
+   "bronze": 34,
+   "silver": 6,
+   "gold": 4,
+   "platinum": 1
+  },
+  "earned": {
+   "bronze": 34,
+   "silver": 6,
+   "gold": 4,
+   "platinum": 1
+  },
+  "lastUpdated": "2026-12-06T14:11:09Z",
+  "icon": "https://image.api.playstation.com/trophy/np/NPWR07329_00_006694C3537CED0546995BE4DDD7AE9252860918B2/13C671601661D6D9567DF77A4CCB70BDA153A4BD.PNG"
+ },
+ {
   "npCommunicationId": "NPWR05254_00",
   "name": "DRIVECLUB™",
   "platform": "PS4",
@@ -19,48 +82,6 @@
   },
   "lastUpdated": "2026-12-05T19:25:35Z",
   "icon": "https://image.api.playstation.com/trophy/np/NPWR05254_00_0035A0268243FACE848A78FC8876CECE4F7ECECBD3/09000885A1AA03C74FC05EBD176F00295738B386.PNG"
- },
- {
-  "npCommunicationId": "NPWR08538_00",
-  "name": "Need for Speed™",
-  "platform": "PS4",
-  "npServiceName": "trophy",
-  "progress": 7,
-  "defined": {
-   "bronze": 23,
-   "silver": 19,
-   "gold": 3,
-   "platinum": 1
-  },
-  "earned": {
-   "bronze": 4,
-   "silver": 1,
-   "gold": 0,
-   "platinum": 0
-  },
-  "lastUpdated": "2026-12-05T18:52:24Z",
-  "icon": "https://image.api.playstation.com/trophy/np/NPWR08538_00_005BCD0C95E2E5EDAB4E272262983CCE2406A84C56/9E030E907739B174AB95B8B95645FBBDADB659BB.PNG"
- },
- {
-  "npCommunicationId": "NPWR07329_00",
-  "name": "PROJECT CARS PERFECT EDITION",
-  "platform": "PS4",
-  "npServiceName": "trophy",
-  "progress": 97,
-  "defined": {
-   "bronze": 34,
-   "silver": 6,
-   "gold": 4,
-   "platinum": 1
-  },
-  "earned": {
-   "bronze": 34,
-   "silver": 5,
-   "gold": 4,
-   "platinum": 0
-  },
-  "lastUpdated": "2026-12-05T11:28:36Z",
-  "icon": "https://image.api.playstation.com/trophy/np/NPWR07329_00_006694C3537CED0546995BE4DDD7AE9252860918B2/13C671601661D6D9567DF77A4CCB70BDA153A4BD.PNG"
  },
  {
   "npCommunicationId": "NPWR10646_00",
@@ -250,27 +271,6 @@
   },
   "lastUpdated": "2026-12-01T05:35:07Z",
   "icon": "https://image.api.playstation.com/trophy/np/NPWR13993_00_00695E1B2A81C8D8739EE6201E5BB03D090093A3F6/472BD30AD8B8A81D2CE4A79D1D01C4264C36EC06.PNG"
- },
- {
-  "npCommunicationId": "NPWR21085_00",
-  "name": "Grand Theft Auto VI",
-  "platform": "PS5",
-  "npServiceName": "trophy2",
-  "progress": 17,
-  "defined": {
-   "bronze": 46,
-   "silver": 6,
-   "gold": 2,
-   "platinum": 1
-  },
-  "earned": {
-   "bronze": 12,
-   "silver": 0,
-   "gold": 0,
-   "platinum": 0
-  },
-  "lastUpdated": "2026-11-29T14:48:56Z",
-  "icon": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR21085_00/a71143e7-a67a-434e-b61d-38653cf9608f.png"
  },
  {
   "npCommunicationId": "NPWR08934_00",

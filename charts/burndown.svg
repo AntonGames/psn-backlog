@@ -1,22 +1,24 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 300" width="720" height="300" role="img" aria-label="Осталось часов в бэклоге: 4629 ч на 2026-12-06">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 300" width="720" height="300" role="img" aria-label="Осталось часов в бэклоге: 4604 ч на 2026-12-07">
 <style>.bg{fill:#fcfcfb}.t1{fill:#0b0b0b}.t2{fill:#52514e}.grid{stroke:#e4e3de}.pace{stroke:#8d8b84}.ln{stroke:#2a78d6}.dot{fill:#2a78d6;stroke:#fcfcfb}@media (prefers-color-scheme:dark){.bg{fill:#1a1a19}.t1{fill:#f0efec}.t2{fill:#c3c2b7}.grid{stroke:#3a3a37}.pace{stroke:#8f8e86}.ln{stroke:#3987e5}.dot{fill:#3987e5;stroke:#1a1a19}}text{font-family:-apple-system,Segoe UI,Roboto,Helvetica,Arial,sans-serif}</style>
 <rect class="bg" width="720" height="300" rx="8"/>
 <text class="t1" x="64" y="26" font-size="16" font-weight="600">Осталось часов в бэклоге</text>
 <text class="t2" x="64" y="44" font-size="12">пунктир — темп 20 ч в неделю от первой точки</text>
 <line class="grid" x1="64" x2="628" y1="260.0" y2="260.0" stroke-width="1"/>
-<text class="t2" x="56" y="264.0" font-size="11" text-anchor="end">4600</text>
-<line class="grid" x1="64" x2="628" y1="209.0" y2="209.0" stroke-width="1"/>
-<text class="t2" x="56" y="213.0" font-size="11" text-anchor="end">4700</text>
-<line class="grid" x1="64" x2="628" y1="158.0" y2="158.0" stroke-width="1"/>
-<text class="t2" x="56" y="162.0" font-size="11" text-anchor="end">4800</text>
-<line class="grid" x1="64" x2="628" y1="107.0" y2="107.0" stroke-width="1"/>
-<text class="t2" x="56" y="111.0" font-size="11" text-anchor="end">4900</text>
+<text class="t2" x="56" y="264.0" font-size="11" text-anchor="end">4500</text>
+<line class="grid" x1="64" x2="628" y1="219.2" y2="219.2" stroke-width="1"/>
+<text class="t2" x="56" y="223.2" font-size="11" text-anchor="end">4600</text>
+<line class="grid" x1="64" x2="628" y1="178.4" y2="178.4" stroke-width="1"/>
+<text class="t2" x="56" y="182.4" font-size="11" text-anchor="end">4700</text>
+<line class="grid" x1="64" x2="628" y1="137.6" y2="137.6" stroke-width="1"/>
+<text class="t2" x="56" y="141.6" font-size="11" text-anchor="end">4800</text>
+<line class="grid" x1="64" x2="628" y1="96.8" y2="96.8" stroke-width="1"/>
+<text class="t2" x="56" y="100.8" font-size="11" text-anchor="end">4900</text>
 <line class="grid" x1="64" x2="628" y1="56.0" y2="56.0" stroke-width="1"/>
 <text class="t2" x="56" y="60.0" font-size="11" text-anchor="end">5000</text>
 <text class="t2" x="64.0" y="286" font-size="11" text-anchor="start">09.11.26</text>
-<text class="t2" x="628.0" y="286" font-size="11" text-anchor="end">06.12.26</text>
-<line class="pace" x1="64.0" y1="119.2" x2="628.0" y2="158.6" stroke-width="1.5" stroke-dasharray="5 5"/>
-<polyline class="ln" fill="none" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" points="64.0,119.2 105.8,100.4 126.7,100.9 147.6,103.9 168.4,103.9 189.3,132.5 210.2,150.3 231.1,182.5 252.0,185.5 272.9,197.8 293.8,197.8 314.7,197.8 335.6,197.8 356.4,116.2 377.3,120.3 398.2,120.8 419.1,120.8 440.0,132.0 460.9,132.0 481.8,132.5 523.6,155.4 565.3,174.3 586.2,187.6 607.1,244.7 628.0,245.2"/>
-<circle class="dot" cx="628.0" cy="245.2" r="4.5" stroke-width="2"/>
-<text class="t1" x="638.0" y="237.2" font-size="13" font-weight="600">4629 ч</text>
+<text class="t2" x="628.0" y="286" font-size="11" text-anchor="end">07.12.26</text>
+<line class="pace" x1="64.0" y1="106.6" x2="628.0" y2="139.2" stroke-width="1.5" stroke-dasharray="5 5"/>
+<polyline class="ln" fill="none" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" points="64.0,106.6 104.3,91.5 124.4,91.9 144.6,94.4 164.7,94.4 184.9,117.2 205.0,131.5 225.1,157.2 245.3,159.6 265.4,169.4 285.6,169.4 305.7,169.4 325.9,169.4 346.0,104.1 366.1,107.4 386.3,107.8 406.4,107.8 426.6,116.8 446.7,116.8 466.9,117.2 507.1,135.6 547.4,150.7 567.6,161.3 587.7,207.0 607.9,207.4 628.0,217.6"/>
+<circle class="dot" cx="628.0" cy="217.6" r="4.5" stroke-width="2"/>
+<text class="t1" x="638.0" y="209.6" font-size="13" font-weight="600">4604 ч</text>
 </svg>
