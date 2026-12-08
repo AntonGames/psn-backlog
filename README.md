@@ -1,6 +1,6 @@
 # PSN бэклог · Anton_games337
 
-Уровень **566** · 🏆 227 · 🥇 1180 · 🥈 3323 · 🥉 8726  
+Уровень **567** · 🏆 227 · 🥇 1186 · 🥈 3333 · 🥉 8735  
 Списков трофеев: **373**, закрыто на 100%: **245**, в бэклоге: **128**  
 Данные PSN: 2026-12-08
 
@@ -8,13 +8,13 @@
 
 | | Трофеев | Время (оценка) |
 |---|---:|---:|
-| Можно выбить офлайн | 4474 | ~4399 ч |
+| Можно выбить офлайн | 4449 | ~4383 ч |
 | [🌐 Невыбитый онлайн (сервера живы)](ONLINE.md) | 120 | ~207 ч |
-| **Всего выбиваемо** | **4594** | **~4606 ч** |
+| **Всего выбиваемо** | **4569** | **~4591 ч** |
 | [⛔ Недоступно сейчас (DLC: The Division 2, Astro's Playroom)](UNOBTAINABLE.md#недоступно-сейчас) | 23 | ~21 ч |
 | [💀 Сервера закрыты](UNOBTAINABLE.md#сервера-закрыты) | 0 | — |
 | [🐞 Глючные](UNOBTAINABLE.md#глючные-трофеи) | 0 | — |
-| Всего невыбитых | 4617 | |
+| Всего невыбитых | 4592 | |
 
 ## ⏰ Ближайшие дедлайны
 
@@ -32,7 +32,7 @@
 
 | Дата | Выбиваемых трофеев | Осталось ч | Офлайн ч | Онлайн ч | Платин |
 |---|---:|---:|---:|---:|---:|
-| 2026-12-08 | 4594 | 4606 | 4399 | 207 | 227 |
+| 2026-12-08 | 4569 | 4591 | 4383 | 207 | 227 |
 | 2026-12-07 | 4704 | 4646 | 4438 | 207 | 226 |
 | 2026-12-06 | 4708 | 4629 | 4421 | 208 | 225 |
 | 2026-12-05 | 4713 | 4630 | 4422 | 208 | 225 |
@@ -66,7 +66,7 @@
 - [Back to the Future - Episode 1: It's About Time](games/back-to-the-future-episode-1-its-about-time-ps3.md) · PS3 — ~2 ч, осталось 8 трофеев
 - [Paranormal Activity](games/paranormal-activity-ps4.md) · PS4 — ~3 ч, осталось 11 трофеев
 
-<details><summary>💲 Платные DLC в остатке (покупка на Anton_gamesTR + шаринг) (25 игр, 415 трофеев, ~355 ч)</summary>
+<details><summary>💲 Платные DLC в остатке (покупка на Anton_gamesTR + шаринг) (24 игры, 411 трофеев, ~353 ч)</summary>
 
 | Игра | Платформа | Трофеев | ~ч | DLC |
 |---|---|---:|---:|---|
@@ -93,7 +93,6 @@
 | [Far Cry 4](games/far-cry-4-ps4.md) | PS4 | 7 | 5.5 | Valley of the Yetis |
 | [Outlast](games/outlast-ps4.md) | PS4 | 6 | 5.1 | Outlast: Whistleblower |
 | [Arizona Sunshine](games/arizona-sunshine-ps4.md) | PS4 | 6 | 5 | Dead Man DLC |
-| [DRIVECLUB BIKES](games/driveclub-bikes-ps4.md) | PS4 | 4 | 2.1 | Suzuki bike pack |
 | [Resident Evil 4](games/resident-evil-4-ps5.md) | PS5 | 7 | 0.5 | Separate Ways |
 
 Если DLC купить нельзя (шаринг не работает, как у The Division 2), отметьте его группу в `data/overrides.json` → `unobtainable_groups`.
@@ -104,7 +103,7 @@
 
 | Платформа | Игр в бэклоге | Выбиваемых трофеев | ~ч |
 |---|---:|---:|---:|
-| PS4 | 73 | 2889 | 2938 |
+| PS4 | 73 | 2864 | 2922 |
 | PS3 | 24 | 832 | 784 |
 | PS5 | 15 | 474 | 486 |
 | PS Vita | 16 | 399 | 399 |
@@ -121,43 +120,43 @@
 | 4 | [Paranormal Activity](games/paranormal-activity-ps4.md) | PS4 | 1/12 (9%) | ❌ | **3 ч** | 3 | 0 |  |  | 4.75/10 (Stratege votes) |
 | 5 | [Grand Theft Auto V](games/grand-theft-auto-v-ps5.md) | PS5 | 39/78 (50%) | ❌ | **4.4 ч** 🔁 | 4.4 | 0 |  | 54 ч | 5/10 |
 | 6 | [Call of Duty Modern Warfare II](games/call-of-duty-modern-warfare-ii-ps5-npwr50314_00.md) | PS5 | 12/25 (51%) | ❌ | **4.5 ч** | 4.5 | 0 |  | 15 ч | 5/10 |
-| 7 | [Journey](games/journey-ps4.md) ⚠ | PS4 | 2/14 (9%) | — | **6.4 ч** | 3.9 | 2.5 |  | 3.9 ч |  |
-| 8 | [Battlefield 3](games/battlefield-3-ps3.md) | PS3 | 43/64 (73%) | ❌ | **9 ч** | 9 | 0 |  |  | 3/10 (remaining campaign part) |
-| 9 | [The Order: 1886](games/the-order-1886-ps4.md) | PS4 | 7/22 (37%) | ❌ | **10 ч** | 10 | 0 |  | 11 ч | 2/10 |
-| 10 | [Lemmings Touch](games/lemmings-touch-psvita.md) | PSVITA | 13/27 (26%) | ❌ | **10 ч** | 10 | 0 |  |  | 4/10 |
-| 11 | [Ratchet & Clank: Full Frontal Assault](games/ratchet-clank-full-frontal-assault-ps3-psvita.md) | PS3,PSVITA | 8/23 (23%) | ❌ | **11 ч** | 11 | 0 |  |  |  |
-| 12 | [Tom Clancy's Ghost Recon Future Soldier](games/tom-clancys-ghost-recon-future-soldier-ps3.md) | PS3 | 53/60 (85%) | ❌ | **11 ч** | 11 | 0 |  |  | 5/10 |
-| 13 | [Child of Light](games/child-of-light-psvita.md) | PSVITA | 7/20 (33%) | — | **11 ч** | 11 | 0 |  |  | 2/10 |
-| 14 | [Titanfall 2](games/titanfall-2-ps4.md) ⚠ | PS4 | 7/51 (10%) | ❌ | **11 ч** | 10 | 0.5 |  |  | 5/10 |
-| 15 | [Outlast](games/outlast-ps4.md) | PS4 | 5/14 (18%) | — | **12 ч** | 12 | 0 |  | 10 ч | 3/10 |
-| 16 | [Resident Evil 4](games/resident-evil-4-ps4.md) | PS4 | 40/47 (84%) | ✅ | **12 ч** | 12 | 0 |  | 72 ч | 4/10 (Separate Ways) |
-| 17 | [Battlefield: Bad Company 2](games/battlefield-bad-company-2-ps3.md) | PS3 | 45/73 (60%) | ❌ | **12 ч** | 12 | 0 |  |  |  |
-| 18 | [METAL GEAR SOLID V: GROUND ZEROES](games/metal-gear-solid-v-ground-zeroes-ps4.md) | PS4 | 2/15 (9%) | — | **12 ч** | 12 | 0 |  | 9.2 ч | 4/10 |
-| 19 | [Murdered: Soul Suspect](games/murdered-soul-suspect-ps4.md) | PS4 | 4/49 (7%) | ❌ | **12 ч** | 12 | 0 |  | 0.8 ч | 2/10 |
-| 20 | [Batman: Arkham Origins Blackgate](games/batman-arkham-origins-blackgate-psvita.md) | PSVITA | 3/31 (4%) | ❌ | **12 ч** | 12 | 0 |  |  | 4/10 |
-| 21 | [Unravel](games/unravel-ps4.md) | PS4 | 7/26 (14%) | ❌ | **12 ч** | 12 | 0 |  | 12 ч | 4/10 |
-| 22 | [STREET FIGHTER X TEKKEN](games/street-fighter-x-tekken-psvita.md) | PSVITA | 47/60 (81%) | ❌ | **13 ч** | 13 | 0 |  |  |  |
-| 23 | [Call of Duty Black Ops 6](games/call-of-duty-black-ops-6-ps5.md) | PS5 | 32/45 (66%) | ❌ | **13 ч** | 13 | 0 |  | 16 ч | 5-6.5/10 (whole list; Zombies EE) |
-| 24 | [Call of Duty: Black Ops](games/call-of-duty-black-ops-ps3.md) | PS3 | 42/71 (53%) | ❌ | **13 ч** | 13 | 0 |  |  | 5-6/10 |
-| 25 | [Ratchet & Clank](games/ratchet-clank-psvita.md) | PSVITA | 1/35 (1%) | ❌ | **14 ч** | 14 | 0 |  |  |  |
-| 26 | [Call of Duty Black Ops 6](games/call-of-duty-black-ops-6-ps4.md) | PS4 | 20/45 (47%) | ❌ | **14 ч** | 14 | 0 |  | 20 ч | 5-6.5/10 (whole list; Zombies EE) |
-| 27 | [Until Dawn](games/until-dawn-ps4.md) | PS4 | 2/19 (4%) | ❌ | **14 ч** | 14 | 0 |  | 41 ч | 2/10 |
-| 28 | [DRIVECLUB VR](games/driveclub-vr-ps4.md) | PS4 | 15/28 (31%) | ❌ | **14 ч** | 14 | 0 |  |  |  |
-| 29 | [Battlefield 4](games/battlefield-4-ps3.md) | PS3 | 30/68 (44%) | ❌ | **15 ч** | 15 | 0 |  |  | 3/10 (campaign part) |
-| 30 | [Call of Duty: Black Ops](games/call-of-duty-black-ops-ps4.md) | PS4 | 31/70 (43%) | ❌ | **15 ч** | 15 | 0 |  | 393 ч | 6/10 |
-| 31 | [Sniper Elite V2 Remastered](games/sniper-elite-v2-remastered-ps4.md) ⚠ | PS4 | 30/48 (54%) | ❌ | **15 ч** | 13 | 2.1 |  | 84 ч | 5/10 |
-| 32 | [Call of Duty: Black Ops](games/call-of-duty-black-ops-ps5.md) | PS5 | 30/70 (42%) | ❌ | **16 ч** | 16 | 0 |  | 55 ч | 6/10 |
-| 33 | [inFAMOUS Second Son](games/infamous-second-son-ps4.md) | PS4 | 18/48 (33%) | ❌ | **16 ч** | 16 | 0 |  |  | 3/10 |
-| 34 | [HITMAN 2 Expansion](games/hitman-2-expansion-ps4.md) | PS4 | 1/21 (2%) | — | **16 ч** | 16 | 0 |  |  |  |
-| 35 | [HEAVY RAIN](games/heavy-rain-ps4.md) | PS4 | 2/57 (2%) | ❌ | **16 ч** | 16 | 0 |  | 4.4 ч | 3/10 |
-| 36 | [The Dark Pictures Anthology: Man of Medan](games/the-dark-pictures-anthology-man-of-medan-ps4.md) | PS4 | 10/31 (34%) | ❌ | **18 ч** | 18 | 0 |  | 3.3 ч | 3/10 |
-| 37 | [DETROIT: BECOME HUMAN](games/detroit-become-human-ps4.md) | PS4 | 11/49 (16%) | ❌ | **18 ч** | 18 | 0 |  | 6.3 ч | 2/10 |
-| 38 | [FARCRY CLASSIC](games/farcry-classic-ps3.md) | PS3 | 2/22 (4%) | ❌ | **18 ч** | 18 | 0 |  |  | 4/10 |
-| 39 | [Arizona Sunshine](games/arizona-sunshine-ps4.md) | PS4 | 7/41 (16%) | ❌ | **20 ч** | 20 | 0 |  |  | 7/10 |
-| 40 | [Call of Duty Modern Warfare II](games/call-of-duty-modern-warfare-ii-ps5.md) | PS5 | 152/176 (88%) | ✅ | **20 ч** | 20 | 0 |  | 15 ч | 5/10 (BO6 campaign part); MW4 6/10 |
-| 41 | [Need for Speed Most Wanted](games/need-for-speed-most-wanted-psvita.md) | PSVITA | 34/47 (67%) | ❌ | **20 ч** | 20 | 0 |  |  |  |
-| 42 | [Battlefield Hardline](games/battlefield-hardline-ps3.md) | PS3 | 25/63 (46%) | ❌ | **20 ч** | 20 | 0 |  |  | 3/10 (single-player part) |
-| 43 | [DRIVECLUB BIKES](games/driveclub-bikes-ps4.md) | PS4 | 22/51 (34%) | ❌ | **21 ч** | 21 | 0 |  |  |  |
+| 7 | [DRIVECLUB BIKES](games/driveclub-bikes-ps4.md) | PS4 | 47/51 (88%) | ❌ | **5.1 ч** | 5.1 | 0 |  |  |  |
+| 8 | [Journey](games/journey-ps4.md) ⚠ | PS4 | 2/14 (9%) | — | **6.4 ч** | 3.9 | 2.5 |  | 3.9 ч |  |
+| 9 | [Battlefield 3](games/battlefield-3-ps3.md) | PS3 | 43/64 (73%) | ❌ | **9 ч** | 9 | 0 |  |  | 3/10 (remaining campaign part) |
+| 10 | [The Order: 1886](games/the-order-1886-ps4.md) | PS4 | 7/22 (37%) | ❌ | **10 ч** | 10 | 0 |  | 11 ч | 2/10 |
+| 11 | [Lemmings Touch](games/lemmings-touch-psvita.md) | PSVITA | 13/27 (26%) | ❌ | **10 ч** | 10 | 0 |  |  | 4/10 |
+| 12 | [Ratchet & Clank: Full Frontal Assault](games/ratchet-clank-full-frontal-assault-ps3-psvita.md) | PS3,PSVITA | 8/23 (23%) | ❌ | **11 ч** | 11 | 0 |  |  |  |
+| 13 | [Tom Clancy's Ghost Recon Future Soldier](games/tom-clancys-ghost-recon-future-soldier-ps3.md) | PS3 | 53/60 (85%) | ❌ | **11 ч** | 11 | 0 |  |  | 5/10 |
+| 14 | [Child of Light](games/child-of-light-psvita.md) | PSVITA | 7/20 (33%) | — | **11 ч** | 11 | 0 |  |  | 2/10 |
+| 15 | [Titanfall 2](games/titanfall-2-ps4.md) ⚠ | PS4 | 7/51 (10%) | ❌ | **11 ч** | 10 | 0.5 |  |  | 5/10 |
+| 16 | [Outlast](games/outlast-ps4.md) | PS4 | 5/14 (18%) | — | **12 ч** | 12 | 0 |  | 10 ч | 3/10 |
+| 17 | [Resident Evil 4](games/resident-evil-4-ps4.md) | PS4 | 40/47 (84%) | ✅ | **12 ч** | 12 | 0 |  | 72 ч | 4/10 (Separate Ways) |
+| 18 | [Battlefield: Bad Company 2](games/battlefield-bad-company-2-ps3.md) | PS3 | 45/73 (60%) | ❌ | **12 ч** | 12 | 0 |  |  |  |
+| 19 | [METAL GEAR SOLID V: GROUND ZEROES](games/metal-gear-solid-v-ground-zeroes-ps4.md) | PS4 | 2/15 (9%) | — | **12 ч** | 12 | 0 |  | 9.2 ч | 4/10 |
+| 20 | [Murdered: Soul Suspect](games/murdered-soul-suspect-ps4.md) | PS4 | 4/49 (7%) | ❌ | **12 ч** | 12 | 0 |  | 0.8 ч | 2/10 |
+| 21 | [Batman: Arkham Origins Blackgate](games/batman-arkham-origins-blackgate-psvita.md) | PSVITA | 3/31 (4%) | ❌ | **12 ч** | 12 | 0 |  |  | 4/10 |
+| 22 | [Unravel](games/unravel-ps4.md) | PS4 | 7/26 (14%) | ❌ | **12 ч** | 12 | 0 |  | 12 ч | 4/10 |
+| 23 | [STREET FIGHTER X TEKKEN](games/street-fighter-x-tekken-psvita.md) | PSVITA | 47/60 (81%) | ❌ | **13 ч** | 13 | 0 |  |  |  |
+| 24 | [Call of Duty Black Ops 6](games/call-of-duty-black-ops-6-ps5.md) | PS5 | 32/45 (66%) | ❌ | **13 ч** | 13 | 0 |  | 16 ч | 5-6.5/10 (whole list; Zombies EE) |
+| 25 | [Call of Duty: Black Ops](games/call-of-duty-black-ops-ps3.md) | PS3 | 42/71 (53%) | ❌ | **13 ч** | 13 | 0 |  |  | 5-6/10 |
+| 26 | [Ratchet & Clank](games/ratchet-clank-psvita.md) | PSVITA | 1/35 (1%) | ❌ | **14 ч** | 14 | 0 |  |  |  |
+| 27 | [Call of Duty Black Ops 6](games/call-of-duty-black-ops-6-ps4.md) | PS4 | 20/45 (47%) | ❌ | **14 ч** | 14 | 0 |  | 20 ч | 5-6.5/10 (whole list; Zombies EE) |
+| 28 | [Until Dawn](games/until-dawn-ps4.md) | PS4 | 2/19 (4%) | ❌ | **14 ч** | 14 | 0 |  | 41 ч | 2/10 |
+| 29 | [DRIVECLUB VR](games/driveclub-vr-ps4.md) | PS4 | 15/28 (31%) | ❌ | **14 ч** | 14 | 0 |  |  |  |
+| 30 | [Battlefield 4](games/battlefield-4-ps3.md) | PS3 | 30/68 (44%) | ❌ | **15 ч** | 15 | 0 |  |  | 3/10 (campaign part) |
+| 31 | [Call of Duty: Black Ops](games/call-of-duty-black-ops-ps4.md) | PS4 | 31/70 (43%) | ❌ | **15 ч** | 15 | 0 |  | 393 ч | 6/10 |
+| 32 | [Sniper Elite V2 Remastered](games/sniper-elite-v2-remastered-ps4.md) ⚠ | PS4 | 30/48 (54%) | ❌ | **15 ч** | 13 | 2.1 |  | 84 ч | 5/10 |
+| 33 | [Call of Duty: Black Ops](games/call-of-duty-black-ops-ps5.md) | PS5 | 30/70 (42%) | ❌ | **16 ч** | 16 | 0 |  | 55 ч | 6/10 |
+| 34 | [inFAMOUS Second Son](games/infamous-second-son-ps4.md) | PS4 | 18/48 (33%) | ❌ | **16 ч** | 16 | 0 |  |  | 3/10 |
+| 35 | [HITMAN 2 Expansion](games/hitman-2-expansion-ps4.md) | PS4 | 1/21 (2%) | — | **16 ч** | 16 | 0 |  |  |  |
+| 36 | [HEAVY RAIN](games/heavy-rain-ps4.md) | PS4 | 2/57 (2%) | ❌ | **16 ч** | 16 | 0 |  | 4.4 ч | 3/10 |
+| 37 | [The Dark Pictures Anthology: Man of Medan](games/the-dark-pictures-anthology-man-of-medan-ps4.md) | PS4 | 10/31 (34%) | ❌ | **18 ч** | 18 | 0 |  | 3.3 ч | 3/10 |
+| 38 | [DETROIT: BECOME HUMAN](games/detroit-become-human-ps4.md) | PS4 | 11/49 (16%) | ❌ | **18 ч** | 18 | 0 |  | 6.3 ч | 2/10 |
+| 39 | [FARCRY CLASSIC](games/farcry-classic-ps3.md) | PS3 | 2/22 (4%) | ❌ | **18 ч** | 18 | 0 |  |  | 4/10 |
+| 40 | [Arizona Sunshine](games/arizona-sunshine-ps4.md) | PS4 | 7/41 (16%) | ❌ | **20 ч** | 20 | 0 |  |  | 7/10 |
+| 41 | [Call of Duty Modern Warfare II](games/call-of-duty-modern-warfare-ii-ps5.md) | PS5 | 152/176 (88%) | ✅ | **20 ч** | 20 | 0 |  | 15 ч | 5/10 (BO6 campaign part); MW4 6/10 |
+| 42 | [Need for Speed Most Wanted](games/need-for-speed-most-wanted-psvita.md) | PSVITA | 34/47 (67%) | ❌ | **20 ч** | 20 | 0 |  |  |  |
+| 43 | [Battlefield Hardline](games/battlefield-hardline-ps3.md) | PS3 | 25/63 (46%) | ❌ | **20 ч** | 20 | 0 |  |  | 3/10 (single-player part) |
 | 44 | [DRAGON BALL FighterZ](games/dragon-ball-fighterz-ps4.md) | PS4 | 16/36 (44%) | ❌ | **21 ч** | 21 | 0 |  | 14 ч | 5/10 |
 | 45 | [WRC 4 FIA WORLD RALLY CHAMPIONSHIP](games/wrc-4-fia-world-rally-championship-psvita.md) | PSVITA | 22/51 (34%) | ❌ | **23 ч** | 23 | 0 |  |  |  |
 | 46 | [DOOM 2](games/doom-2-ps4.md) | PS4 | 7/20 (23%) | ❌ | **23 ч** | 23 | 0 |  |  | 10/10 per PlatPrices (Nightmare co-op) |

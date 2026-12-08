@@ -110,8 +110,8 @@
    "detail": "Win the 'Norway Trophy' event in Tour on gold star difficulty.",
    "group": "default",
    "hidden": false,
-   "earned": false,
-   "earnedAt": null,
+   "earned": true,
+   "earnedAt": "2026-12-08T11:49:24Z",
    "rarity": 22
   },
   {
@@ -143,8 +143,8 @@
    "detail": "Win the 'India Trophy' event in Tour on gold star difficulty.",
    "group": "default",
    "hidden": false,
-   "earned": false,
-   "earnedAt": null,
+   "earned": true,
+   "earnedAt": "2026-12-08T12:14:37Z",
    "rarity": 13.7
   },
   {
@@ -165,8 +165,8 @@
    "detail": "Win the 'Japan Trophy' event in Tour on gold star difficulty.",
    "group": "default",
    "hidden": false,
-   "earned": false,
-   "earnedAt": null,
+   "earned": true,
+   "earnedAt": "2026-12-08T12:47:01Z",
    "rarity": 9.5
   },
   {
@@ -176,8 +176,8 @@
    "detail": "Unlock your fourth Bike.",
    "group": "default",
    "hidden": false,
-   "earned": false,
-   "earnedAt": null,
+   "earned": true,
+   "earnedAt": "2026-12-08T05:49:36Z",
    "rarity": 19.1
   },
   {
@@ -198,8 +198,8 @@
    "detail": "Win the 'Scotland Trophy' event in Tour on gold star difficulty.",
    "group": "default",
    "hidden": false,
-   "earned": false,
-   "earnedAt": null,
+   "earned": true,
+   "earnedAt": "2026-12-08T13:50:48Z",
    "rarity": 6.2
   },
   {
@@ -209,8 +209,8 @@
    "detail": "Unlock your seventh Bike.",
    "group": "default",
    "hidden": false,
-   "earned": false,
-   "earnedAt": null,
+   "earned": true,
+   "earnedAt": "2026-12-08T12:38:59Z",
    "rarity": 11.7
   },
   {
@@ -220,8 +220,8 @@
    "detail": "Hold a single Wheelie for a distance of 500m or more.",
    "group": "default",
    "hidden": false,
-   "earned": false,
-   "earnedAt": null,
+   "earned": true,
+   "earnedAt": "2026-12-08T15:14:34Z",
    "rarity": 7.8
   },
   {
@@ -231,8 +231,8 @@
    "detail": "Win the 'Chile Trophy' event in Tour on gold star difficulty.",
    "group": "default",
    "hidden": false,
-   "earned": false,
-   "earnedAt": null,
+   "earned": true,
+   "earnedAt": "2026-12-08T13:17:10Z",
    "rarity": 7.4
   },
   {
@@ -242,8 +242,8 @@
    "detail": "Complete a 5 lap Race or longer without falling off your Bike.",
    "group": "default",
    "hidden": false,
-   "earned": false,
-   "earnedAt": null,
+   "earned": true,
+   "earnedAt": "2026-12-08T06:00:28Z",
    "rarity": 12.4
   },
   {
@@ -264,8 +264,8 @@
    "detail": "Successfully overtake a competitor whilst performing a Stoppie.",
    "group": "default",
    "hidden": false,
-   "earned": false,
-   "earnedAt": null,
+   "earned": true,
+   "earnedAt": "2026-12-08T05:53:17Z",
    "rarity": 6.2
   },
   {
@@ -275,8 +275,8 @@
    "detail": "Win the 'Canada Trophy' event in Tour on gold star difficulty.",
    "group": "default",
    "hidden": false,
-   "earned": false,
-   "earnedAt": null,
+   "earned": true,
+   "earnedAt": "2026-12-08T14:43:50Z",
    "rarity": 4.7
   },
   {
@@ -308,8 +308,8 @@
    "detail": "Gain all stars in the Bike Tour.",
    "group": "default",
    "hidden": true,
-   "earned": false,
-   "earnedAt": null,
+   "earned": true,
+   "earnedAt": "2026-12-08T14:43:51Z",
    "rarity": 3
   },
   {
@@ -330,8 +330,8 @@
    "detail": "In Time Trial complete Sinclair Pass in 01:28.500 or less with the Kawasaki Ninja ZX-10R 30th Anniversary Edition.",
    "group": "default",
    "hidden": false,
-   "earned": false,
-   "earnedAt": null,
+   "earned": true,
+   "earnedAt": "2026-12-08T15:11:33Z",
    "rarity": 2.4
   },
   {
@@ -341,8 +341,8 @@
    "detail": "Gain a star in any event of 'EBR'.",
    "group": "001",
    "hidden": false,
-   "earned": false,
-   "earnedAt": null,
+   "earned": true,
+   "earnedAt": "2026-12-08T06:48:03Z",
    "rarity": 11.9
   },
   {
@@ -352,8 +352,8 @@
    "detail": "Win the 'EBR' Trophy event on gold star difficulty.",
    "group": "001",
    "hidden": false,
-   "earned": false,
-   "earnedAt": null,
+   "earned": true,
+   "earnedAt": "2026-12-08T07:16:36Z",
    "rarity": 3.4
   },
   {
@@ -363,8 +363,8 @@
    "detail": "Gain all stars in 'EBR'.",
    "group": "001",
    "hidden": false,
-   "earned": false,
-   "earnedAt": null,
+   "earned": true,
+   "earnedAt": "2026-12-08T07:16:36Z",
    "rarity": 2.5
   },
   {
@@ -385,8 +385,8 @@
    "detail": "Unlock the 'Suzuki' Trophy event.",
    "group": "002",
    "hidden": false,
-   "earned": false,
-   "earnedAt": null,
+   "earned": true,
+   "earnedAt": "2026-12-08T05:00:49Z",
    "rarity": 2.6
   },
   {
@@ -396,8 +396,8 @@
    "detail": "Win the 'Suzuki' Trophy event on gold star difficulty.",
    "group": "002",
    "hidden": false,
-   "earned": false,
-   "earnedAt": null,
+   "earned": true,
+   "earnedAt": "2026-12-08T05:26:17Z",
    "rarity": 1.9
   },
   {
@@ -407,8 +407,8 @@
    "detail": "Gain all stars in 'Suzuki'.",
    "group": "002",
    "hidden": false,
-   "earned": false,
-   "earnedAt": null,
+   "earned": true,
+   "earnedAt": "2026-12-08T05:26:18Z",
    "rarity": 1.4
   },
   {
@@ -418,8 +418,8 @@
    "detail": "In Time Trial complete Asagiri Highland Raceway V1 in 01:28.500 or less with the Suzuki GSX-S1000.",
    "group": "002",
    "hidden": false,
-   "earned": false,
-   "earnedAt": null,
+   "earned": true,
+   "earnedAt": "2026-12-08T14:52:24Z",
    "rarity": 1.1
   },
   {
@@ -484,8 +484,8 @@
    "detail": "Gain a star in any event of 'MV Agusta'.",
    "group": "004",
    "hidden": false,
-   "earned": false,
-   "earnedAt": null,
+   "earned": true,
+   "earnedAt": "2026-12-08T05:27:25Z",
    "rarity": 3.3
   },
   {
@@ -495,8 +495,8 @@
    "detail": "Unlock the 'MV Agusta' Trophy event.",
    "group": "004",
    "hidden": false,
-   "earned": false,
-   "earnedAt": null,
+   "earned": true,
+   "earnedAt": "2026-12-08T06:00:40Z",
    "rarity": 1.9
   },
   {
@@ -506,8 +506,8 @@
    "detail": "Win the 'MV Agusta' Trophy event on gold star difficulty.",
    "group": "004",
    "hidden": false,
-   "earned": false,
-   "earnedAt": null,
+   "earned": true,
+   "earnedAt": "2026-12-08T06:22:10Z",
    "rarity": 1.5
   },
   {
@@ -517,8 +517,8 @@
    "detail": "Gain all stars in 'MV Agusta'.",
    "group": "004",
    "hidden": false,
-   "earned": false,
-   "earnedAt": null,
+   "earned": true,
+   "earnedAt": "2026-12-08T06:22:11Z",
    "rarity": 1.2
   },
   {
@@ -528,8 +528,8 @@
    "detail": "In Time Trial complete Tamil Nadu Circuit V1 in 01:16.300 or less with the MV Agusta F4 RC.",
    "group": "004",
    "hidden": false,
-   "earned": false,
-   "earnedAt": null,
+   "earned": true,
+   "earnedAt": "2026-12-08T14:58:52Z",
    "rarity": 1
   },
   {

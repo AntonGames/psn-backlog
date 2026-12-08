@@ -1,5 +1,19 @@
 [
  {
+  "titleId": "CUSA00003_00",
+  "name": "DRIVECLUB™",
+  "category": "ps4_game",
+  "playDuration": "PT97H1M1S",
+  "lastPlayed": "2026-12-08T11:27:58.570000Z"
+ },
+ {
+  "titleId": "CUSA10851_00",
+  "name": "Burnout Paradise Remastered",
+  "category": "ps4_game",
+  "playDuration": "PT7H46M15S",
+  "lastPlayed": "2026-12-08T06:46:43.200000Z"
+ },
+ {
   "titleId": "CUSA01866_00",
   "name": "Need for Speed™",
   "category": "ps4_game",
@@ -481,13 +495,6 @@
   "category": "ps4_game",
   "playDuration": "PT26H16M41S",
   "lastPlayed": "2025-10-05T20:05:43.660000Z"
- },
- {
-  "titleId": "CUSA00003_00",
-  "name": "DRIVECLUB™",
-  "category": "ps4_game",
-  "playDuration": "PT67H19M49S",
-  "lastPlayed": "2025-10-05T13:53:32.260000Z"
  },
  {
   "titleId": "CUSA12448_00",
@@ -1398,13 +1405,6 @@
   "category": "ps5_native_game",
   "playDuration": "PT1M35S",
   "lastPlayed": "2022-02-26T20:27:56.380000Z"
- },
- {
-  "titleId": "CUSA10851_00",
-  "name": "Burnout Paradise Remastered",
-  "category": "ps4_game",
-  "playDuration": "PT7H46M12S",
-  "lastPlayed": "2022-02-11T18:17:02.930000Z"
  },
  {
   "titleId": "CUSA05285_00",

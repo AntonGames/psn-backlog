@@ -4,7 +4,7 @@
   "name": "DRIVECLUB™ BIKES",
   "platform": "PS4",
   "npServiceName": "trophy",
-  "progress": 34,
+  "progress": 88,
   "defined": {
    "bronze": 23,
    "silver": 16,
@@ -12,12 +12,12 @@
    "platinum": 1
   },
   "earned": {
-   "bronze": 14,
-   "silver": 5,
-   "gold": 3,
+   "bronze": 23,
+   "silver": 15,
+   "gold": 9,
    "platinum": 0
   },
-  "lastUpdated": "2026-12-07T23:11:38Z",
+  "lastUpdated": "2026-12-08T15:14:38Z",
   "icon": "https://image.api.playstation.com/trophy/np/NPWR09396_00_00AFB3E3CF2A94F925D08FD57339777E0C718944CA/01FFE688D37B172E84AEFA2248B408CE4908B929.PNG"
  },
  {
