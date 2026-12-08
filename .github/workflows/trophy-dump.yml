@@ -1,0 +1,25 @@
+name: Trophy dump (one-off)
+
+# Разовая выгрузка времени трофеев в лог. Запускается только пушем в эту ветку.
+on:
+  push:
+    branches: [claude/migrated-847lfs-mgbfk0]
+    paths: [".github/workflows/trophy-dump.yml", "scripts/dump_trophies.js"]
+
+permissions:
+  contents: read
+
+jobs:
+  dump:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: npm ci || npm install
+      - name: Dump trophy timestamps
+        env:
+          PSN_NPSSO: ${{ secrets.PSN_NPSSO }}
+          PSN_IDS: "NPWR05254_00 NPWR09396_00"
+        run: node scripts/dump_trophies.js
