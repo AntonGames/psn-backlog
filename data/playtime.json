@@ -1,17 +1,17 @@
 [
  {
+  "titleId": "CUSA01866_00",
+  "name": "Need for Speed™",
+  "category": "ps4_game",
+  "playDuration": "PT8H40M9S",
+  "lastPlayed": "2026-12-07T19:58:10.810000Z"
+ },
+ {
   "titleId": "PPSA01547_00",
   "name": "Grand Theft Auto VI",
   "category": "ps5_native_game",
   "playDuration": "PT54H20M43S",
-  "lastPlayed": "2026-12-06T19:57:12.990000Z"
- },
- {
-  "titleId": "CUSA01866_00",
-  "name": "Need for Speed™",
-  "category": "ps4_game",
-  "playDuration": "PT8H5M43S",
-  "lastPlayed": "2026-12-06T16:22:41.760000Z"
+  "lastPlayed": "2026-12-07T19:23:20.940000Z"
  },
  {
   "titleId": "CUSA04932_00",
@@ -486,7 +486,7 @@
   "titleId": "CUSA00003_00",
   "name": "DRIVECLUB™",
   "category": "ps4_game",
-  "playDuration": "PT67H16M53S",
+  "playDuration": "PT67H19M49S",
   "lastPlayed": "2025-10-05T13:53:32.260000Z"
  },
  {

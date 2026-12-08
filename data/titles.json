@@ -1,5 +1,68 @@
 [
  {
+  "npCommunicationId": "NPWR09396_00",
+  "name": "DRIVECLUB™ BIKES",
+  "platform": "PS4",
+  "npServiceName": "trophy",
+  "progress": 34,
+  "defined": {
+   "bronze": 23,
+   "silver": 16,
+   "gold": 11,
+   "platinum": 1
+  },
+  "earned": {
+   "bronze": 14,
+   "silver": 5,
+   "gold": 3,
+   "platinum": 0
+  },
+  "lastUpdated": "2026-12-07T23:11:38Z",
+  "icon": "https://image.api.playstation.com/trophy/np/NPWR09396_00_00AFB3E3CF2A94F925D08FD57339777E0C718944CA/01FFE688D37B172E84AEFA2248B408CE4908B929.PNG"
+ },
+ {
+  "npCommunicationId": "NPWR05254_00",
+  "name": "DRIVECLUB™",
+  "platform": "PS4",
+  "npServiceName": "trophy",
+  "progress": 100,
+  "defined": {
+   "bronze": 54,
+   "silver": 47,
+   "gold": 26,
+   "platinum": 1
+  },
+  "earned": {
+   "bronze": 54,
+   "silver": 47,
+   "gold": 26,
+   "platinum": 1
+  },
+  "lastUpdated": "2026-12-07T23:11:06Z",
+  "icon": "https://image.api.playstation.com/trophy/np/NPWR05254_00_0035A0268243FACE848A78FC8876CECE4F7ECECBD3/09000885A1AA03C74FC05EBD176F00295738B386.PNG"
+ },
+ {
+  "npCommunicationId": "NPWR08538_00",
+  "name": "Need for Speed™",
+  "platform": "PS4",
+  "npServiceName": "trophy",
+  "progress": 12,
+  "defined": {
+   "bronze": 23,
+   "silver": 19,
+   "gold": 3,
+   "platinum": 1
+  },
+  "earned": {
+   "bronze": 6,
+   "silver": 2,
+   "gold": 0,
+   "platinum": 0
+  },
+  "lastUpdated": "2026-12-07T19:44:20Z",
+  "icon": "https://image.api.playstation.com/trophy/np/NPWR08538_00_005BCD0C95E2E5EDAB4E272262983CCE2406A84C56/9E030E907739B174AB95B8B95645FBBDADB659BB.PNG"
+ },
+ {
   "npCommunicationId": "NPWR21085_00",
   "name": "Grand Theft Auto VI",
   "platform": "PS5",
@@ -21,27 +84,6 @@
   "icon": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR21085_00/a71143e7-a67a-434e-b61d-38653cf9608f.png"
  },
  {
-  "npCommunicationId": "NPWR08538_00",
-  "name": "Need for Speed™",
-  "platform": "PS4",
-  "npServiceName": "trophy",
-  "progress": 10,
-  "defined": {
-   "bronze": 23,
-   "silver": 19,
-   "gold": 3,
-   "platinum": 1
-  },
-  "earned": {
-   "bronze": 6,
-   "silver": 1,
-   "gold": 0,
-   "platinum": 0
-  },
-  "lastUpdated": "2026-12-06T15:52:51Z",
-  "icon": "https://image.api.playstation.com/trophy/np/NPWR08538_00_005BCD0C95E2E5EDAB4E272262983CCE2406A84C56/9E030E907739B174AB95B8B95645FBBDADB659BB.PNG"
- },
- {
   "npCommunicationId": "NPWR07329_00",
   "name": "PROJECT CARS PERFECT EDITION",
   "platform": "PS4",
@@ -61,27 +103,6 @@
   },
   "lastUpdated": "2026-12-06T14:11:09Z",
   "icon": "https://image.api.playstation.com/trophy/np/NPWR07329_00_006694C3537CED0546995BE4DDD7AE9252860918B2/13C671601661D6D9567DF77A4CCB70BDA153A4BD.PNG"
- },
- {
-  "npCommunicationId": "NPWR05254_00",
-  "name": "DRIVECLUB™",
-  "platform": "PS4",
-  "npServiceName": "trophy",
-  "progress": 21,
-  "defined": {
-   "bronze": 54,
-   "silver": 47,
-   "gold": 26,
-   "platinum": 1
-  },
-  "earned": {
-   "bronze": 13,
-   "silver": 11,
-   "gold": 5,
-   "platinum": 0
-  },
-  "lastUpdated": "2026-12-05T19:25:35Z",
-  "icon": "https://image.api.playstation.com/trophy/np/NPWR05254_00_0035A0268243FACE848A78FC8876CECE4F7ECECBD3/09000885A1AA03C74FC05EBD176F00295738B386.PNG"
  },
  {
   "npCommunicationId": "NPWR10646_00",
@@ -5290,27 +5311,6 @@
   },
   "lastUpdated": "2020-03-01T18:42:26Z",
   "icon": "https://image.api.playstation.com/trophy/np/NPWR11629_00_008804AD8953D495F63FAB9F791C3A32308F7212D1/D34FF296EA42DF62CC7E06AFF00A40D6E44FCD51.PNG"
- },
- {
-  "npCommunicationId": "NPWR09396_00",
-  "name": "DRIVECLUB™ BIKES",
-  "platform": "PS4",
-  "npServiceName": "trophy",
-  "progress": 14,
-  "defined": {
-   "bronze": 23,
-   "silver": 16,
-   "gold": 11,
-   "platinum": 1
-  },
-  "earned": {
-   "bronze": 10,
-   "silver": 1,
-   "gold": 1,
-   "platinum": 0
-  },
-  "lastUpdated": "2020-02-09T18:45:55Z",
-  "icon": "https://image.api.playstation.com/trophy/np/NPWR09396_00_00AFB3E3CF2A94F925D08FD57339777E0C718944CA/01FFE688D37B172E84AEFA2248B408CE4908B929.PNG"
  },
  {
   "npCommunicationId": "NPWR06812_00",

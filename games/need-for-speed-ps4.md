@@ -2,7 +2,7 @@
 
 <img src="https://image.api.playstation.com/trophy/np/NPWR08538_00_005BCD0C95E2E5EDAB4E272262983CCE2406A84C56/9E030E907739B174AB95B8B95645FBBDADB659BB.PNG" height="96" alt="">
 
-**Прогресс:** 7/46 (10%) `█░░░░░░░░░` · **Платина:** ❌
+**Прогресс:** 8/46 (12%) `█░░░░░░░░░` · **Платина:** ❌
 
 | Параметр | Значение |
 |---|---|
@@ -11,7 +11,7 @@
 | Время на 100% по гайду | 30-45 ч |
 | Сложность по гайду | 4/10 |
 | Онлайн-сервера | 🟢 работают Проверено 07.12.2026: новых анонсов закрытия нет (также 01.12, 23.11, 16.11 и 11.11). Ранее (09.11.2026): Серверы NFS (2015) работают: платину на PS4 получали 19.10, 22.10, 26.10 и 06.11.2026 (Stratege), а без серверов игра даже не запускается. Игры нет в списке закрытий EA, TechTimes (17.10.2026) пишет, что даты закрытия нет. Риск остаётся: Rivals EA закрыла 07.10.2025, так что платину лучше не откладывать. |
-| Наиграно (PSN) | 8.1 ч |
+| Наиграно (PSN) | 8.7 ч |
 | Нужен интернет даже для соло | да |
 | Уверенность оценки | medium |
 
@@ -21,7 +21,7 @@
 
 ## Невыбитые трофеи
 
-### Основная игра — 5/31
+### Основная игра — 6/31
 
 | | Трофей | Описание | Категория | ~ч | Редкость | Заметка |
 |---|---|---|---|---|---|---|
@@ -40,10 +40,9 @@
 | 🥈 | Above The Law | Become an Outlaw Icon | 🌐 онлайн | 1 | 10.4% | [always-online] Outlaw Icon |
 | 🥉 | One For All... | Find yourself a crew | 🌐 онлайн | 0.5 | 37% | [always-online] Crew story |
 | 🥈 | Choo Choo! | Complete the drift train mission with the Risky Devil crew | 🌐 онлайн | 0.5 | 25.8% | [always-online] Crew story |
-| 🥈 | ... And All For One | Reach the top with your crew | 🌐 онлайн | 1 | 16.1% | [always-online] Crew story |
+| 🥈 | ... And All For One | Reach the top with your crew | 🌐 онлайн | 1 | 16% | [always-online] Crew story |
 | 🥇 | The Ultimate Icon | Become the Ultimate Icon | 🌐 онлайн | 0.5 | 9.2% | [always-online] All 5 icons |
 | 🥈 | Beyond Extreme | Tune a car to max drift or grip settings | 🌐 онлайн | 0.1 | 10.6% | [always-online] Tuning slider to max |
-| 🥈 | Triple Crown | Win three events in a row | 🌐 онлайн |  | 48.8% | [always-online] |
 | 🥈 | Social Scene | Get called out by other racers 50 times for your skills | 🌐 онлайн |  | 35.4% | [always-online] Natural |
 | 🥈 | Full House | Fill each spot in your garage | 🌐 онлайн | 1 | 20.8% | [always-online] Fill all garage slots (money) |
 | 🥈 | Building Your stable | Purchase another car for your garage | 🌐 онлайн |  | 48.9% | [always-online] |

@@ -429,8 +429,8 @@
    "detail": "Gain a star in any event of 'No Limits'.",
    "group": "003",
    "hidden": false,
-   "earned": false,
-   "earnedAt": null,
+   "earned": true,
+   "earnedAt": "2026-12-07T16:25:00Z",
    "rarity": 14.3
   },
   {
@@ -440,8 +440,8 @@
    "detail": "Unlock the 'No Limits' Trophy event.",
    "group": "003",
    "hidden": false,
-   "earned": false,
-   "earnedAt": null,
+   "earned": true,
+   "earnedAt": "2026-12-07T16:35:49Z",
    "rarity": 8.4
   },
   {
@@ -451,8 +451,8 @@
    "detail": "Win the 'No Limits' Trophy event on gold star difficulty.",
    "group": "003",
    "hidden": false,
-   "earned": false,
-   "earnedAt": null,
+   "earned": true,
+   "earnedAt": "2026-12-07T16:50:17Z",
    "rarity": 5.2
   },
   {
@@ -462,8 +462,8 @@
    "detail": "Gain all stars in 'No Limits'.",
    "group": "003",
    "hidden": false,
-   "earned": false,
-   "earnedAt": null,
+   "earned": true,
+   "earnedAt": "2026-12-07T21:27:25Z",
    "rarity": 3.2
   },
   {
@@ -473,8 +473,8 @@
    "detail": "In Time Trial complete Chungará Lake - Reversed in 01:10 or less with the Honda Civic Type R.",
    "group": "003",
    "hidden": false,
-   "earned": false,
-   "earnedAt": null,
+   "earned": true,
+   "earnedAt": "2026-12-07T16:55:24Z",
    "rarity": 1.5
   },
   {
@@ -539,8 +539,8 @@
    "detail": "Gain a star in any event of 'Finish Line'.",
    "group": "005",
    "hidden": false,
-   "earned": false,
-   "earnedAt": null,
+   "earned": true,
+   "earnedAt": "2026-12-07T17:09:54Z",
    "rarity": 8.2
   },
   {
@@ -550,8 +550,8 @@
    "detail": "Unlock the 'Finish Line' Trophy event.",
    "group": "005",
    "hidden": false,
-   "earned": false,
-   "earnedAt": null,
+   "earned": true,
+   "earnedAt": "2026-12-07T17:25:21Z",
    "rarity": 4.4
   },
   {
@@ -561,8 +561,8 @@
    "detail": "Win the 'Finish Line' Trophy event on gold star difficulty.",
    "group": "005",
    "hidden": false,
-   "earned": false,
-   "earnedAt": null,
+   "earned": true,
+   "earnedAt": "2026-12-07T17:42:23Z",
    "rarity": 2.9
   },
   {
@@ -572,8 +572,8 @@
    "detail": "Gain all stars in 'Finish Line'.",
    "group": "005",
    "hidden": false,
-   "earned": false,
-   "earnedAt": null,
+   "earned": true,
+   "earnedAt": "2026-12-07T21:30:57Z",
    "rarity": 2.1
   },
   {
@@ -583,8 +583,8 @@
    "detail": "In Time Trial complete Kinloch - Reversed in 01:14.000 or less with the Koenigsegg Regera.",
    "group": "005",
    "hidden": false,
-   "earned": false,
-   "earnedAt": null,
+   "earned": true,
+   "earnedAt": "2026-12-07T17:05:45Z",
    "rarity": 1
   }
  ]

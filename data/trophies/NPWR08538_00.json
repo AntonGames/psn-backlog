@@ -221,7 +221,7 @@
    "hidden": false,
    "earned": false,
    "earnedAt": null,
-   "rarity": 16.1
+   "rarity": 16
   },
   {
    "id": 19,
@@ -263,8 +263,8 @@
    "detail": "Win three events in a row",
    "group": "default",
    "hidden": false,
-   "earned": false,
-   "earnedAt": null,
+   "earned": true,
+   "earnedAt": "2026-12-07T19:44:17Z",
    "rarity": 48.8
   },
   {

@@ -2,12 +2,12 @@
 
 <img src="https://image.api.playstation.com/trophy/np/NPWR09396_00_00AFB3E3CF2A94F925D08FD57339777E0C718944CA/01FFE688D37B172E84AEFA2248B408CE4908B929.PNG" height="96" alt="">
 
-**Прогресс:** 12/51 (14%) `█░░░░░░░░░` · **Платина:** ❌
+**Прогресс:** 22/51 (34%) `███░░░░░░░` · **Платина:** ❌
 
 | Параметр | Значение |
 |---|---|
-| Осталось (оценка) | **~25 ч** (разброс 17–35 ч) |
-| Из них офлайн / онлайн | 25 ч / 0 ч |
+| Осталось (оценка) | **~21 ч** (разброс 17–35 ч) |
+| Из них офлайн / онлайн | 21 ч / 0 ч |
 | Время на 100% по гайду | 30-40 (est., no guide found) ч |
 | Сложность по гайду | ? |
 | Онлайн-сервера | 🔴 закрыты Sony shut down DRIVECLUB / DRIVECLUB VR / DRIVECLUB Bikes servers on 31 Mar 2020 (announced Mar 2019; store delisting of games + all DLC/season passes on 31 Aug 2019). Offline/single-player and trophies for offline modes still work (gtplanet, pushsquare, gamesradar). No unearned Bikes trophy needs online. |
@@ -60,16 +60,6 @@
 | 🥈 | Suzuki Completionist | Gain all stars in 'Suzuki'. | офлайн | 0.8 | 1.4% | 💲 DLC: Suzuki bike pack (paid; DELISTED 31 Aug 2019 - user already has 1 trophy, so likely owned). Suzuki: all stars |
 | 🥇 | Suzuki Challenger | In Time Trial complete Asagiri Highland Raceway V1 in 01:28.500 or less with the Suzuki GSX-S1000. | офлайн | 1 | 1.1% | 💲 DLC: Suzuki bike pack (paid; DELISTED 31 Aug 2019 - user already has 1 trophy, so likely owned). Suzuki: hard time trial |
 
-### DLC: No Limits — 0/5
-
-| | Трофей | Описание | Категория | ~ч | Редкость | Заметка |
-|---|---|---|---|---|---|---|
-| 🥉 | No Limits Beginner | Gain a star in any event of 'No Limits'. | офлайн |  | 14.3% | DLC: No Limits tour (DRIVECLUB car expansion counted in Bikes list; likely free update) - needs DRIVECLUB too. No Limits: progress |
-| 🥉 | No Limits Contender | Unlock the 'No Limits' Trophy event. | офлайн |  | 8.4% | DLC: No Limits tour (DRIVECLUB car expansion counted in Bikes list; likely free update) - needs DRIVECLUB too. No Limits: progress |
-| 🥈 | No Limits Champion | Win the 'No Limits' Trophy event on gold star difficulty. | офлайн | 0.3 | 5.2% | DLC: No Limits tour (DRIVECLUB car expansion counted in Bikes list; likely free update) - needs DRIVECLUB too. No Limits: trophy event on gold star |
-| 🥈 | No Limits Completionist | Gain all stars in 'No Limits'. | офлайн | 0.8 | 3.2% | DLC: No Limits tour (DRIVECLUB car expansion counted in Bikes list; likely free update) - needs DRIVECLUB too. No Limits: all stars |
-| 🥇 | No Limits Challenger | In Time Trial complete Chungará Lake - Reversed in 01:10 or less with the Honda Civic Type R. | офлайн | 1 | 1.5% | DLC: No Limits tour (DRIVECLUB car expansion counted in Bikes list; likely free update) - needs DRIVECLUB too. No Limits: hard time trial |
-
 ### DLC: MV Agusta — 0/5
 
 | | Трофей | Описание | Категория | ~ч | Редкость | Заметка |
@@ -79,16 +69,6 @@
 | 🥈 | MV Agusta Champion | Win the 'MV Agusta' Trophy event on gold star difficulty. | офлайн | 0.3 | 1.5% | DLC: MV Agusta bike pack (paid; DELISTED 31 Aug 2019 - only if already owned). MV Agusta: trophy event on gold star |
 | 🥈 | MV Agusta Completionist | Gain all stars in 'MV Agusta'. | офлайн | 0.8 | 1.2% | DLC: MV Agusta bike pack (paid; DELISTED 31 Aug 2019 - only if already owned). MV Agusta: all stars |
 | 🥇 | MV Agusta Challenger | In Time Trial complete Tamil Nadu Circuit V1 in 01:16.300 or less with the MV Agusta F4 RC. | офлайн | 1 | 1% | DLC: MV Agusta bike pack (paid; DELISTED 31 Aug 2019 - only if already owned). MV Agusta: hard time trial |
-
-### DLC: Finish Line — 0/5
-
-| | Трофей | Описание | Категория | ~ч | Редкость | Заметка |
-|---|---|---|---|---|---|---|
-| 🥉 | Finish Line Beginner | Gain a star in any event of 'Finish Line'. | офлайн |  | 8.2% | DLC: Finish Line tour (DRIVECLUB car expansion counted in Bikes list; likely free final update) - needs DRIVECLUB too. Finish Line: progress |
-| 🥉 | Finish Line Contender | Unlock the 'Finish Line' Trophy event. | офлайн |  | 4.4% | DLC: Finish Line tour (DRIVECLUB car expansion counted in Bikes list; likely free final update) - needs DRIVECLUB too. Finish Line: progress |
-| 🥈 | Finish Line Champion | Win the 'Finish Line' Trophy event on gold star difficulty. | офлайн | 0.3 | 2.9% | DLC: Finish Line tour (DRIVECLUB car expansion counted in Bikes list; likely free final update) - needs DRIVECLUB too. Finish Line: trophy event on gold star |
-| 🥈 | Finish Line Completionist | Gain all stars in 'Finish Line'. | офлайн | 0.8 | 2.1% | DLC: Finish Line tour (DRIVECLUB car expansion counted in Bikes list; likely free final update) - needs DRIVECLUB too. Finish Line: all stars |
-| 🥇 | Finish Line Challenger | In Time Trial complete Kinloch - Reversed in 01:14.000 or less with the Koenigsegg Regera. | офлайн | 1 | 1% | DLC: Finish Line tour (DRIVECLUB car expansion counted in Bikes list; likely free final update) - needs DRIVECLUB too. Finish Line: hard time trial |
 
 ---
 [← к бэклогу](../README.md) · [🌐 онлайн](../ONLINE.md) · [⛔ недоступно](../UNOBTAINABLE.md)
