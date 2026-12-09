@@ -1,10 +1,52 @@
 [
  {
+  "npCommunicationId": "NPWR08538_00",
+  "name": "Need for Speed™",
+  "platform": "PS4",
+  "npServiceName": "trophy",
+  "progress": 70,
+  "defined": {
+   "bronze": 23,
+   "silver": 19,
+   "gold": 3,
+   "platinum": 1
+  },
+  "earned": {
+   "bronze": 16,
+   "silver": 17,
+   "gold": 1,
+   "platinum": 0
+  },
+  "lastUpdated": "2026-12-09T17:53:29Z",
+  "icon": "https://image.api.playstation.com/trophy/np/NPWR08538_00_005BCD0C95E2E5EDAB4E272262983CCE2406A84C56/9E030E907739B174AB95B8B95645FBBDADB659BB.PNG"
+ },
+ {
+  "npCommunicationId": "NPWR21085_00",
+  "name": "Grand Theft Auto VI",
+  "platform": "PS5",
+  "npServiceName": "trophy2",
+  "progress": 17,
+  "defined": {
+   "bronze": 46,
+   "silver": 6,
+   "gold": 2,
+   "platinum": 1
+  },
+  "earned": {
+   "bronze": 12,
+   "silver": 0,
+   "gold": 0,
+   "platinum": 0
+  },
+  "lastUpdated": "2026-12-09T15:13:43Z",
+  "icon": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR21085_00/a71143e7-a67a-434e-b61d-38653cf9608f.png"
+ },
+ {
   "npCommunicationId": "NPWR09396_00",
   "name": "DRIVECLUB™ BIKES",
   "platform": "PS4",
   "npServiceName": "trophy",
-  "progress": 88,
+  "progress": 98,
   "defined": {
    "bronze": 23,
    "silver": 16,
@@ -14,10 +56,10 @@
   "earned": {
    "bronze": 23,
    "silver": 15,
-   "gold": 9,
+   "gold": 11,
    "platinum": 0
   },
-  "lastUpdated": "2026-12-08T15:14:38Z",
+  "lastUpdated": "2026-12-09T08:34:33Z",
   "icon": "https://image.api.playstation.com/trophy/np/NPWR09396_00_00AFB3E3CF2A94F925D08FD57339777E0C718944CA/01FFE688D37B172E84AEFA2248B408CE4908B929.PNG"
  },
  {
@@ -40,48 +82,6 @@
   },
   "lastUpdated": "2026-12-07T23:11:06Z",
   "icon": "https://image.api.playstation.com/trophy/np/NPWR05254_00_0035A0268243FACE848A78FC8876CECE4F7ECECBD3/09000885A1AA03C74FC05EBD176F00295738B386.PNG"
- },
- {
-  "npCommunicationId": "NPWR08538_00",
-  "name": "Need for Speed™",
-  "platform": "PS4",
-  "npServiceName": "trophy",
-  "progress": 12,
-  "defined": {
-   "bronze": 23,
-   "silver": 19,
-   "gold": 3,
-   "platinum": 1
-  },
-  "earned": {
-   "bronze": 6,
-   "silver": 2,
-   "gold": 0,
-   "platinum": 0
-  },
-  "lastUpdated": "2026-12-07T19:44:20Z",
-  "icon": "https://image.api.playstation.com/trophy/np/NPWR08538_00_005BCD0C95E2E5EDAB4E272262983CCE2406A84C56/9E030E907739B174AB95B8B95645FBBDADB659BB.PNG"
- },
- {
-  "npCommunicationId": "NPWR21085_00",
-  "name": "Grand Theft Auto VI",
-  "platform": "PS5",
-  "npServiceName": "trophy2",
-  "progress": 17,
-  "defined": {
-   "bronze": 46,
-   "silver": 6,
-   "gold": 2,
-   "platinum": 1
-  },
-  "earned": {
-   "bronze": 12,
-   "silver": 0,
-   "gold": 0,
-   "platinum": 0
-  },
-  "lastUpdated": "2026-12-06T19:54:53Z",
-  "icon": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR21085_00/a71143e7-a67a-434e-b61d-38653cf9608f.png"
  },
  {
   "npCommunicationId": "NPWR07329_00",

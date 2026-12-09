@@ -286,8 +286,8 @@
    "detail": "Unlock your tenth Bike.",
    "group": "default",
    "hidden": false,
-   "earned": false,
-   "earnedAt": null,
+   "earned": true,
+   "earnedAt": "2026-12-08T15:45:33Z",
    "rarity": 7.3
   },
   {
@@ -319,8 +319,8 @@
    "detail": "Max out all 12 Bikes to Level 15.",
    "group": "default",
    "hidden": false,
-   "earned": false,
-   "earnedAt": null,
+   "earned": true,
+   "earnedAt": "2026-12-09T08:33:10Z",
    "rarity": 1.7
   },
   {

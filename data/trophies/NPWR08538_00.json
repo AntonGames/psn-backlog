@@ -54,8 +54,8 @@
    "detail": "Reach REP Level 25",
    "group": "default",
    "hidden": false,
-   "earned": false,
-   "earnedAt": null,
+   "earned": true,
+   "earnedAt": "2026-12-09T10:33:00Z",
    "rarity": 39.8
   },
   {
@@ -76,8 +76,8 @@
    "detail": "Compete against Amy's high horsepower contacts",
    "group": "default",
    "hidden": false,
-   "earned": false,
-   "earnedAt": null,
+   "earned": true,
+   "earnedAt": "2026-12-09T10:55:21Z",
    "rarity": 40
   },
   {
@@ -87,8 +87,8 @@
    "detail": "Meet the legendary builder Nakai-San",
    "group": "default",
    "hidden": false,
-   "earned": false,
-   "earnedAt": null,
+   "earned": true,
+   "earnedAt": "2026-12-09T16:06:47Z",
    "rarity": 17.6
   },
   {
@@ -98,8 +98,8 @@
    "detail": "Become a Build Icon",
    "group": "default",
    "hidden": false,
-   "earned": false,
-   "earnedAt": null,
+   "earned": true,
+   "earnedAt": "2026-12-09T16:23:32Z",
    "rarity": 16.7
   },
   {
@@ -109,8 +109,8 @@
    "detail": "Beat Magnus' record time",
    "group": "default",
    "hidden": false,
-   "earned": false,
-   "earnedAt": null,
+   "earned": true,
+   "earnedAt": "2026-12-08T16:06:51Z",
    "rarity": 31.4
   },
   {
@@ -120,8 +120,8 @@
    "detail": "Beat Magnus' personal challenge",
    "group": "default",
    "hidden": false,
-   "earned": false,
-   "earnedAt": null,
+   "earned": true,
+   "earnedAt": "2026-12-09T11:11:44Z",
    "rarity": 20.1
   },
   {
@@ -131,8 +131,8 @@
    "detail": "Become a Speed Icon",
    "group": "default",
    "hidden": false,
-   "earned": false,
-   "earnedAt": null,
+   "earned": true,
+   "earnedAt": "2026-12-09T12:20:49Z",
    "rarity": 15.1
   },
   {
@@ -142,8 +142,8 @@
    "detail": "Become a Style Icon",
    "group": "default",
    "hidden": false,
-   "earned": false,
-   "earnedAt": null,
+   "earned": true,
+   "earnedAt": "2026-12-09T16:24:27Z",
    "rarity": 15.5
   },
   {
@@ -153,8 +153,8 @@
    "detail": "Complete a single-take of Ken's Gymkhana",
    "group": "default",
    "hidden": false,
-   "earned": false,
-   "earnedAt": null,
+   "earned": true,
+   "earnedAt": "2026-12-09T12:00:03Z",
    "rarity": 22.1
   },
   {
@@ -175,8 +175,8 @@
    "detail": "Uncover the truth about the Outlaw",
    "group": "default",
    "hidden": false,
-   "earned": false,
-   "earnedAt": null,
+   "earned": true,
+   "earnedAt": "2026-12-09T12:21:25Z",
    "rarity": 12.9
   },
   {
@@ -186,8 +186,8 @@
    "detail": "Become an Outlaw Icon",
    "group": "default",
    "hidden": false,
-   "earned": false,
-   "earnedAt": null,
+   "earned": true,
+   "earnedAt": "2026-12-09T12:45:09Z",
    "rarity": 10.4
   },
   {
@@ -197,8 +197,8 @@
    "detail": "Find yourself a crew",
    "group": "default",
    "hidden": false,
-   "earned": false,
-   "earnedAt": null,
+   "earned": true,
+   "earnedAt": "2026-12-09T10:29:58Z",
    "rarity": 37
   },
   {
@@ -208,8 +208,8 @@
    "detail": "Complete the drift train mission with the Risky Devil crew",
    "group": "default",
    "hidden": false,
-   "earned": false,
-   "earnedAt": null,
+   "earned": true,
+   "earnedAt": "2026-12-09T12:57:52Z",
    "rarity": 25.8
   },
   {
@@ -219,8 +219,8 @@
    "detail": "Reach the top with your crew",
    "group": "default",
    "hidden": false,
-   "earned": false,
-   "earnedAt": null,
+   "earned": true,
+   "earnedAt": "2026-12-09T16:25:07Z",
    "rarity": 16
   },
   {
@@ -230,8 +230,8 @@
    "detail": "Become the Ultimate Icon",
    "group": "default",
    "hidden": false,
-   "earned": false,
-   "earnedAt": null,
+   "earned": true,
+   "earnedAt": "2026-12-09T16:56:23Z",
    "rarity": 9.2
   },
   {
@@ -274,8 +274,8 @@
    "detail": "Get called out by other racers 50 times for your skills",
    "group": "default",
    "hidden": false,
-   "earned": false,
-   "earnedAt": null,
+   "earned": true,
+   "earnedAt": "2026-12-09T11:54:18Z",
    "rarity": 35.4
   },
   {
@@ -285,8 +285,8 @@
    "detail": "Fill each spot in your garage",
    "group": "default",
    "hidden": false,
-   "earned": false,
-   "earnedAt": null,
+   "earned": true,
+   "earnedAt": "2026-12-09T12:27:52Z",
    "rarity": 20.8
   },
   {
@@ -296,8 +296,8 @@
    "detail": "Purchase another car for your garage",
    "group": "default",
    "hidden": false,
-   "earned": false,
-   "earnedAt": null,
+   "earned": true,
+   "earnedAt": "2026-12-09T10:13:16Z",
    "rarity": 48.9
   },
   {
@@ -329,8 +329,8 @@
    "detail": "Max out all 5 scoring styles in a single moment",
    "group": "default",
    "hidden": false,
-   "earned": false,
-   "earnedAt": null,
+   "earned": true,
+   "earnedAt": "2026-12-09T11:36:33Z",
    "rarity": 34.9
   },
   {
@@ -351,8 +351,8 @@
    "detail": "Learn to drive with style",
    "group": "default",
    "hidden": false,
-   "earned": false,
-   "earnedAt": null,
+   "earned": true,
+   "earnedAt": "2026-12-08T16:15:23Z",
    "rarity": 35.7
   },
   {
@@ -362,8 +362,8 @@
    "detail": "Put Ken's or Morohoshi's car in your garage",
    "group": "001",
    "hidden": false,
-   "earned": false,
-   "earnedAt": null,
+   "earned": true,
+   "earnedAt": "2026-12-09T16:25:42Z",
    "rarity": 13.3
   },
   {
@@ -373,8 +373,8 @@
    "detail": "Win events driving Ken's and Morohoshi's cars",
    "group": "001",
    "hidden": false,
-   "earned": false,
-   "earnedAt": null,
+   "earned": true,
+   "earnedAt": "2026-12-09T17:53:25Z",
    "rarity": 1.6
   },
   {
@@ -384,8 +384,8 @@
    "detail": "Get a 350000 Drift Score in Mental Block with Ken's car",
    "group": "001",
    "hidden": false,
-   "earned": false,
-   "earnedAt": null,
+   "earned": true,
+   "earnedAt": "2026-12-09T16:32:57Z",
    "rarity": 0.6
   },
   {
@@ -406,8 +406,8 @@
    "detail": "Complete Eddie's Challenge",
    "group": "001",
    "hidden": false,
-   "earned": false,
-   "earnedAt": null,
+   "earned": true,
+   "earnedAt": "2026-12-09T17:48:46Z",
    "rarity": 10.8
   },
   {
@@ -417,8 +417,8 @@
    "detail": "Win an event in Eddie's Car",
    "group": "001",
    "hidden": false,
-   "earned": false,
-   "earnedAt": null,
+   "earned": true,
+   "earnedAt": "2026-12-09T17:51:19Z",
    "rarity": 3.4
   },
   {
@@ -439,8 +439,8 @@
    "detail": "Reach Monthly Rank 10 by Completing Daily Challenges",
    "group": "001",
    "hidden": false,
-   "earned": false,
-   "earnedAt": null,
+   "earned": true,
+   "earnedAt": "2026-12-09T15:45:50Z",
    "rarity": 11.3
   },
   {

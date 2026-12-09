@@ -1,8 +1,8 @@
 # 🌐 Невыбитый онлайн
 
-Только трофеи, которые **ещё не получены** (данные PSN от 2026-12-08) и требуют онлайна: другие игроки, онлайн-режимы, кооп, онлайн-рейтинг или таблицы рекордов. Уже выбитый онлайн сюда не попадает. Трофеи, онлайн которых закрыт, вынесены в [⛔ Недоступно](UNOBTAINABLE.md#сервера-закрыты).
+Только трофеи, которые **ещё не получены** (данные PSN от 2026-12-09) и требуют онлайна: другие игроки, онлайн-режимы, кооп, онлайн-рейтинг или таблицы рекордов. Уже выбитый онлайн сюда не попадает. Трофеи, онлайн которых закрыт, вынесены в [⛔ Недоступно](UNOBTAINABLE.md#сервера-закрыты).
 
-**Итого:** 120 трофеев в 13 играх, ~207 ч.
+**Итого:** 94 трофея в 13 играх, ~186 ч.
 
 | Игра | Платформа | Не выбито онлайн | ~ч | Сервера |
 |---|---|---|---:|---|
@@ -15,8 +15,8 @@
 | [Journey](games/journey-ps4.md) | PS4 | **3**: Crossing, Companion, Wonder | 2.5 | 🟢 работают |
 | [Uncharted 4: A Thief’s End](games/uncharted-4-a-thiefs-end-ps4.md) | PS4 | **1**: Trials by Fire | 3 | 🟢 работают |
 | [NARUTO SHIPPUDEN: Ultimate Ninja STORM 2](games/naruto-shippuden-ultimate-ninja-storm-2-ps4.md) | PS4 | **1**: Which name shall I use? | 3.6 | 🟢 работают |
+| [Need for Speed](games/need-for-speed-ps4.md) | PS4 | **12**: Platinum Trophy, Can I Get Your Autograph?, Beyond Extreme, Serious Fun, Full Power, Hit The Ceiling и ещё 6 | 20 | 🟢 работают |
 | [The Last of Us Remastered](games/the-last-of-us-remastered-ps4.md) | PS4 | **17**: Knowing the Basics, Populace, Firefly, Hunter, Wharf, Capitol и ещё 11 | 39 | 🟢 работают |
-| [Need for Speed](games/need-for-speed-ps4.md) | PS4 | **38**: Platinum Trophy, Getting Noticed, Can I Get Your Autograph?, Guidance From Amy, RWB, Iconic Builder и ещё 32 | 41 | 🟢 работают |
 | [Red Dead Redemption](games/red-dead-redemption-ps3.md) | PS3 | **35**: Have Gun Will Travel, Slow on the Draw, Hit the Trail, The Quick and Everyone Else..., How the West Was Won, Go Team! и ещё 29 | 46 | 🟢 работают |
 | [Red Dead Redemption 2](games/red-dead-redemption-2-ps4.md) | PS4 | **17**: Breakout, Series Major, Gun For Hire, Eventful, Buckle Up, The Real Deal и ещё 11 | 67 | 🟢 работают |
 
@@ -114,6 +114,27 @@
 
 [Страница игры →](games/naruto-shippuden-ultimate-ninja-storm-2-ps4.md)
 
+## Need for Speed · PS4 — 12 трофеев
+
+Сервера: 🟢 работают Проверено 07.12.2026: новых анонсов закрытия нет (также 01.12, 23.11, 16.11 и 11.11). Ранее (09.11.2026): Серверы NFS (2015) работают: платину на PS4 получали 19.10, 22.10, 26.10 и 06.11.2026 (Stratege), а без серверов игра даже не запускается. Игры нет в списке закрытий EA, TechTimes (17.10.2026) пишет, что даты закрытия нет. Риск остаётся: Rivals EA закрыла 07.10.2025, так что платину лучше не откладывать. ([источник](https://www.stratege.ru/ps4/games/need_for_speed/trophies))
+
+| | Трофей | Описание | Вид | ~ч |
+|---|---|---|---|---:|
+| 🏆 | Platinum Trophy | Earn all Need for Speed™ Trophies | always-online |  |
+| 🥇 | Can I Get Your Autograph? | Reach REP Level 50 | always-online |  |
+| 🥈 | Beyond Extreme | Tune a car to max drift or grip settings | always-online | 0.1 |
+| 🥇 | Serious Fun | Complete 15 daily challenges | always-online | 3 |
+| 🥈 | Full Power | Equip top end performance parts to each category of a car | always-online | 0.5 |
+| 🥉 | Hit The Ceiling | Reach REP Level 70 | always-online | 5 |
+| 🥉 | Wrap Artist | Share a Wrap with the Need for Speed™ Community | always-online | 0.3 |
+| 🥉 | Kustom Kar | Buy your first Hot Rod | always-online | 0.2 |
+| 🥉 | Drag Queen | Win five Drag Race events | always-online | 0.5 |
+| 🥉 | Basic Bronze | Win all the Prestige events | always-online | 3 |
+| 🥉 | Gold Plated | Win Gold on all Prestige events | always-online | 6 |
+| 🥉 | Speed Master | Win all the events in a Speedlist | MP | 1 |
+
+[Страница игры →](games/need-for-speed-ps4.md)
+
 ## The Last of Us Remastered · PS4 — 17 трофеев
 
 Сервера: 🟢 работают Проверено 07.12.2026: новых анонсов закрытия нет (также 01.12, 23.11, 16.11 и 11.11). Ранее (09.11.2026): Factions в TLOU Remastered (PS4) работает: в статье GameGPU от 29.04.2026 пишут, что серверы полностью работают и матчи находятся быстро. Naughty Dog закрытие не анонсировала, в обзорах отключений за август–декабрь 2026 игры нет. Закрыт был только PS3 (03.09.2019). Нужен PS Plus. ([источник](https://en.gamegpu.com/news/igry/multipleernyj-rezhim-the-last-of-us-sokhranyaet-onlajn-spustya-13-let))
@@ -139,53 +160,6 @@
 | 🥉 | Forsaken Interrogator | Complete a game of Interrogation on Bookstore, Home Town, Suburbs or Bus Depot | MP | 0.3 |
 
 [Страница игры →](games/the-last-of-us-remastered-ps4.md)
-
-## Need for Speed · PS4 — 38 трофеев
-
-Сервера: 🟢 работают Проверено 07.12.2026: новых анонсов закрытия нет (также 01.12, 23.11, 16.11 и 11.11). Ранее (09.11.2026): Серверы NFS (2015) работают: платину на PS4 получали 19.10, 22.10, 26.10 и 06.11.2026 (Stratege), а без серверов игра даже не запускается. Игры нет в списке закрытий EA, TechTimes (17.10.2026) пишет, что даты закрытия нет. Риск остаётся: Rivals EA закрыла 07.10.2025, так что платину лучше не откладывать. ([источник](https://www.stratege.ru/ps4/games/need_for_speed/trophies))
-
-| | Трофей | Описание | Вид | ~ч |
-|---|---|---|---|---:|
-| 🏆 | Platinum Trophy | Earn all Need for Speed™ Trophies | always-online |  |
-| 🥈 | Getting Noticed | Reach REP Level 25 | always-online |  |
-| 🥇 | Can I Get Your Autograph? | Reach REP Level 50 | always-online |  |
-| 🥉 | Guidance From Amy | Compete against Amy's high horsepower contacts | always-online | 1 |
-| 🥈 | RWB | Meet the legendary builder Nakai-San | always-online | 1.5 |
-| 🥈 | Iconic Builder | Become a Build Icon | always-online | 2 |
-| 🥉 | I Am Speed | Beat Magnus' record time | always-online | 1 |
-| 🥈 | Urban Outlaw | Beat Magnus' personal challenge | always-online | 1.5 |
-| 🥈 | Fulfilling The Need | Become a Speed Icon | always-online | 1.5 |
-| 🥈 | The Hoonigan | Become a Style Icon | always-online | 1.5 |
-| 🥈 | Single Take Star | Complete a single-take of Ken's Gymkhana | always-online | 1 |
-| 🥈 | Surprised? Me Neither | Uncover the truth about the Outlaw | always-online | 1 |
-| 🥈 | Above The Law | Become an Outlaw Icon | always-online | 1 |
-| 🥉 | One For All... | Find yourself a crew | always-online | 0.5 |
-| 🥈 | Choo Choo! | Complete the drift train mission with the Risky Devil crew | always-online | 0.5 |
-| 🥈 | ... And All For One | Reach the top with your crew | always-online | 1 |
-| 🥇 | The Ultimate Icon | Become the Ultimate Icon | always-online | 0.5 |
-| 🥈 | Beyond Extreme | Tune a car to max drift or grip settings | always-online | 0.1 |
-| 🥈 | Social Scene | Get called out by other racers 50 times for your skills | always-online |  |
-| 🥈 | Full House | Fill each spot in your garage | always-online | 1 |
-| 🥈 | Building Your stable | Purchase another car for your garage | always-online |  |
-| 🥇 | Serious Fun | Complete 15 daily challenges | always-online | 3 |
-| 🥈 | That Perfect Moment | Max out all 5 scoring styles in a single moment | always-online |  |
-| 🥈 | Full Power | Equip top end performance parts to each category of a car | always-online | 0.5 |
-| 🥉 | Training Wheels Off | Learn to drive with style | always-online |  |
-| 🥉 | Fanboi | Put Ken's or Morohoshi's car in your garage | always-online | 0.5 |
-| 🥉 | Iconoclast | Win events driving Ken's and Morohoshi's cars | always-online | 1 |
-| 🥉 | Mental Unblock | Get a 350000 Drift Score in Mental Block with Ken's car | always-online | 1.5 |
-| 🥉 | Hit The Ceiling | Reach REP Level 70 | always-online | 5 |
-| 🥉 | Eddie Is Back | Complete Eddie's Challenge | always-online | 0.5 |
-| 🥉 | Zero To Hero | Win an event in Eddie's Car | always-online | 0.3 |
-| 🥉 | Wrap Artist | Share a Wrap with the Need for Speed™ Community | always-online | 0.3 |
-| 🥉 | Climbing the Ranks | Reach Monthly Rank 10 by Completing Daily Challenges | always-online | 1 |
-| 🥉 | Kustom Kar | Buy your first Hot Rod | always-online | 0.2 |
-| 🥉 | Drag Queen | Win five Drag Race events | always-online | 0.5 |
-| 🥉 | Basic Bronze | Win all the Prestige events | always-online | 3 |
-| 🥉 | Gold Plated | Win Gold on all Prestige events | always-online | 6 |
-| 🥉 | Speed Master | Win all the events in a Speedlist | MP | 1 |
-
-[Страница игры →](games/need-for-speed-ps4.md)
 
 ## Red Dead Redemption · PS3 — 35 трофеев
 
