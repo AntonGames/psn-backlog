@@ -65,8 +65,8 @@
    "detail": "Reach REP Level 50",
    "group": "default",
    "hidden": false,
-   "earned": false,
-   "earnedAt": null,
+   "earned": true,
+   "earnedAt": "2026-12-09T18:57:57Z",
    "rarity": 17.1
   },
   {
@@ -252,8 +252,8 @@
    "detail": "Tune a car to max drift or grip settings",
    "group": "default",
    "hidden": false,
-   "earned": false,
-   "earnedAt": null,
+   "earned": true,
+   "earnedAt": "2026-12-10T07:35:02Z",
    "rarity": 10.6
   },
   {
@@ -309,7 +309,7 @@
    "hidden": false,
    "earned": false,
    "earnedAt": null,
-   "rarity": 18.4
+   "rarity": 18.3
   },
   {
    "id": 27,
@@ -340,8 +340,8 @@
    "detail": "Equip top end performance parts to each category of a car",
    "group": "default",
    "hidden": false,
-   "earned": false,
-   "earnedAt": null,
+   "earned": true,
+   "earnedAt": "2026-12-09T18:58:49Z",
    "rarity": 12.4
   },
   {
@@ -428,8 +428,8 @@
    "detail": "Share a Wrap with the Need for Speed™ Community",
    "group": "001",
    "hidden": false,
-   "earned": false,
-   "earnedAt": null,
+   "earned": true,
+   "earnedAt": "2026-12-09T17:59:04Z",
    "rarity": 10.8
   },
   {
@@ -461,8 +461,8 @@
    "detail": "Buy your first Hot Rod",
    "group": "001",
    "hidden": false,
-   "earned": false,
-   "earnedAt": null,
+   "earned": true,
+   "earnedAt": "2026-12-09T17:58:11Z",
    "rarity": 12.3
   },
   {
@@ -483,8 +483,8 @@
    "detail": "Win five Drag Race events",
    "group": "001",
    "hidden": false,
-   "earned": false,
-   "earnedAt": null,
+   "earned": true,
+   "earnedAt": "2026-12-09T17:57:34Z",
    "rarity": 11.4
   },
   {
@@ -494,8 +494,8 @@
    "detail": "Win all the Prestige events",
    "group": "002",
    "hidden": false,
-   "earned": false,
-   "earnedAt": null,
+   "earned": true,
+   "earnedAt": "2026-12-10T07:24:22Z",
    "rarity": 0.2
   },
   {
@@ -505,8 +505,8 @@
    "detail": "Win Gold on all Prestige events",
    "group": "002",
    "hidden": false,
-   "earned": false,
-   "earnedAt": null,
+   "earned": true,
+   "earnedAt": "2026-12-10T07:32:40Z",
    "rarity": 0.1
   },
   {
@@ -516,8 +516,8 @@
    "detail": "Win all the events in a Speedlist",
    "group": "002",
    "hidden": false,
-   "earned": false,
-   "earnedAt": null,
+   "earned": true,
+   "earnedAt": "2026-12-10T05:13:35Z",
    "rarity": 1
   }
  ]

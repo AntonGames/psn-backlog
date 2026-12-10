@@ -1,10 +1,17 @@
 [
  {
+  "titleId": "CUSA57547_00",
+  "name": "Call of Duty®: Black Ops",
+  "category": "ps4_game",
+  "playDuration": "PT26H24M54S",
+  "lastPlayed": "2026-12-10T19:09:35.150000Z"
+ },
+ {
   "titleId": "CUSA01866_00",
   "name": "Need for Speed™",
   "category": "ps4_game",
-  "playDuration": "PT13H21M13S",
-  "lastPlayed": "2026-12-09T15:40:34.270000Z"
+  "playDuration": "PT20H33M45S",
+  "lastPlayed": "2026-12-10T07:36:50.590000Z"
  },
  {
   "titleId": "PPSA01547_00",
@@ -278,13 +285,6 @@
   "category": "ps5_native_game",
   "playDuration": "PT15H32M3S",
   "lastPlayed": "2026-07-30T18:04:52.350000Z"
- },
- {
-  "titleId": "CUSA57547_00",
-  "name": "Call of Duty®: Black Ops",
-  "category": "ps4_game",
-  "playDuration": "PT20H15M29S",
-  "lastPlayed": "2026-07-30T16:32:14.640000Z"
  },
  {
   "titleId": "CUSA02627_00",

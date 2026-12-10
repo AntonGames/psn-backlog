@@ -11,7 +11,7 @@
 | Время на 100% по гайду | 60-80 ч |
 | Сложность по гайду | 5-6.5/10 (whole list; Zombies EE) |
 | Онлайн-сервера | 🟢 работают Live Activision servers; campaign online-only. MP/Zombies trophies already earned. Campaign trophies do NOT autopop between PS4/PS5 lists (PowerPyx comments). |
-| Наиграно (PSN) | 20 ч |
+| Наиграно (PSN) | 26 ч |
 | Нужен интернет даже для соло | да |
 | Уверенность оценки | high |
 

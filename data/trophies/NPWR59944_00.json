@@ -31,7 +31,7 @@
    "hidden": false,
    "earned": false,
    "earnedAt": null,
-   "rarity": 0.8
+   "rarity": 0.9
   },
   {
    "id": 1,
@@ -40,9 +40,9 @@
    "detail": "Take down Castro with a headshot.",
    "group": "default",
    "hidden": false,
-   "earned": false,
-   "earnedAt": null,
-   "rarity": 21.5
+   "earned": true,
+   "earnedAt": "2026-12-10T13:09:04Z",
+   "rarity": 22.3
   },
   {
    "id": 2,
@@ -51,9 +51,9 @@
    "detail": "Ensure your squad escapes safely from Cuba.",
    "group": "default",
    "hidden": false,
-   "earned": false,
-   "earnedAt": null,
-   "rarity": 21.7
+   "earned": true,
+   "earnedAt": "2026-12-10T13:18:46Z",
+   "rarity": 22.7
   },
   {
    "id": 3,
@@ -62,9 +62,9 @@
    "detail": "Destroy all enemies on vehicles during the prison break.",
    "group": "default",
    "hidden": false,
-   "earned": false,
-   "earnedAt": null,
-   "rarity": 6.8
+   "earned": true,
+   "earnedAt": "2026-12-10T14:06:32Z",
+   "rarity": 7
   },
   {
    "id": 4,
@@ -73,9 +73,9 @@
    "detail": "Destroy all slingshot targets in 3 attempts.",
    "group": "default",
    "hidden": false,
-   "earned": false,
-   "earnedAt": null,
-   "rarity": 3.2
+   "earned": true,
+   "earnedAt": "2026-12-10T13:27:59Z",
+   "rarity": 3.3
   },
   {
    "id": 5,
@@ -84,9 +84,9 @@
    "detail": "Escape Vorkuta.",
    "group": "default",
    "hidden": false,
-   "earned": false,
-   "earnedAt": null,
-   "rarity": 18.6
+   "earned": true,
+   "earnedAt": "2026-12-10T14:00:02Z",
+   "rarity": 19.4
   },
   {
    "id": 6,
@@ -95,9 +95,9 @@
    "detail": "Receive orders from Lancer.",
    "group": "default",
    "hidden": false,
-   "earned": false,
-   "earnedAt": null,
-   "rarity": 17.8
+   "earned": true,
+   "earnedAt": "2026-12-10T14:12:14Z",
+   "rarity": 18.6
   },
   {
    "id": 7,
@@ -106,9 +106,9 @@
    "detail": "Sabotage the Soviet space program.",
    "group": "default",
    "hidden": false,
-   "earned": false,
-   "earnedAt": null,
-   "rarity": 15.9
+   "earned": true,
+   "earnedAt": "2026-12-10T14:55:38Z",
+   "rarity": 16.6
   },
   {
    "id": 8,
@@ -117,8 +117,8 @@
    "detail": "Use no more than 6 TOW guided missiles to destroy the tanks in the defense of Khe Sanh.",
    "group": "default",
    "hidden": false,
-   "earned": false,
-   "earnedAt": null,
+   "earned": true,
+   "earnedAt": "2026-12-10T15:19:08Z",
    "rarity": 4.1
   },
   {
@@ -128,9 +128,9 @@
    "detail": "Break the siege in the battle of Khe Sanh.",
    "group": "default",
    "hidden": false,
-   "earned": false,
-   "earnedAt": null,
-   "rarity": 13.9
+   "earned": true,
+   "earnedAt": "2026-12-10T15:19:32Z",
+   "rarity": 14.5
   },
   {
    "id": 10,
@@ -141,7 +141,7 @@
    "hidden": false,
    "earned": false,
    "earnedAt": null,
-   "rarity": 10.8
+   "rarity": 11.3
   },
   {
    "id": 11,
@@ -150,9 +150,9 @@
    "detail": "Kill 10 NVA with Dragon's Breath rounds.",
    "group": "default",
    "hidden": false,
-   "earned": false,
-   "earnedAt": null,
-   "rarity": 12.4
+   "earned": true,
+   "earnedAt": "2026-12-10T15:21:22Z",
+   "rarity": 12.9
   },
   {
    "id": 12,
@@ -161,9 +161,9 @@
    "detail": "Retrieve the dossier and the defector from Hue City.",
    "group": "default",
    "hidden": false,
-   "earned": false,
-   "earnedAt": null,
-   "rarity": 13
+   "earned": true,
+   "earnedAt": "2026-12-10T15:42:17Z",
+   "rarity": 13.6
   },
   {
    "id": 13,
@@ -172,9 +172,9 @@
    "detail": "Use the Grim Reaper to destroy the MG emplacement.",
    "group": "default",
    "hidden": false,
-   "earned": false,
-   "earnedAt": null,
-   "rarity": 3.6
+   "earned": true,
+   "earnedAt": "2026-12-10T17:06:53Z",
+   "rarity": 3.8
   },
   {
    "id": 14,
@@ -183,9 +183,9 @@
    "detail": "Silently take out 3 VC.",
    "group": "default",
    "hidden": false,
-   "earned": false,
-   "earnedAt": null,
-   "rarity": 9.8
+   "earned": true,
+   "earnedAt": "2026-12-10T17:01:32Z",
+   "rarity": 10.2
   },
   {
    "id": 15,
@@ -194,8 +194,8 @@
    "detail": "Use only dual wield weapons to escape Kowloon.",
    "group": "default",
    "hidden": false,
-   "earned": false,
-   "earnedAt": null,
+   "earned": true,
+   "earnedAt": "2026-12-10T16:14:28Z",
    "rarity": 1.9
   },
   {
@@ -205,9 +205,9 @@
    "detail": "Escape Kowloon.",
    "group": "default",
    "hidden": false,
-   "earned": false,
-   "earnedAt": null,
-   "rarity": 12.3
+   "earned": true,
+   "earnedAt": "2026-12-10T16:14:57Z",
+   "rarity": 12.8
   },
   {
    "id": 17,
@@ -216,9 +216,9 @@
    "detail": "Destroy all targets and structures while making your way up the river.",
    "group": "default",
    "hidden": false,
-   "earned": false,
-   "earnedAt": null,
-   "rarity": 4.5
+   "earned": true,
+   "earnedAt": "2026-12-10T17:18:52Z",
+   "rarity": 4.7
   },
   {
    "id": 18,
@@ -227,9 +227,9 @@
    "detail": "Find the Soviet connection in Laos.",
    "group": "default",
    "hidden": false,
-   "earned": false,
-   "earnedAt": null,
-   "rarity": 10.8
+   "earned": true,
+   "earnedAt": "2026-12-10T17:29:08Z",
+   "rarity": 11.3
   },
   {
    "id": 19,
@@ -238,8 +238,8 @@
    "detail": "Guide the squad through the Soviet outpost without them getting killed.",
    "group": "default",
    "hidden": false,
-   "earned": false,
-   "earnedAt": null,
+   "earned": true,
+   "earnedAt": "2026-12-10T17:35:06Z",
    "rarity": 2.6
   },
   {
@@ -249,9 +249,9 @@
    "detail": "Enter the Soviet relay station undetected.",
    "group": "default",
    "hidden": false,
-   "earned": false,
-   "earnedAt": null,
-   "rarity": 3.4
+   "earned": true,
+   "earnedAt": "2026-12-10T17:49:45Z",
+   "rarity": 3.5
   },
   {
    "id": 21,
@@ -260,8 +260,8 @@
    "detail": "Get to the POW compound in the Hind using only rockets.",
    "group": "default",
    "hidden": false,
-   "earned": false,
-   "earnedAt": null,
+   "earned": true,
+   "earnedAt": "2026-12-10T18:13:09Z",
    "rarity": 1.5
   },
   {
@@ -271,8 +271,8 @@
    "detail": "Incinerate 10 enemies with the flamethrower attachment in the POW compound.",
    "group": "default",
    "hidden": false,
-   "earned": false,
-   "earnedAt": null,
+   "earned": true,
+   "earnedAt": "2026-12-10T18:22:41Z",
    "rarity": 1.8
   },
   {
@@ -282,8 +282,8 @@
    "detail": "Escape the ship with 2:15 left on the timer in Veteran.",
    "group": "default",
    "hidden": false,
-   "earned": false,
-   "earnedAt": null,
+   "earned": true,
+   "earnedAt": "2026-12-10T16:54:21Z",
    "rarity": 1.3
   },
   {
@@ -293,9 +293,9 @@
    "detail": "Escape the Past.",
    "group": "default",
    "hidden": false,
-   "earned": false,
-   "earnedAt": null,
-   "rarity": 11.6
+   "earned": true,
+   "earnedAt": "2026-12-10T16:55:29Z",
+   "rarity": 12.1
   },
   {
    "id": 25,
@@ -304,9 +304,9 @@
    "detail": "Kill 7 monkeys in under 10 seconds in the Rebirth labs.",
    "group": "default",
    "hidden": false,
-   "earned": false,
-   "earnedAt": null,
-   "rarity": 2.2
+   "earned": true,
+   "earnedAt": "2026-12-10T18:46:49Z",
+   "rarity": 2.3
   },
   {
    "id": 26,
@@ -315,8 +315,8 @@
    "detail": "Make it through the NOVA 6 gas without dying on Rebirth Island.",
    "group": "default",
    "hidden": false,
-   "earned": false,
-   "earnedAt": null,
+   "earned": true,
+   "earnedAt": "2026-12-10T19:18:06Z",
    "rarity": 2.4
   },
   {
@@ -326,9 +326,9 @@
    "detail": "Crack the code.",
    "group": "default",
    "hidden": false,
-   "earned": false,
-   "earnedAt": null,
-   "rarity": 9.7
+   "earned": true,
+   "earnedAt": "2026-12-10T19:37:26Z",
+   "rarity": 10
   },
   {
    "id": 28,
@@ -350,7 +350,7 @@
    "hidden": false,
    "earned": false,
    "earnedAt": null,
-   "rarity": 9.2
+   "rarity": 9.6
   },
   {
    "id": 30,
@@ -361,7 +361,7 @@
    "hidden": false,
    "earned": false,
    "earnedAt": null,
-   "rarity": 2.4
+   "rarity": 2.5
   },
   {
    "id": 31,
@@ -383,7 +383,7 @@
    "hidden": false,
    "earned": true,
    "earnedAt": "2026-07-25T13:59:46Z",
-   "rarity": 19.6
+   "rarity": 19.8
   },
   {
    "id": 33,
@@ -392,9 +392,9 @@
    "detail": "Use the explosive bolts to kill 30 enemies in the campaign.",
    "group": "default",
    "hidden": false,
-   "earned": false,
-   "earnedAt": null,
-   "rarity": 3
+   "earned": true,
+   "earnedAt": "2026-12-10T14:24:46Z",
+   "rarity": 3.1
   },
   {
    "id": 34,
@@ -403,8 +403,8 @@
    "detail": "Complete \"Operation 40,\" \"Vorkuta,\" and \"Executive Order\" on Veteran difficulty.",
    "group": "default",
    "hidden": false,
-   "earned": false,
-   "earnedAt": null,
+   "earned": true,
+   "earnedAt": "2026-12-10T14:55:32Z",
    "rarity": 2.2
   },
   {
@@ -414,8 +414,8 @@
    "detail": "Complete \"SOG\" and \"The Defector\" on Veteran difficulty.",
    "group": "default",
    "hidden": false,
-   "earned": false,
-   "earnedAt": null,
+   "earned": true,
+   "earnedAt": "2026-12-10T15:42:17Z",
    "rarity": 1.9
   },
   {
@@ -425,8 +425,8 @@
    "detail": "Complete \"Numbers,\" \"Project Nova,\" and \"Victor Charlie\" on Veteran difficulty.",
    "group": "default",
    "hidden": false,
-   "earned": false,
-   "earnedAt": null,
+   "earned": true,
+   "earnedAt": "2026-12-10T17:12:39Z",
    "rarity": 1.7
   },
   {
@@ -436,8 +436,8 @@
    "detail": "Complete \"Crash Site,\" \"WMD,\" and \"Payback\" on Veteran difficulty.",
    "group": "default",
    "hidden": false,
-   "earned": false,
-   "earnedAt": null,
+   "earned": true,
+   "earnedAt": "2026-12-10T18:35:44Z",
    "rarity": 1.7
   },
   {
@@ -471,7 +471,7 @@
    "hidden": false,
    "earned": true,
    "earnedAt": "2026-07-30T15:38:45Z",
-   "rarity": 6.1
+   "rarity": 6
   },
   {
    "id": 41,
@@ -526,7 +526,7 @@
    "hidden": false,
    "earned": true,
    "earnedAt": "2026-07-30T15:10:12Z",
-   "rarity": 14.5
+   "rarity": 14.4
   },
   {
    "id": 46,
@@ -548,7 +548,7 @@
    "hidden": false,
    "earned": true,
    "earnedAt": "2026-07-30T15:08:08Z",
-   "rarity": 36.6
+   "rarity": 35.9
   },
   {
    "id": 48,
@@ -570,7 +570,7 @@
    "hidden": false,
    "earned": true,
    "earnedAt": "2026-07-26T15:31:08Z",
-   "rarity": 7.1
+   "rarity": 7
   },
   {
    "id": 50,
@@ -647,7 +647,7 @@
    "hidden": false,
    "earned": true,
    "earnedAt": "2026-07-21T13:46:53Z",
-   "rarity": 0.6
+   "rarity": 0.7
   },
   {
    "id": 57,
