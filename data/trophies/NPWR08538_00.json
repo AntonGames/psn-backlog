@@ -21,8 +21,8 @@
    "detail": "Earn all Need for Speed™ Trophies",
    "group": "default",
    "hidden": false,
-   "earned": false,
-   "earnedAt": null,
+   "earned": true,
+   "earnedAt": "2026-12-10T20:34:33Z",
    "rarity": 5.1
   },
   {
@@ -307,8 +307,8 @@
    "detail": "Complete 15 daily challenges",
    "group": "default",
    "hidden": false,
-   "earned": false,
-   "earnedAt": null,
+   "earned": true,
+   "earnedAt": "2026-12-10T20:34:33Z",
    "rarity": 18.3
   },
   {

@@ -24,8 +24,8 @@
    "detail": "Complete the Prologue",
    "group": "default",
    "hidden": false,
-   "earned": false,
-   "earnedAt": null,
+   "earned": true,
+   "earnedAt": "2026-12-11T14:34:20Z",
    "rarity": 73.3
   },
   {
@@ -48,7 +48,7 @@
    "hidden": false,
    "earned": false,
    "earnedAt": null,
-   "rarity": 40.4
+   "rarity": 40.3
   },
   {
    "id": 4,
@@ -321,8 +321,8 @@
    "detail": "Unlock a Movie Challenge",
    "group": "default",
    "hidden": false,
-   "earned": false,
-   "earnedAt": null,
+   "earned": true,
+   "earnedAt": "2026-12-11T15:16:07Z",
    "rarity": 48.2
   },
   {
@@ -354,8 +354,8 @@
    "detail": "Complete an Activity",
    "group": "default",
    "hidden": false,
-   "earned": false,
-   "earnedAt": null,
+   "earned": true,
+   "earnedAt": "2026-12-11T14:39:18Z",
    "rarity": 69.7
   },
   {
@@ -387,8 +387,8 @@
    "detail": "Complete a Dare",
    "group": "default",
    "hidden": false,
-   "earned": false,
-   "earnedAt": null,
+   "earned": true,
+   "earnedAt": "2026-12-11T14:36:06Z",
    "rarity": 72
   },
   {
@@ -420,8 +420,8 @@
    "detail": "Buy your first Vehicle",
    "group": "default",
    "hidden": false,
-   "earned": false,
-   "earnedAt": null,
+   "earned": true,
+   "earnedAt": "2026-12-11T14:36:41Z",
    "rarity": 71.3
   },
   {
@@ -497,8 +497,8 @@
    "detail": "Complete the Shift Tutorial",
    "group": "default",
    "hidden": false,
-   "earned": false,
-   "earnedAt": null,
+   "earned": true,
+   "earnedAt": "2026-12-11T14:25:17Z",
    "rarity": 79.6
   },
   {
