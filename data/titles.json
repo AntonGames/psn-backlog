@@ -1,5 +1,26 @@
 [
  {
+  "npCommunicationId": "NPWR21085_00",
+  "name": "Grand Theft Auto VI",
+  "platform": "PS5",
+  "npServiceName": "trophy2",
+  "progress": 17,
+  "defined": {
+   "bronze": 46,
+   "silver": 6,
+   "gold": 2,
+   "platinum": 1
+  },
+  "earned": {
+   "bronze": 12,
+   "silver": 0,
+   "gold": 0,
+   "platinum": 0
+  },
+  "lastUpdated": "2026-12-13T19:03:15Z",
+  "icon": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR21085_00/a71143e7-a67a-434e-b61d-38653cf9608f.png"
+ },
+ {
   "npCommunicationId": "NPWR04034_00",
   "name": "Injustice",
   "platform": "PS3",
@@ -103,27 +124,6 @@
   },
   "lastUpdated": "2026-12-10T20:36:37Z",
   "icon": "https://image.api.playstation.com/trophy/np/NPWR59944_00_00B94EF69FAD0E20B4CBC73E4EF8D0C7F2ED0B29FB/FB28038C970AAF1B914B945BCAB98BF0E9044D11.PNG"
- },
- {
-  "npCommunicationId": "NPWR21085_00",
-  "name": "Grand Theft Auto VI",
-  "platform": "PS5",
-  "npServiceName": "trophy2",
-  "progress": 17,
-  "defined": {
-   "bronze": 46,
-   "silver": 6,
-   "gold": 2,
-   "platinum": 1
-  },
-  "earned": {
-   "bronze": 12,
-   "silver": 0,
-   "gold": 0,
-   "platinum": 0
-  },
-  "lastUpdated": "2026-12-09T15:13:43Z",
-  "icon": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR21085_00/a71143e7-a67a-434e-b61d-38653cf9608f.png"
  },
  {
   "npCommunicationId": "NPWR05254_00",
