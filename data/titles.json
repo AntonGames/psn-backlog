@@ -1,5 +1,26 @@
 [
  {
+  "npCommunicationId": "NPWR00331_00",
+  "name": "DRIVER San Francisco",
+  "platform": "PS3",
+  "npServiceName": "trophy",
+  "progress": 100,
+  "defined": {
+   "bronze": 38,
+   "silver": 10,
+   "gold": 2,
+   "platinum": 1
+  },
+  "earned": {
+   "bronze": 38,
+   "silver": 10,
+   "gold": 2,
+   "platinum": 1
+  },
+  "lastUpdated": "2026-12-14T15:06:51Z",
+  "icon": "https://image.api.playstation.com/trophy/np/NPWR00331_00_00894CA1AC36DA4DA9FCF3D9ECABE0BD54BE2D3B09/CF666EF2C89686B0E9586090CA3E6CC0B5DC5C47.PNG"
+ },
+ {
   "npCommunicationId": "NPWR21085_00",
   "name": "Grand Theft Auto VI",
   "platform": "PS5",
@@ -17,7 +38,7 @@
    "gold": 0,
    "platinum": 0
   },
-  "lastUpdated": "2026-12-13T19:03:15Z",
+  "lastUpdated": "2026-12-13T19:44:11Z",
   "icon": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR21085_00/a71143e7-a67a-434e-b61d-38653cf9608f.png"
  },
  {
@@ -61,27 +82,6 @@
   },
   "lastUpdated": "2026-12-12T14:57:43Z",
   "icon": "https://image.api.playstation.com/trophy/np/NPWR08538_00_005BCD0C95E2E5EDAB4E272262983CCE2406A84C56/9E030E907739B174AB95B8B95645FBBDADB659BB.PNG"
- },
- {
-  "npCommunicationId": "NPWR00331_00",
-  "name": "DRIVER San Francisco",
-  "platform": "PS3",
-  "npServiceName": "trophy",
-  "progress": 41,
-  "defined": {
-   "bronze": 38,
-   "silver": 10,
-   "gold": 2,
-   "platinum": 1
-  },
-  "earned": {
-   "bronze": 19,
-   "silver": 2,
-   "gold": 1,
-   "platinum": 0
-  },
-  "lastUpdated": "2026-12-11T15:35:31Z",
-  "icon": "https://image.api.playstation.com/trophy/np/NPWR00331_00_00894CA1AC36DA4DA9FCF3D9ECABE0BD54BE2D3B09/CF666EF2C89686B0E9586090CA3E6CC0B5DC5C47.PNG"
  },
  {
   "npCommunicationId": "NPWR09396_00",
