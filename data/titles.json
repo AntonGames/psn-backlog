@@ -1,5 +1,26 @@
 [
  {
+  "npCommunicationId": "NPWR01247_00",
+  "name": "Call of Duty®: Black Ops",
+  "platform": "PS3",
+  "npServiceName": "trophy",
+  "progress": 100,
+  "defined": {
+   "bronze": 51,
+   "silver": 18,
+   "gold": 1,
+   "platinum": 1
+  },
+  "earned": {
+   "bronze": 51,
+   "silver": 18,
+   "gold": 1,
+   "platinum": 1
+  },
+  "lastUpdated": "2026-12-16T09:50:07Z",
+  "icon": "https://image.api.playstation.com/trophy/np/NPWR01247_00_0081F62DCDA79FB17FE22878978F7D55E007C364C6/ED88D97F801A3E7D3DDC317D8935C457B2754190.PNG"
+ },
+ {
   "npCommunicationId": "NPWR00331_00",
   "name": "DRIVER San Francisco",
   "platform": "PS3",
@@ -250,27 +271,6 @@
   },
   "lastUpdated": "2026-12-04T05:56:51Z",
   "icon": "https://image.api.playstation.com/trophy/np/NPWR02249_00_0087618E269F9326F81B2561A3AB3AE49ED3914A4F/0F31B432C764B6F7028C4E4E7E12154EAED8E10B.PNG"
- },
- {
-  "npCommunicationId": "NPWR01247_00",
-  "name": "Call of Duty®: Black Ops",
-  "platform": "PS3",
-  "npServiceName": "trophy",
-  "progress": 53,
-  "defined": {
-   "bronze": 51,
-   "silver": 18,
-   "gold": 1,
-   "platinum": 1
-  },
-  "earned": {
-   "bronze": 34,
-   "silver": 8,
-   "gold": 0,
-   "platinum": 0
-  },
-  "lastUpdated": "2026-12-04T05:56:44Z",
-  "icon": "https://image.api.playstation.com/trophy/np/NPWR01247_00_0081F62DCDA79FB17FE22878978F7D55E007C364C6/ED88D97F801A3E7D3DDC317D8935C457B2754190.PNG"
  },
  {
   "npCommunicationId": "NPWR01796_00",
