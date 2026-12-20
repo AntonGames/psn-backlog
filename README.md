@@ -2,7 +2,7 @@
 
 Уровень **569** · 🏆 232 · 🥇 1194 · 🥈 3382 · 🥉 8824  
 Списков трофеев: **373**, закрыто на 100%: **250**, в бэклоге: **123**  
-Данные PSN: 2026-12-19
+Данные PSN: 2026-12-20
 
 ## Итого осталось
 
@@ -32,6 +32,7 @@
 
 | Дата | Выбиваемых трофеев | Осталось ч | Офлайн ч | Онлайн ч | Платин |
 |---|---:|---:|---:|---:|---:|
+| 2026-12-20 | 4418 | 4475 | 4309 | 166 | 232 |
 | 2026-12-19 | 4418 | 4475 | 4309 | 166 | 232 |
 | 2026-12-18 | 4418 | 4475 | 4309 | 166 | 232 |
 | 2026-12-17 | 4418 | 4475 | 4309 | 166 | 232 |
@@ -43,7 +44,6 @@
 | 2026-12-10 | 4501 | 4544 | 4370 | 174 | 227 |
 | 2026-12-09 | 4541 | 4565 | 4379 | 186 | 227 |
 | 2026-12-08 | 4569 | 4591 | 4383 | 207 | 227 |
-| 2026-12-07 | 4704 | 4646 | 4438 | 207 | 226 |
 
 Вся история — в [`data/history.csv`](data/history.csv).
 
@@ -118,7 +118,7 @@
 | 2 | [Call of Duty: Black Ops II](games/call-of-duty-black-ops-ii-ps4.md) | PS4 | 54/91 (58%) | ❌ | **2 ч** 🔁 | 2 | 0 |  | 235 ч | 7-8/10 (full list); campaign part ~5/10 |
 | 3 | [Back to the Future - Episode 1: It's About Time](games/back-to-the-future-episode-1-its-about-time-ps3.md) | PS3 | 4/12 (23%) | — | **2 ч** | 2 | 0 |  |  |  |
 | 4 | [Paranormal Activity](games/paranormal-activity-ps4.md) | PS4 | 1/12 (9%) | ❌ | **3 ч** | 3 | 0 |  |  | 4.75/10 (Stratege votes) |
-| 5 | [Grand Theft Auto V](games/grand-theft-auto-v-ps5.md) | PS5 | 39/78 (50%) | ❌ | **4.4 ч** 🔁 | 4.4 | 0 |  | 90 ч | 5/10 |
+| 5 | [Grand Theft Auto V](games/grand-theft-auto-v-ps5.md) | PS5 | 39/78 (50%) | ❌ | **4.4 ч** 🔁 | 4.4 | 0 |  | 91 ч | 5/10 |
 | 6 | [Call of Duty Modern Warfare II](games/call-of-duty-modern-warfare-ii-ps5-npwr50314_00.md) | PS5 | 12/25 (51%) | ❌ | **4.5 ч** | 4.5 | 0 |  | 15 ч | 5/10 |
 | 7 | [Journey](games/journey-ps4.md) ⚠ | PS4 | 2/14 (9%) | — | **6.4 ч** | 3.9 | 2.5 |  | 3.9 ч |  |
 | 8 | [Battlefield 3](games/battlefield-3-ps3.md) | PS3 | 43/64 (73%) | ❌ | **9 ч** | 9 | 0 |  |  | 3/10 (remaining campaign part) |
@@ -233,8 +233,8 @@
 | 117 | [Fallout 4](games/fallout-4-ps4.md) | PS4 | 15/85 (14%) | ❌ | **95 ч** | 95 | 0 |  | 39 ч | 3/10 |
 | 118 | [Red Dead Redemption](games/red-dead-redemption-ps3.md) ⚠ | PS3 | 4/91 (4%) | ❌ | **109 ч** | 64 | 46 |  |  | 5/10 (est.; PowerPyx rates the offline-only remaster 4/10) |
 | 119 | [The Witcher 3: Wild Hunt](games/the-witcher-3-wild-hunt-ps4.md) | PS4 | 2/79 (2%) | ❌ | **135 ч** | 135 | 0 |  | 16 ч | 5/10 (PlatPrices 7/10; Death March required) |
-| 120 | [Grand Theft Auto VI](games/grand-theft-auto-vi-ps5.md) | PS5 | 12/55 (17%) | ❌ | **158 ч** | 158 | 0 |  | 90 ч | 4/10 |
-| 121 | [Red Dead Redemption 2](games/red-dead-redemption-2-ps4.md) ⚠ | PS4 | 10/52 (14%) | ❌ | **213 ч** | 145 | 67 |  | 109 ч | 6/10 |
+| 120 | [Grand Theft Auto VI](games/grand-theft-auto-vi-ps5.md) | PS5 | 12/55 (17%) | ❌ | **158 ч** | 158 | 0 |  | 91 ч | 4/10 |
+| 121 | [Red Dead Redemption 2](games/red-dead-redemption-2-ps4.md) ⚠ | PS4 | 10/52 (14%) | ❌ | **213 ч** | 145 | 67 |  | 115 ч | 6/10 |
 | 122 | [ASTRO’s PLAYROOM](games/astros-playroom-ps5.md) | PS5 | 46/51 (93%) | ✅ | **⛔** | 0 | 0 | 5 | 9.3 ч | 1/10 |
 | 123 | [Tom Clancy’s The Division2](games/tom-clancys-the-division2-ps4.md) | PS4 | 61/79 (78%) | ✅ | **⛔** | 0 | 0 | 18 | 40 ч | 3/10 (DLC groups) |
 
