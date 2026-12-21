@@ -8,89 +8,92 @@ X-WR-TIMEZONE:Europe/Vilnius
 X-WR-CALDESC:Закрытие серверов · делистинг · д
  ругие сроки из трекера psn-backlog
 BEGIN:VEVENT
-UID:2026-12-01-psn-psn-npsso@psn-backlog
+UID:2026-12-01-psn-psn-npsso-01-12@psn-backlog
 DTSTAMP:20261201T000000Z
 DTSTART;VALUE=DATE:20261201
 DTEND;VALUE=DATE:20261202
-SUMMARY:PSN: токен PSN_NPSSO не работает — синк ст
- оит
-DESCRIPTION:С 30.11.2026 Update backlog падает: Sony не прин
- имает NPSSO. Войти на playstation.com под Anton_games337 
- → https://ca.account.sony.com/api/v1/ssocookie → скопироват
- ь значение npsso → GitHub → Settings → Secrets and variabl
- es → Actions → PSN_NPSSO → Update → запустить Update bac
- klog вручную. После замены сдвинуть дедла
- йн продления (2027-01-05) на ~60 дней от новой д
- аты. https://github.com/AntonGames/psn-backlog/settings/secrets/action
- s
+SUMMARY:PSN: токен PSN_NPSSO не работал — решено 01.
+ 12
+DESCRIPTION:Решено 01.12.2026: токен заменён\, синк 
+ снова работает. С 30.11.2026 Update backlog падает: S
+ ony не принимает NPSSO. Войти на playstation.com под
+  Anton_games337 → https://ca.account.sony.com/api/v1/ssocookie → ск
+ опировать значение npsso → GitHub → Settings → Sec
+ rets and variables → Actions → PSN_NPSSO → Update → запуст
+ ить Update backlog вручную. После замены сдвин
+ уть дедлайн продления (2027-01-05) на ~60 дней 
+ от новой даты. https://github.com/AntonGames/psn-backlog/setti
+ ngs/secrets/actions
 URL:https://github.com/AntonGames/psn-backlog/settings/secrets/actions
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:PSN: токен PSN_NPSSO не работает — синк 
- стоит
+DESCRIPTION:PSN: токен PSN_NPSSO не работал — решено
+  01.12
 TRIGGER:-P30D
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:PSN: токен PSN_NPSSO не работает — синк 
- стоит
+DESCRIPTION:PSN: токен PSN_NPSSO не работал — решено
+  01.12
 TRIGGER:-P7D
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:PSN: токен PSN_NPSSO не работает — синк 
- стоит
+DESCRIPTION:PSN: токен PSN_NPSSO не работал — решено
+  01.12
 TRIGGER:-P1D
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:2026-12-21-psn-psn-npsso@psn-backlog
+UID:2026-12-21-psn-psn-npsso-21-12@psn-backlog
 DTSTAMP:20261221T000000Z
 DTSTART;VALUE=DATE:20261221
 DTEND;VALUE=DATE:20261222
-SUMMARY:PSN: токен PSN_NPSSO снова не работает — с
- инк стоит
-DESCRIPTION:С 21.12.2026 Update backlog падает: Sony не прин
- имает NPSSO (последний синк 20.12 10:08 UTC). Войт
- и на playstation.com под Anton_games337 → https://ca.account.sony
- .com/api/v1/ssocookie → скопировать npsso → GitHub → Set
- tings → Secrets and variables → Actions → PSN_NPSSO → Update → 
- запустить Update backlog вручную. После замены
-  сдвинуть дедлайн продления (2027-01-05) на ~60
-  дней от новой даты. https://github.com/AntonGames/psn-bac
- klog/settings/secrets/actions
+SUMMARY:PSN: токен PSN_NPSSO не работал — решено 21.
+ 12
+DESCRIPTION:Решено 21.12.2026: токен заменён\, синк 
+ снова работает. С 21.12.2026 Update backlog падает: S
+ ony не принимает NPSSO (последний синк 20.12 10:0
+ 8 UTC). Войти на playstation.com под Anton_games337 → https:/
+ /ca.account.sony.com/api/v1/ssocookie → скопировать npsso 
+ → GitHub → Settings → Secrets and variables → Actions → PSN_NPS
+ SO → Update → запустить Update backlog вручную. По
+ сле замены сдвинуть дедлайн продления (2
+ 027-01-05) на ~60 дней от новой даты. https://github.com
+ /AntonGames/psn-backlog/settings/secrets/actions
 URL:https://github.com/AntonGames/psn-backlog/settings/secrets/actions
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:PSN: токен PSN_NPSSO снова не работает —
-  синк стоит
+DESCRIPTION:PSN: токен PSN_NPSSO не работал — решено
+  21.12
 TRIGGER:-P30D
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:PSN: токен PSN_NPSSO снова не работает —
-  синк стоит
+DESCRIPTION:PSN: токен PSN_NPSSO не работал — решено
+  21.12
 TRIGGER:-P7D
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:PSN: токен PSN_NPSSO снова не работает —
-  синк стоит
+DESCRIPTION:PSN: токен PSN_NPSSO не работал — решено
+  21.12
 TRIGGER:-P1D
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:2027-01-05-psn-psn-npsso@psn-backlog
-DTSTAMP:20261111T000000Z
-DTSTART;VALUE=DATE:20270105
-DTEND;VALUE=DATE:20270106
+UID:2027-02-19-psn-psn-npsso@psn-backlog
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270219
+DTEND;VALUE=DATE:20270220
 SUMMARY:PSN: продлить токен PSN_NPSSO
-DESCRIPTION:Токен NPSSO живёт ~60 дней (взят 9–11 но
- ября 2026). Новый: playstation.com → https://ca.account.sony.c
- om/api/v1/ssocookie → GitHub → Settings → Secrets and variables →
-  Actions → PSN_NPSSO → Update. После замены сдвиньт
- е эту дату в data/deadlines.json. https://github.com/AntonGames/
- psn-backlog/settings/secrets/actions
+DESCRIPTION:Токен NPSSO живёт до ~60 дней (взят 21.12.
+ 2026)\, но умирает раньше\, если выйти из ак
+ каунта на playstation.com. Новый: playstation.com → https:
+ //ca.account.sony.com/api/v1/ssocookie → GitHub → Settings → Secret
+ s and variables → Actions → PSN_NPSSO → Update. После заме
+ ны сдвиньте эту дату в data/deadlines.json. https://git
+ hub.com/AntonGames/psn-backlog/settings/secrets/actions
 URL:https://github.com/AntonGames/psn-backlog/settings/secrets/actions
 BEGIN:VALARM
 ACTION:DISPLAY

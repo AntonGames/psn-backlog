@@ -18,8 +18,8 @@
 
 ## ⏰ Ближайшие дедлайны
 
-- **2026-12-21** — PSN: токен PSN_NPSSO снова не работает — синк стоит ([ссылка](https://github.com/AntonGames/psn-backlog/settings/secrets/actions))
-- **2027-01-05** — PSN: продлить токен PSN_NPSSO ([ссылка](https://github.com/AntonGames/psn-backlog/settings/secrets/actions))
+- **2026-12-21** — PSN: токен PSN_NPSSO не работал — решено 21.12 ([ссылка](https://github.com/AntonGames/psn-backlog/settings/secrets/actions))
+- **2027-02-19** — PSN: продлить токен PSN_NPSSO ([ссылка](https://github.com/AntonGames/psn-backlog/settings/secrets/actions))
 
 Все сроки — в календаре по подписке: `calendar/deadlines.ics` (как подключить — в разделе «Автоматика»).
 
