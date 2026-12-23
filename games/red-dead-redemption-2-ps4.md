@@ -2,16 +2,16 @@
 
 <img src="https://image.api.playstation.com/trophy/np/NPWR09412_00_005BE1C07B44C5D5137CFF609DF9C1BD125CE56787/E1C7515ADB58B892CCC0BB0D0F94512963E11203.PNG" height="96" alt="">
 
-**Прогресс:** 10/52 (14%) `█░░░░░░░░░` · **Платина:** ❌
+**Прогресс:** 11/52 (15%) `██░░░░░░░░` · **Платина:** ❌
 
 | Параметр | Значение |
 |---|---|
-| Осталось (оценка) | **~213 ч** (разброс 180–280 ч) |
+| Осталось (оценка) | **~212 ч** (разброс 180–280 ч) |
 | Из них офлайн / онлайн | 145 ч / 67 ч |
 | Время на 100% по гайду | 240-300 (200 SP + 40-100 RDO) ч |
 | Сложность по гайду | 6/10 |
 | Онлайн-сервера | 🟢 работают Проверено 21.12.2026: новых анонсов закрытия нет (также 14.12, 07.12, 01.12, 23.11, 16.11 и 11.11). Ранее (09.11.2026): Red Dead Online на PS4 работает: Rockstar продолжает ежемесячные события, текущее (Thanksgiving) идёт с 3 по 30 ноября 2026 (статья RockstarINTEL от 04.11.2026); о закрытии ничего не объявлено. Нужен PS Plus. |
-| Наиграно (PSN) | 117 ч |
+| Наиграно (PSN) | 125 ч |
 | Нужен интернет даже для соло | нет |
 | Уверенность оценки | medium |
 
@@ -23,18 +23,18 @@
 
 ## Невыбитые трофеи
 
-### Основная игра — 10/52
+### Основная игра — 11/52
 
 | | Трофей | Описание | Категория | ~ч | Редкость | Заметка |
 |---|---|---|---|---|---|---|
 | 🏆 | Legend of the West | Legend of the West | офлайн |  | 0.1% | platinum; needs Red Dead Online rank 50 |
-| 🥉 | To Greener Pastures | Complete Chapter 2. | офлайн | 5 | 42.1% |  |
-| 🥉 | Settling Feuds | Complete Chapter 3. | офлайн | 6 | 35.7% |  |
-| 🥉 | Washed Ashore | Complete Chapter 4. | офлайн | 6 | 31.8% |  |
-| 🥉 | No Traitors | Complete Chapter 5. | офлайн | 6 | 31% |  |
-| 🥉 | Third Time Lucky | Complete 'Goodbye, Dear Friend'. | офлайн | 4 | 29.2% |  |
-| 🥈 | Redemption | Complete 'Red Dead Redemption'. | офлайн | 6 | 27.5% |  |
-| 🥉 | Cowboy Builder | Complete 'A New Jerusalem'. | офлайн | 2 | 25.3% |  |
+| 🥉 | To Greener Pastures | Complete Chapter 2. | офлайн | 5 | 42% |  |
+| 🥉 | Settling Feuds | Complete Chapter 3. | офлайн | 6 | 35.6% |  |
+| 🥉 | Washed Ashore | Complete Chapter 4. | офлайн | 6 | 31.7% |  |
+| 🥉 | No Traitors | Complete Chapter 5. | офлайн | 6 | 30.9% |  |
+| 🥉 | Third Time Lucky | Complete 'Goodbye, Dear Friend'. | офлайн | 4 | 29.1% |  |
+| 🥈 | Redemption | Complete 'Red Dead Redemption'. | офлайн | 6 | 27.4% |  |
+| 🥉 | Cowboy Builder | Complete 'A New Jerusalem'. | офлайн | 2 | 25.2% |  |
 | 🥇 | Endless Summer | Complete the Epilogue. | офлайн | 3 | 24.3% |  |
 | 🥈 | Lending a Hand | Complete all optional Honor story missions. | офлайн | 2 | 7.7% | ⚠️ упускаемый. optional Honor missions; keep high honor (Ch6 mission needs honor 4/8); epilogue replay trick may work |
 | 🥇 | Best in the West | Attain 100% completion. | офлайн | 45 | 0.5% | 100% completion: all missions, strangers, challenges, collectibles |
@@ -43,32 +43,31 @@
 | 🥉 | Artificial Intelligence | Discover the fate of Marko Dragic. | офлайн | 0.5 | 5.4% |  |
 | 🥉 | Pony Up | Spend $5000 across all shops. | офлайн |  | 13.6% |  |
 | 🥉 | Extreme Personality | Reach maximum or minimum Honor level. | офлайн | 0.5 | 20.4% |  |
-| 🥉 | Western Stranger | Complete 10 Stranger mission strands. | офлайн |  | 9.9% | part of 100% |
+| 🥉 | Western Stranger | Complete 10 Stranger mission strands. | офлайн |  | 9.8% | part of 100% |
 | 🥉 | Bountiful | Survive 3 days holding a bounty of $250 in all states. | офлайн | 2 | 0.9% | easier after story |
 | 🥈 | Collector's Item | Complete one of the Collectable strands. | офлайн | 4 | 4.2% | e.g. dreamcatchers or dinosaur bones |
 | 🥉 | Paying Respects | Find the graves of each of your fallen companions. | офлайн | 1 | 1.9% |  |
 | 🥉 | It's Art | Find a permanent home for the squirrel statue. | офлайн | 0.3 | 0.5% |  |
 | 🥉 | Skin Deep | Skin every species of animal in Story Mode. | офлайн | 10 | 0.3% |  |
 | 🥉 | Zoologist | Study every animal across all states in Story Mode. | офлайн | 12 | 0.3% |  |
-| 🥉 | It was THIS Big! | Catch a fish weighing at least 16 lbs (7.3 kg). | офлайн | 0.5 | 22% |  |
 | 🥉 | Grin and Bear it | Survive 18 bear attacks and kill the bear each time in Story Mode. | офлайн | 4 | 0.3% | 18 bear kills, grind |
-| 🥉 | Breakout | Red Dead Online: Complete the Intro. | 🌐 онлайн | 1 | 32.8% | [MP] |
-| 🥉 | Series Major | Red Dead Online: Take part in a Series. | 🌐 онлайн | 0.3 | 13.1% | [MP] |
+| 🥉 | Breakout | Red Dead Online: Complete the Intro. | 🌐 онлайн | 1 | 32.6% | [MP] |
+| 🥉 | Series Major | Red Dead Online: Take part in a Series. | 🌐 онлайн | 0.3 | 13% | [MP] |
 | 🥉 | Gun For Hire | Red Dead Online: Accept 10 Free Roam missions from characters around the world. | 🌐 онлайн | 1 | 9.2% | [MP] |
 | 🥉 | Eventful | Red Dead Online: Play 5 Free Roam Events. | 🌐 онлайн | 0.5 | 2.5% | [MP] |
-| 🥉 | Buckle Up | Red Dead Online: Achieve 5 gold belt buckles from awards. | 🌐 онлайн | 0.5 | 10.5% | [MP] |
+| 🥉 | Buckle Up | Red Dead Online: Achieve 5 gold belt buckles from awards. | 🌐 онлайн | 0.5 | 10.4% | [MP] |
 | 🥉 | The Real Deal | Red Dead Online: Achieve MVP 3 times (in a round with at least 4 players). | 🌐 онлайн | 1.5 | 1.5% | [MP] MVP in rounds with 4+ players |
 | 🥉 | Horses for Courses | Red Dead Online: Concurrently own 5 horses. | 🌐 онлайн |  | 1% | [MP] needs ~$1700 RDO money |
-| 🥉 | Getting Started | Red Dead Online: Reach Rank 10. | 🌐 онлайн |  | 16.2% | [MP] |
+| 🥉 | Getting Started | Red Dead Online: Reach Rank 10. | 🌐 онлайн |  | 16.1% | [MP] |
 | 🥇 | Notorious | Red Dead Online: Reach Rank 50. | 🌐 онлайн | 60 | 3.4% | [MP] rank 50; XP exploit patched, ~60-100h grind |
-| 🥉 | All's Fair | Red Dead Online: Successfully counter a rival Posse's Free Roam mission. | 🌐 онлайн | 1 | 5.3% | [MP] needs rival posse mission in public lobby |
-| 🥉 | Home Comforts | Red Dead Online: Purchase 5 camp improvements. | 🌐 онлайн |  | 2.8% | [MP] |
+| 🥉 | All's Fair | Red Dead Online: Successfully counter a rival Posse's Free Roam mission. | 🌐 онлайн | 1 | 5.2% | [MP] needs rival posse mission in public lobby |
+| 🥉 | Home Comforts | Red Dead Online: Purchase 5 camp improvements. | 🌐 онлайн |  | 2.7% | [MP] |
 | 🥉 | Non-Regulation | Red Dead Online: Craft 25 pieces of ammunition. | 🌐 онлайн | 0.2 | 1.5% | [MP] |
-| 🥉 | Posse Up | Red Dead Online: Form a Persistent Posse. | 🌐 онлайн | 0.1 | 5.7% | [co-op] |
-| 🥉 | Master Craftsman | Red Dead Online: Craft 20 items (excluding ammo). | 🌐 онлайн | 0.2 | 7% | [MP] |
-| 🥉 | Butchered | Red Dead Online: Sell 20 items to the Butcher. | 🌐 онлайн | 0.3 | 11.5% | [MP] |
+| 🥉 | Posse Up | Red Dead Online: Form a Persistent Posse. | 🌐 онлайн | 0.1 | 5.6% | [co-op] |
+| 🥉 | Master Craftsman | Red Dead Online: Craft 20 items (excluding ammo). | 🌐 онлайн | 0.2 | 6.9% | [MP] |
+| 🥉 | Butchered | Red Dead Online: Sell 20 items to the Butcher. | 🌐 онлайн | 0.3 | 11.4% | [MP] |
 | 🥉 | Picked to Perfection | Red Dead Online: Pick 25 Herbs. | 🌐 онлайн | 0.2 | 8.3% | [MP] |
-| 🥉 | Strength in Numbers | Red Dead Online: Complete a Free Roam mission as part of a Posse with at least 2 members. | 🌐 онлайн | 0.5 | 16.1% | [co-op] posse with 2+ members |
+| 🥉 | Strength in Numbers | Red Dead Online: Complete a Free Roam mission as part of a Posse with at least 2 members. | 🌐 онлайн | 0.5 | 16% | [co-op] posse with 2+ members |
 
 ---
 [← к бэклогу](../README.md) · [🌐 онлайн](../ONLINE.md) · [⛔ недоступно](../UNOBTAINABLE.md)

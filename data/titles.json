@@ -1,5 +1,26 @@
 [
  {
+  "npCommunicationId": "NPWR09412_00",
+  "name": "Red Dead Redemption 2",
+  "platform": "PS4",
+  "npServiceName": "trophy",
+  "progress": 15,
+  "defined": {
+   "bronze": 44,
+   "silver": 4,
+   "gold": 3,
+   "platinum": 1
+  },
+  "earned": {
+   "bronze": 11,
+   "silver": 0,
+   "gold": 0,
+   "platinum": 0
+  },
+  "lastUpdated": "2026-12-22T20:34:10Z",
+  "icon": "https://image.api.playstation.com/trophy/np/NPWR09412_00_005BE1C07B44C5D5137CFF609DF9C1BD125CE56787/E1C7515ADB58B892CCC0BB0D0F94512963E11203.PNG"
+ },
+ {
   "npCommunicationId": "NPWR21085_00",
   "name": "Grand Theft Auto VI",
   "platform": "PS5",
@@ -17,7 +38,7 @@
    "gold": 0,
    "platinum": 0
   },
-  "lastUpdated": "2026-12-20T20:11:23Z",
+  "lastUpdated": "2026-12-21T20:15:44Z",
   "icon": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR21085_00/a71143e7-a67a-434e-b61d-38653cf9608f.png"
  },
  {
@@ -418,27 +439,6 @@
   },
   "lastUpdated": "2026-11-15T20:50:23Z",
   "icon": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR24695_00/68b955dc-1ec1-4494-a4b7-751a9c90fe58.png"
- },
- {
-  "npCommunicationId": "NPWR09412_00",
-  "name": "Red Dead Redemption 2",
-  "platform": "PS4",
-  "npServiceName": "trophy",
-  "progress": 14,
-  "defined": {
-   "bronze": 44,
-   "silver": 4,
-   "gold": 3,
-   "platinum": 1
-  },
-  "earned": {
-   "bronze": 10,
-   "silver": 0,
-   "gold": 0,
-   "platinum": 0
-  },
-  "lastUpdated": "2026-11-15T14:12:16Z",
-  "icon": "https://image.api.playstation.com/trophy/np/NPWR09412_00_005BE1C07B44C5D5137CFF609DF9C1BD125CE56787/E1C7515ADB58B892CCC0BB0D0F94512963E11203.PNG"
  },
  {
   "npCommunicationId": "NPWR15873_00",
@@ -6132,6 +6132,27 @@
   "icon": "https://image.api.playstation.com/trophy/np/NPWR12662_00_00B7EA559F4B573528AD144F15C83E29F75FF728F7/1662FDC44BD6C0CE72C75642BDC07A84B0C0FC24.PNG"
  },
  {
+  "npCommunicationId": "NPWR01537_00",
+  "name": "Borderlands™ 2",
+  "platform": "PS3,PSVITA",
+  "npServiceName": "trophy",
+  "progress": 38,
+  "defined": {
+   "bronze": 49,
+   "silver": 15,
+   "gold": 5,
+   "platinum": 1
+  },
+  "earned": {
+   "bronze": 12,
+   "silver": 6,
+   "gold": 3,
+   "platinum": 0
+  },
+  "lastUpdated": "2019-01-02T10:01:17Z",
+  "icon": "https://image.api.playstation.com/trophy/np/NPWR01537_00_005A10EF01A1E099E3634BBC37989D5E90706F85AC/F43D47CB001F86E4BB1499BED4DA4030AC382AD4.PNG"
+ },
+ {
   "npCommunicationId": "NPWR04600_00",
   "name": "Worms™ Revolution Extreme",
   "platform": "PSVITA",
@@ -6907,6 +6928,48 @@
   },
   "lastUpdated": "2018-03-09T20:00:40Z",
   "icon": "https://image.api.playstation.com/trophy/np/NPWR05170_00_00E93DC715741E698213E181A2FA09080EF704526A/822C92C922A51855BA52E8A411B74532B91AE73D.PNG"
+ },
+ {
+  "npCommunicationId": "NPWR02221_00",
+  "name": "Mortal Kombat",
+  "platform": "PSVITA",
+  "npServiceName": "trophy",
+  "progress": 100,
+  "defined": {
+   "bronze": 38,
+   "silver": 10,
+   "gold": 2,
+   "platinum": 1
+  },
+  "earned": {
+   "bronze": 38,
+   "silver": 10,
+   "gold": 2,
+   "platinum": 1
+  },
+  "lastUpdated": "2018-02-27T21:29:26Z",
+  "icon": "https://image.api.playstation.com/trophy/np/NPWR02221_00_006BE982E9D455059E527050A6B04DE4EFEBADED68/447932B1ECE9483138FE738B975EF8E642722F8A.PNG"
+ },
+ {
+  "npCommunicationId": "NPWR04361_00",
+  "name": "NINJA GAIDEN Σ2 PLUS",
+  "platform": "PSVITA",
+  "npServiceName": "trophy",
+  "progress": 100,
+  "defined": {
+   "bronze": 26,
+   "silver": 10,
+   "gold": 4,
+   "platinum": 1
+  },
+  "earned": {
+   "bronze": 26,
+   "silver": 10,
+   "gold": 4,
+   "platinum": 1
+  },
+  "lastUpdated": "2018-02-27T19:23:24Z",
+  "icon": "https://image.api.playstation.com/trophy/np/NPWR04361_00_00F940C0ADDD296823629428A3AC1C8A2B8F1ABB1C/CE61B955D47679A069A7F3CAB1B05083CE79AB35.PNG"
  },
  {
   "npCommunicationId": "NPWR05889_00",

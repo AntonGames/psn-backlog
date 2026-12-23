@@ -26,7 +26,7 @@
    "hidden": true,
    "earned": true,
    "earnedAt": "2026-10-25T14:38:06Z",
-   "rarity": 64.6
+   "rarity": 64.5
   },
   {
    "id": 2,
@@ -48,7 +48,7 @@
    "hidden": true,
    "earned": false,
    "earnedAt": null,
-   "rarity": 42.1
+   "rarity": 42
   },
   {
    "id": 4,
@@ -59,7 +59,7 @@
    "hidden": true,
    "earned": false,
    "earnedAt": null,
-   "rarity": 35.7
+   "rarity": 35.6
   },
   {
    "id": 5,
@@ -70,7 +70,7 @@
    "hidden": true,
    "earned": false,
    "earnedAt": null,
-   "rarity": 31.8
+   "rarity": 31.7
   },
   {
    "id": 6,
@@ -81,7 +81,7 @@
    "hidden": true,
    "earned": false,
    "earnedAt": null,
-   "rarity": 31
+   "rarity": 30.9
   },
   {
    "id": 7,
@@ -92,7 +92,7 @@
    "hidden": true,
    "earned": false,
    "earnedAt": null,
-   "rarity": 29.2
+   "rarity": 29.1
   },
   {
    "id": 8,
@@ -103,7 +103,7 @@
    "hidden": true,
    "earned": false,
    "earnedAt": null,
-   "rarity": 27.5
+   "rarity": 27.4
   },
   {
    "id": 9,
@@ -114,7 +114,7 @@
    "hidden": true,
    "earned": false,
    "earnedAt": null,
-   "rarity": 25.3
+   "rarity": 25.2
   },
   {
    "id": 10,
@@ -213,7 +213,7 @@
    "hidden": false,
    "earned": true,
    "earnedAt": "2026-11-14T14:34:31Z",
-   "rarity": 34.4
+   "rarity": 34.3
   },
   {
    "id": 19,
@@ -224,7 +224,7 @@
    "hidden": false,
    "earned": true,
    "earnedAt": "2026-10-28T23:22:04Z",
-   "rarity": 36.7
+   "rarity": 36.6
   },
   {
    "id": 20,
@@ -257,7 +257,7 @@
    "hidden": false,
    "earned": false,
    "earnedAt": null,
-   "rarity": 9.9
+   "rarity": 9.8
   },
   {
    "id": 23,
@@ -354,9 +354,9 @@
    "detail": "Catch a fish weighing at least 16 lbs (7.3 kg).",
    "group": "default",
    "hidden": false,
-   "earned": false,
-   "earnedAt": null,
-   "rarity": 22
+   "earned": true,
+   "earnedAt": "2026-12-22T20:34:07Z",
+   "rarity": 21.9
   },
   {
    "id": 32,
@@ -367,7 +367,7 @@
    "hidden": false,
    "earned": true,
    "earnedAt": "2026-10-28T21:01:47Z",
-   "rarity": 29.9
+   "rarity": 29.8
   },
   {
    "id": 33,
@@ -389,7 +389,7 @@
    "hidden": false,
    "earned": true,
    "earnedAt": "2026-10-28T19:35:24Z",
-   "rarity": 49.8
+   "rarity": 49.7
   },
   {
    "id": 35,
@@ -400,7 +400,7 @@
    "hidden": false,
    "earned": false,
    "earnedAt": null,
-   "rarity": 32.8
+   "rarity": 32.6
   },
   {
    "id": 36,
@@ -411,7 +411,7 @@
    "hidden": false,
    "earned": false,
    "earnedAt": null,
-   "rarity": 13.1
+   "rarity": 13
   },
   {
    "id": 37,
@@ -444,7 +444,7 @@
    "hidden": false,
    "earned": false,
    "earnedAt": null,
-   "rarity": 10.5
+   "rarity": 10.4
   },
   {
    "id": 40,
@@ -477,7 +477,7 @@
    "hidden": false,
    "earned": false,
    "earnedAt": null,
-   "rarity": 16.2
+   "rarity": 16.1
   },
   {
    "id": 43,
@@ -499,7 +499,7 @@
    "hidden": false,
    "earned": false,
    "earnedAt": null,
-   "rarity": 5.3
+   "rarity": 5.2
   },
   {
    "id": 45,
@@ -510,7 +510,7 @@
    "hidden": false,
    "earned": false,
    "earnedAt": null,
-   "rarity": 2.8
+   "rarity": 2.7
   },
   {
    "id": 46,
@@ -532,7 +532,7 @@
    "hidden": false,
    "earned": false,
    "earnedAt": null,
-   "rarity": 5.7
+   "rarity": 5.6
   },
   {
    "id": 48,
@@ -543,7 +543,7 @@
    "hidden": false,
    "earned": false,
    "earnedAt": null,
-   "rarity": 7
+   "rarity": 6.9
   },
   {
    "id": 49,
@@ -554,7 +554,7 @@
    "hidden": false,
    "earned": false,
    "earnedAt": null,
-   "rarity": 11.5
+   "rarity": 11.4
   },
   {
    "id": 50,
@@ -576,7 +576,7 @@
    "hidden": false,
    "earned": false,
    "earnedAt": null,
-   "rarity": 16.1
+   "rarity": 16
   }
  ]
 }

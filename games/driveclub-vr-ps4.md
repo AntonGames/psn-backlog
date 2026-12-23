@@ -11,7 +11,7 @@
 | Время на 100% по гайду | 20-30 (est., no guide found) ч |
 | Сложность по гайду | ? |
 | Онлайн-сервера | 🔴 закрыты Sony shut down DRIVECLUB / DRIVECLUB VR / DRIVECLUB Bikes servers on 31 Mar 2020 (announced Mar 2019; store delisting of games + all DLC/season passes on 31 Aug 2019). Offline/single-player and trophies for offline modes still work (gtplanet, pushsquare, gamesradar). All unearned VR trophies are offline (Tour/time trial/free drive), so the platinum is still obtainable. |
-| Наиграно (PSN) | — |
+| Наиграно (PSN) | 108 ч |
 | Нужен интернет даже для соло | нет |
 | Уверенность оценки | medium |
 
