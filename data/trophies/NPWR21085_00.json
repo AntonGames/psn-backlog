@@ -26,7 +26,7 @@
    "hidden": true,
    "earned": true,
    "earnedAt": "2026-11-18T22:06:41Z",
-   "rarity": 95.7
+   "rarity": 95.6
   },
   {
    "id": 2,
@@ -37,7 +37,7 @@
    "hidden": true,
    "earned": true,
    "earnedAt": "2026-11-20T19:59:44Z",
-   "rarity": 66
+   "rarity": 66.1
   },
   {
    "id": 3,
@@ -48,7 +48,7 @@
    "hidden": true,
    "earned": true,
    "earnedAt": "2026-11-22T19:12:55Z",
-   "rarity": 58
+   "rarity": 58.2
   },
   {
    "id": 4,
@@ -59,7 +59,7 @@
    "hidden": true,
    "earned": true,
    "earnedAt": "2026-12-20T18:21:14Z",
-   "rarity": 29.7
+   "rarity": 30.1
   },
   {
    "id": 5,
@@ -70,7 +70,7 @@
    "hidden": true,
    "earned": false,
    "earnedAt": null,
-   "rarity": 14.3
+   "rarity": 14.7
   },
   {
    "id": 6,
@@ -81,7 +81,7 @@
    "hidden": true,
    "earned": false,
    "earnedAt": null,
-   "rarity": 12
+   "rarity": 12.4
   },
   {
    "id": 7,
@@ -92,7 +92,7 @@
    "hidden": true,
    "earned": true,
    "earnedAt": "2026-11-21T19:35:31Z",
-   "rarity": 62.4
+   "rarity": 62.5
   },
   {
    "id": 8,
@@ -103,7 +103,7 @@
    "hidden": true,
    "earned": true,
    "earnedAt": "2026-12-20T17:57:52Z",
-   "rarity": 29.8
+   "rarity": 30.3
   },
   {
    "id": 9,
@@ -114,7 +114,7 @@
    "hidden": true,
    "earned": false,
    "earnedAt": null,
-   "rarity": 19.6
+   "rarity": 20.1
   },
   {
    "id": 10,
@@ -125,7 +125,7 @@
    "hidden": true,
    "earned": false,
    "earnedAt": null,
-   "rarity": 16.5
+   "rarity": 16.9
   },
   {
    "id": 11,
@@ -136,7 +136,7 @@
    "hidden": true,
    "earned": false,
    "earnedAt": null,
-   "rarity": 16.2
+   "rarity": 16.6
   },
   {
    "id": 12,
@@ -147,7 +147,7 @@
    "hidden": true,
    "earned": false,
    "earnedAt": null,
-   "rarity": 13.9
+   "rarity": 14.3
   },
   {
    "id": 13,
@@ -202,7 +202,7 @@
    "hidden": false,
    "earned": false,
    "earnedAt": null,
-   "rarity": 0.3
+   "rarity": 0.4
   },
   {
    "id": 18,
@@ -213,7 +213,7 @@
    "hidden": false,
    "earned": false,
    "earnedAt": null,
-   "rarity": 1.5
+   "rarity": 1.6
   },
   {
    "id": 19,
@@ -224,7 +224,7 @@
    "hidden": false,
    "earned": true,
    "earnedAt": "2026-11-19T14:52:32Z",
-   "rarity": 22.2
+   "rarity": 22.3
   },
   {
    "id": 20,
@@ -246,7 +246,7 @@
    "hidden": true,
    "earned": false,
    "earnedAt": null,
-   "rarity": 19.5
+   "rarity": 19.9
   },
   {
    "id": 22,
@@ -257,7 +257,7 @@
    "hidden": true,
    "earned": false,
    "earnedAt": null,
-   "rarity": 12.6
+   "rarity": 12.8
   },
   {
    "id": 23,
@@ -268,7 +268,7 @@
    "hidden": true,
    "earned": false,
    "earnedAt": null,
-   "rarity": 18.7
+   "rarity": 19.1
   },
   {
    "id": 24,
@@ -279,7 +279,7 @@
    "hidden": false,
    "earned": false,
    "earnedAt": null,
-   "rarity": 1.7
+   "rarity": 1.8
   },
   {
    "id": 25,
@@ -290,7 +290,7 @@
    "hidden": true,
    "earned": false,
    "earnedAt": null,
-   "rarity": 7.3
+   "rarity": 7.5
   },
   {
    "id": 26,
@@ -301,7 +301,7 @@
    "hidden": true,
    "earned": false,
    "earnedAt": null,
-   "rarity": 12.4
+   "rarity": 12.7
   },
   {
    "id": 27,
@@ -312,7 +312,7 @@
    "hidden": false,
    "earned": false,
    "earnedAt": null,
-   "rarity": 1.3
+   "rarity": 1.4
   },
   {
    "id": 28,
@@ -367,7 +367,7 @@
    "hidden": false,
    "earned": false,
    "earnedAt": null,
-   "rarity": 33
+   "rarity": 33.4
   },
   {
    "id": 33,
@@ -389,7 +389,7 @@
    "hidden": false,
    "earned": true,
    "earnedAt": "2026-11-22T18:41:26Z",
-   "rarity": 56.9
+   "rarity": 57.1
   },
   {
    "id": 35,
@@ -400,7 +400,7 @@
    "hidden": false,
    "earned": false,
    "earnedAt": null,
-   "rarity": 3
+   "rarity": 3.1
   },
   {
    "id": 36,
@@ -411,7 +411,7 @@
    "hidden": true,
    "earned": false,
    "earnedAt": null,
-   "rarity": 2.7
+   "rarity": 2.8
   },
   {
    "id": 37,
@@ -433,7 +433,7 @@
    "hidden": false,
    "earned": true,
    "earnedAt": "2026-11-24T20:45:54Z",
-   "rarity": 10.3
+   "rarity": 10.4
   },
   {
    "id": 39,
@@ -444,7 +444,7 @@
    "hidden": false,
    "earned": false,
    "earnedAt": null,
-   "rarity": 3.8
+   "rarity": 4
   },
   {
    "id": 40,
@@ -455,7 +455,7 @@
    "hidden": false,
    "earned": false,
    "earnedAt": null,
-   "rarity": 7.2
+   "rarity": 7.4
   },
   {
    "id": 41,
@@ -466,7 +466,7 @@
    "hidden": false,
    "earned": false,
    "earnedAt": null,
-   "rarity": 1.1
+   "rarity": 1.2
   },
   {
    "id": 42,
@@ -477,7 +477,7 @@
    "hidden": false,
    "earned": false,
    "earnedAt": null,
-   "rarity": 7.6
+   "rarity": 7.8
   },
   {
    "id": 43,
@@ -499,7 +499,7 @@
    "hidden": true,
    "earned": false,
    "earnedAt": null,
-   "rarity": 13.1
+   "rarity": 13.4
   },
   {
    "id": 45,
@@ -510,7 +510,7 @@
    "hidden": true,
    "earned": true,
    "earnedAt": "2026-11-29T12:55:18Z",
-   "rarity": 31.1
+   "rarity": 31.3
   },
   {
    "id": 46,
@@ -521,7 +521,7 @@
    "hidden": true,
    "earned": false,
    "earnedAt": null,
-   "rarity": 16.9
+   "rarity": 17.1
   },
   {
    "id": 47,
@@ -532,7 +532,7 @@
    "hidden": true,
    "earned": false,
    "earnedAt": null,
-   "rarity": 12.4
+   "rarity": 12.8
   },
   {
    "id": 48,
@@ -543,7 +543,7 @@
    "hidden": true,
    "earned": false,
    "earnedAt": null,
-   "rarity": 3.1
+   "rarity": 3.2
   },
   {
    "id": 49,
@@ -554,7 +554,7 @@
    "hidden": true,
    "earned": true,
    "earnedAt": "2026-11-22T17:03:09Z",
-   "rarity": 21.2
+   "rarity": 21.4
   },
   {
    "id": 50,
@@ -576,7 +576,7 @@
    "hidden": false,
    "earned": false,
    "earnedAt": null,
-   "rarity": 20.6
+   "rarity": 21
   },
   {
    "id": 52,
@@ -587,7 +587,7 @@
    "hidden": false,
    "earned": false,
    "earnedAt": null,
-   "rarity": 39.4
+   "rarity": 39.7
   },
   {
    "id": 53,
@@ -598,7 +598,7 @@
    "hidden": false,
    "earned": false,
    "earnedAt": null,
-   "rarity": 12.9
+   "rarity": 13.2
   },
   {
    "id": 54,
@@ -609,7 +609,7 @@
    "hidden": false,
    "earned": false,
    "earnedAt": null,
-   "rarity": 16.3
+   "rarity": 16.7
   }
  ]
 }

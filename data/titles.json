@@ -1,5 +1,26 @@
 [
  {
+  "npCommunicationId": "NPWR21085_00",
+  "name": "Grand Theft Auto VI",
+  "platform": "PS5",
+  "npServiceName": "trophy2",
+  "progress": 20,
+  "defined": {
+   "bronze": 46,
+   "silver": 6,
+   "gold": 2,
+   "platinum": 1
+  },
+  "earned": {
+   "bronze": 14,
+   "silver": 0,
+   "gold": 0,
+   "platinum": 0
+  },
+  "lastUpdated": "2026-12-23T18:25:59Z",
+  "icon": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR21085_00/a71143e7-a67a-434e-b61d-38653cf9608f.png"
+ },
+ {
   "npCommunicationId": "NPWR09412_00",
   "name": "Red Dead Redemption 2",
   "platform": "PS4",
@@ -19,27 +40,6 @@
   },
   "lastUpdated": "2026-12-22T20:34:10Z",
   "icon": "https://image.api.playstation.com/trophy/np/NPWR09412_00_005BE1C07B44C5D5137CFF609DF9C1BD125CE56787/E1C7515ADB58B892CCC0BB0D0F94512963E11203.PNG"
- },
- {
-  "npCommunicationId": "NPWR21085_00",
-  "name": "Grand Theft Auto VI",
-  "platform": "PS5",
-  "npServiceName": "trophy2",
-  "progress": 20,
-  "defined": {
-   "bronze": 46,
-   "silver": 6,
-   "gold": 2,
-   "platinum": 1
-  },
-  "earned": {
-   "bronze": 14,
-   "silver": 0,
-   "gold": 0,
-   "platinum": 0
-  },
-  "lastUpdated": "2026-12-21T20:15:44Z",
-  "icon": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR21085_00/a71143e7-a67a-434e-b61d-38653cf9608f.png"
  },
  {
   "npCommunicationId": "NPWR01247_00",

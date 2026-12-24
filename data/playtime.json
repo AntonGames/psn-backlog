@@ -1,17 +1,17 @@
 [
  {
+  "titleId": "PPSA01547_00",
+  "name": "Grand Theft Auto VI",
+  "category": "ps5_native_game",
+  "playDuration": "PT98H53M6S",
+  "lastPlayed": "2026-12-24T11:26:26.360000Z"
+ },
+ {
   "titleId": "CUSA08519_00",
   "name": "Red Dead Redemption 2",
   "category": "ps4_game",
   "playDuration": "PT124H45M36S",
   "lastPlayed": "2026-12-22T21:34:14.910000Z"
- },
- {
-  "titleId": "PPSA01547_00",
-  "name": "Grand Theft Auto VI",
-  "category": "ps5_native_game",
-  "playDuration": "PT96H46M59S",
-  "lastPlayed": "2026-12-21T20:34:31.960000Z"
  },
  {
   "titleId": "CUSA01866_00",
