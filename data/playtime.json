@@ -1,10 +1,31 @@
 [
  {
+  "titleId": "CUSA05459_00",
+  "name": "Injustice 2",
+  "category": "ps4_game",
+  "playDuration": "PT489H59M31S",
+  "lastPlayed": "2026-12-27T21:11:27.820000Z"
+ },
+ {
+  "titleId": "CUSA00051_00",
+  "name": "Injustice: Gods Among Us Ultimate Edition",
+  "category": "ps4_game",
+  "playDuration": "PT206H24M15S",
+  "lastPlayed": "2026-12-27T21:05:55.740000Z"
+ },
+ {
+  "titleId": "PPSA07571_00",
+  "name": "Mortal Kombat 1",
+  "category": "ps5_native_game",
+  "playDuration": "PT66H19M47S",
+  "lastPlayed": "2026-12-27T20:57:00.070000Z"
+ },
+ {
   "titleId": "PPSA01547_00",
   "name": "Grand Theft Auto VI",
   "category": "ps5_native_game",
-  "playDuration": "PT104H55M54S",
-  "lastPlayed": "2026-12-26T14:11:57.000000Z"
+  "playDuration": "PT106H24M44S",
+  "lastPlayed": "2026-12-27T19:47:51.980000Z"
  },
  {
   "titleId": "CUSA08519_00",
@@ -453,13 +474,6 @@
   "category": "ps5_native_game",
   "playDuration": "PT33M54S",
   "lastPlayed": "2025-11-16T18:58:55.980000Z"
- },
- {
-  "titleId": "PPSA07571_00",
-  "name": "Mortal Kombat 1",
-  "category": "ps5_native_game",
-  "playDuration": "PT66H1M41S",
-  "lastPlayed": "2025-10-11T07:37:18.970000Z"
  },
  {
   "titleId": "CUSA53706_00",
@@ -932,14 +946,14 @@
  },
  {
   "titleId": "CUSA30582_00",
-  "name": "SpongeBob SquarePants: The Cosmic Shake",
+  "name": "Губка Боб Квадратные Штаны : The Cosmic Shake",
   "category": "ps4_game",
   "playDuration": "PT29H1M44S",
   "lastPlayed": "2023-05-01T11:37:23.310000Z"
  },
  {
   "titleId": "CUSA00002_00",
-  "name": "KILLZONE™ SHADOW FALL",
+  "name": "KILLZONE™: В ПЛЕНУ СУМРАКА",
   "category": "ps4_game",
   "playDuration": "PT73H24M29S",
   "lastPlayed": "2023-04-28T17:07:35.430000Z"
@@ -971,13 +985,6 @@
   "category": "ps5_native_game",
   "playDuration": "PT8H44M54S",
   "lastPlayed": "2023-02-18T15:48:20.000000Z"
- },
- {
-  "titleId": "CUSA00051_00",
-  "name": "Injustice: Gods Among Us Ultimate Edition",
-  "category": "ps4_game",
-  "playDuration": "PT206H15M30S",
-  "lastPlayed": "2023-02-03T18:47:26.750000Z"
  },
  {
   "titleId": "PPSA01461_00",
@@ -2287,13 +2294,6 @@
   "category": "ps4_game",
   "playDuration": "PT114H59M22S",
   "lastPlayed": "2018-08-04T12:17:18.340000Z"
- },
- {
-  "titleId": "CUSA05459_00",
-  "name": "Injustice 2",
-  "category": "ps4_game",
-  "playDuration": "PT489H59M29S",
-  "lastPlayed": "2018-08-01T20:55:28.630000Z"
  },
  {
   "titleId": "CUSA07992_00",
