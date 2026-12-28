@@ -8,13 +8,12 @@
 
 | | Трофеев | Время (оценка) |
 |---|---:|---:|
-| Можно выбить офлайн | 4333 | ~4293 ч |
-| [🌐 Невыбитый онлайн (сервера живы)](ONLINE.md) | 82 | ~166 ч |
-| **Всего выбиваемо** | **4464** | **~4459 ч** |
+| Можно выбить офлайн | 4381 | ~4353 ч |
+| [🌐 Невыбитый онлайн (сервера живы)](ONLINE.md) | 83 | ~166 ч |
+| **Всего выбиваемо** | **4464** | **~4519 ч** |
 | [⛔ Недоступно сейчас (DLC: The Division 2, Astro's Playroom)](UNOBTAINABLE.md#недоступно-сейчас) | 23 | ~21 ч |
 | [💀 Сервера закрыты](UNOBTAINABLE.md#сервера-закрыты) | 0 | — |
 | [🐞 Глючные](UNOBTAINABLE.md#глючные-трофеи) | 0 | — |
-| ❔ Без оценки | 49 | — |
 | Всего невыбитых | 4487 | |
 
 ## ⏰ Ближайшие дедлайны
@@ -25,7 +24,7 @@
 
 ## 📉 Динамика
 
-При 20 ч в неделю текущий остаток — это **~223 недель** (≈ 4.3 года).
+При 20 ч в неделю текущий остаток — это **~226 недель** (≈ 4.3 года).
 
 ![Осталось часов в бэклоге](charts/burndown.svg)
 
@@ -33,7 +32,7 @@
 
 | Дата | Выбиваемых трофеев | Осталось ч | Офлайн ч | Онлайн ч | Платин |
 |---|---:|---:|---:|---:|---:|
-| 2026-12-28 | 4464 | 4459 | 4293 | 166 | 232 |
+| 2026-12-28 | 4464 | 4519 | 4353 | 166 | 232 |
 | 2026-12-27 | 4464 | 4459 | 4293 | 166 | 232 |
 | 2026-12-26 | 4464 | 4459 | 4293 | 166 | 232 |
 | 2026-12-25 | 4464 | 4459 | 4293 | 166 | 232 |
@@ -107,7 +106,7 @@
 | PS4 | 70 | 2782 | 2860 |
 | PS3 | 22 | 762 | 729 |
 | PS5 | 15 | 472 | 471 |
-| PS Vita | 17 | 448 | 399 |
+| PS Vita | 17 | 448 | 459 |
 
 ## Все игры бэклога
 
@@ -217,26 +216,26 @@
 | 100 | [Far Cry 5](games/far-cry-5-ps4.md) ⚠ | PS4 | 6/73 (6%) | ❌ | **55 ч** | 54 | 1 |  | 6.5 ч | 2/10 (DLC 2-5/10) |
 | 101 | [DARK SOULS III](games/dark-souls-iii-ps4.md) | PS4 | 7/43 (10%) | ❌ | **58 ч** | 58 | 0 |  |  |  |
 | 102 | [Middle-earth: Shadow of War](games/middle-earth-shadow-of-war-ps4.md) ⚠ | PS4 | 9/73 (10%) | ❌ | **59 ч** | 58 | 1 |  |  | 3.5/10 |
-| 103 | [ELDEN RING](games/elden-ring-ps5.md) | PS5 | 7/42 (11%) | ❌ | **60 ч** | 60 | 0 |  | 51 ч | 6-7/10 |
-| 104 | [WIPEOUT OMEGA COLLECTION](games/wipeout-omega-collection-ps4.md) | PS4 | 5/35 (8%) | ❌ | **63 ч** | 63 | 0 |  |  | 9/10 |
-| 105 | [Hogwarts Legacy](games/hogwarts-legacy-ps4.md) | PS4 | 6/46 (8%) | ❌ | **64 ч** | 64 | 0 |  |  | 3/10 |
-| 106 | [DARK SOULS Ⅱ: Scholar of the First Sin](games/dark-souls-ii-scholar-of-the-first-sin-ps4.md) | PS4 | 4/38 (5%) | ❌ | **65 ч** | 65 | 0 |  |  | 6/10 (community 5-7/10) |
-| 107 | [The Evil Within](games/the-evil-within-ps4.md) | PS4 | 9/72 (10%) | ❌ | **68 ч** | 68 | 0 |  | 23 ч | 9/10 |
-| 108 | [Jump Force](games/jump-force-ps4.md) | PS4 | 6/50 (10%) | ❌ | **70 ч** | 70 | 0 |  | 16 ч | 5/10 |
-| 109 | [DEAD OR ALIVE Xtreme 3 Fortune](games/dead-or-alive-xtreme-3-fortune-ps4.md) | PS4 | 4/56 (5%) | ❌ | **70 ч** | 70 | 0 |  | 3.6 ч |  |
-| 110 | [The Last of Us Remastered](games/the-last-of-us-remastered-ps4.md) ⚠ | PS4 | 1/50 (1%) | ❌ | **73 ч** | 34 | 39 |  |  |  |
-| 111 | [BATMAN: ARKHAM KNIGHT](games/batman-arkham-knight-ps4.md) | PS4 | 14/110 (9%) | ❌ | **73 ч** | 73 | 0 |  |  | 5/10 (base); DLC AR/Community challenges ~7/10 |
-| 112 | [METAL GEAR SOLID V: THE PHANTOM PAIN](games/metal-gear-solid-v-the-phantom-pain-ps3.md) | PS3 | 13/43 (20%) | ❌ | **79 ч** | 79 | 0 |  |  | 5/10 |
-| 113 | [Cyberpunk 2077](games/cyberpunk-2077-ps4.md) | PS4 | 3/45 (4%) | ❌ | **82 ч** | 82 | 0 |  | 14 ч | 3/10 |
-| 114 | [HITMAN 2](games/hitman-2-ps4.md) ⚠ | PS4 | 3/125 (1%) | — | **82 ч** | 82 | 0.2 |  |  |  |
-| 115 | [Just Cause 3](games/just-cause-3-ps4.md) | PS4 | 11/67 (10%) | ❌ | **90 ч** | 90 | 0 |  | 6.8 ч | 5/10 (All the Gears + DLC 5-gear challenges are the hard part) |
-| 116 | [METAL GEAR SOLID V: THE PHANTOM PAIN](games/metal-gear-solid-v-the-phantom-pain-ps4.md) ⚠ | PS4 | 8/43 (12%) | ❌ | **94 ч** | 94 | 0.5 |  | 14 ч | 5/10 |
-| 117 | [Fallout 4](games/fallout-4-ps4.md) | PS4 | 15/85 (14%) | ❌ | **95 ч** | 95 | 0 |  | 39 ч | 3/10 |
-| 118 | [Red Dead Redemption](games/red-dead-redemption-ps3.md) ⚠ | PS3 | 4/91 (4%) | ❌ | **109 ч** | 64 | 46 |  |  | 5/10 (est.; PowerPyx rates the offline-only remaster 4/10) |
-| 119 | [The Witcher 3: Wild Hunt](games/the-witcher-3-wild-hunt-ps4.md) | PS4 | 2/79 (2%) | ❌ | **135 ч** | 135 | 0 |  |  | 5/10 (PlatPrices 7/10; Death March required) |
-| 120 | [Grand Theft Auto VI](games/grand-theft-auto-vi-ps5.md) | PS5 | 14/55 (20%) | ❌ | **143 ч** | 143 | 0 |  | 106 ч | 4/10 |
-| 121 | [Red Dead Redemption 2](games/red-dead-redemption-2-ps4.md) ⚠ | PS4 | 11/52 (15%) | ❌ | **212 ч** | 145 | 67 |  | 125 ч | 6/10 |
-| 122 | [Borderlands 2](games/borderlands-2-ps3-psvita.md) | PS3,PSVITA | 21/70 (38%) | ❌ | **? ч** | 0 | 0 |  |  |  |
+| 103 | [Borderlands 2](games/borderlands-2-ps3-psvita.md) ⚠ | PS3,PSVITA | 21/70 (38%) | ❌ | **60 ч** | 60 | 0.5 |  |  | 3/10 |
+| 104 | [ELDEN RING](games/elden-ring-ps5.md) | PS5 | 7/42 (11%) | ❌ | **60 ч** | 60 | 0 |  | 51 ч | 6-7/10 |
+| 105 | [WIPEOUT OMEGA COLLECTION](games/wipeout-omega-collection-ps4.md) | PS4 | 5/35 (8%) | ❌ | **63 ч** | 63 | 0 |  |  | 9/10 |
+| 106 | [Hogwarts Legacy](games/hogwarts-legacy-ps4.md) | PS4 | 6/46 (8%) | ❌ | **64 ч** | 64 | 0 |  |  | 3/10 |
+| 107 | [DARK SOULS Ⅱ: Scholar of the First Sin](games/dark-souls-ii-scholar-of-the-first-sin-ps4.md) | PS4 | 4/38 (5%) | ❌ | **65 ч** | 65 | 0 |  |  | 6/10 (community 5-7/10) |
+| 108 | [The Evil Within](games/the-evil-within-ps4.md) | PS4 | 9/72 (10%) | ❌ | **68 ч** | 68 | 0 |  | 23 ч | 9/10 |
+| 109 | [Jump Force](games/jump-force-ps4.md) | PS4 | 6/50 (10%) | ❌ | **70 ч** | 70 | 0 |  | 16 ч | 5/10 |
+| 110 | [DEAD OR ALIVE Xtreme 3 Fortune](games/dead-or-alive-xtreme-3-fortune-ps4.md) | PS4 | 4/56 (5%) | ❌ | **70 ч** | 70 | 0 |  | 3.6 ч |  |
+| 111 | [The Last of Us Remastered](games/the-last-of-us-remastered-ps4.md) ⚠ | PS4 | 1/50 (1%) | ❌ | **73 ч** | 34 | 39 |  |  |  |
+| 112 | [BATMAN: ARKHAM KNIGHT](games/batman-arkham-knight-ps4.md) | PS4 | 14/110 (9%) | ❌ | **73 ч** | 73 | 0 |  |  | 5/10 (base); DLC AR/Community challenges ~7/10 |
+| 113 | [METAL GEAR SOLID V: THE PHANTOM PAIN](games/metal-gear-solid-v-the-phantom-pain-ps3.md) | PS3 | 13/43 (20%) | ❌ | **79 ч** | 79 | 0 |  |  | 5/10 |
+| 114 | [Cyberpunk 2077](games/cyberpunk-2077-ps4.md) | PS4 | 3/45 (4%) | ❌ | **82 ч** | 82 | 0 |  | 14 ч | 3/10 |
+| 115 | [HITMAN 2](games/hitman-2-ps4.md) ⚠ | PS4 | 3/125 (1%) | — | **82 ч** | 82 | 0.2 |  |  |  |
+| 116 | [Just Cause 3](games/just-cause-3-ps4.md) | PS4 | 11/67 (10%) | ❌ | **90 ч** | 90 | 0 |  | 6.8 ч | 5/10 (All the Gears + DLC 5-gear challenges are the hard part) |
+| 117 | [METAL GEAR SOLID V: THE PHANTOM PAIN](games/metal-gear-solid-v-the-phantom-pain-ps4.md) ⚠ | PS4 | 8/43 (12%) | ❌ | **94 ч** | 94 | 0.5 |  | 14 ч | 5/10 |
+| 118 | [Fallout 4](games/fallout-4-ps4.md) | PS4 | 15/85 (14%) | ❌ | **95 ч** | 95 | 0 |  | 39 ч | 3/10 |
+| 119 | [Red Dead Redemption](games/red-dead-redemption-ps3.md) ⚠ | PS3 | 4/91 (4%) | ❌ | **109 ч** | 64 | 46 |  |  | 5/10 (est.; PowerPyx rates the offline-only remaster 4/10) |
+| 120 | [The Witcher 3: Wild Hunt](games/the-witcher-3-wild-hunt-ps4.md) | PS4 | 2/79 (2%) | ❌ | **135 ч** | 135 | 0 |  |  | 5/10 (PlatPrices 7/10; Death March required) |
+| 121 | [Grand Theft Auto VI](games/grand-theft-auto-vi-ps5.md) | PS5 | 14/55 (20%) | ❌ | **143 ч** | 143 | 0 |  | 106 ч | 4/10 |
+| 122 | [Red Dead Redemption 2](games/red-dead-redemption-2-ps4.md) ⚠ | PS4 | 11/52 (15%) | ❌ | **212 ч** | 145 | 67 |  | 125 ч | 6/10 |
 | 123 | [ASTRO’s PLAYROOM](games/astros-playroom-ps5.md) | PS5 | 46/51 (93%) | ✅ | **⛔** | 0 | 0 | 5 | 9.3 ч | 1/10 |
 | 124 | [Tom Clancy’s The Division2](games/tom-clancys-the-division2-ps4.md) | PS4 | 61/79 (78%) | ✅ | **⛔** | 0 | 0 | 18 | 40 ч | 3/10 (DLC groups) |
 
