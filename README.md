@@ -49,7 +49,7 @@
 
 </details>
 
-Последние отчёты: [weekly 2026-12-21](reports/weekly/2026-12-21.md) · [alerts 2026-12-21](reports/alerts/2026-12-21.md) · [weekly 2026-12-14](reports/weekly/2026-12-14.md)
+Последние отчёты: [weekly 2026-12-28](reports/weekly/2026-12-28.md) · [weekly 2026-12-21](reports/weekly/2026-12-21.md) · [alerts 2026-12-21](reports/alerts/2026-12-21.md)
 
 ## 🏆 Недавно закрыто на 100%
 
