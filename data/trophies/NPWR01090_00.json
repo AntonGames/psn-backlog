@@ -167,8 +167,8 @@
    "detail": "Clear 80 missions in Mission mode.",
    "group": "default",
    "hidden": false,
-   "earned": false,
-   "earnedAt": null,
+   "earned": true,
+   "earnedAt": "2026-12-29T11:40:18Z",
    "rarity": 5.5
   },
   {
@@ -321,8 +321,8 @@
    "detail": "Make a team composed of the Big 3 and win a match. (Arcade/online only)",
    "group": "default",
    "hidden": false,
-   "earned": false,
-   "earnedAt": null,
+   "earned": true,
+   "earnedAt": "2026-12-29T07:35:57Z",
    "rarity": 10.5
   },
   {

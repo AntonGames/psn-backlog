@@ -2,12 +2,12 @@
 
 <img src="https://image.api.playstation.com/trophy/np/NPWR01090_00_0030750786C6D32E42859035166173F8825A75334B/1E59600A556817D67554DFAE63DB85B419F37D7E.PNG" height="96" alt="">
 
-**Прогресс:** 18/47 (31%) `███░░░░░░░` · **Платина:** ❌
+**Прогресс:** 20/47 (34%) `███░░░░░░░` · **Платина:** ❌
 
 | Параметр | Значение |
 |---|---|
-| Осталось (оценка) | **~44 ч** (разброс 28–65 ч) |
-| Из них офлайн / онлайн | 44 ч / 0 ч |
+| Осталось (оценка) | **~41 ч** (разброс 28–65 ч) |
+| Из них офлайн / онлайн | 41 ч / 0 ч |
 | Время на 100% по гайду | ? ч |
 | Сложность по гайду | ? |
 | Онлайн-сервера | ⚪ неизвестно All online/ranked trophies (ids 13, 33-39, 42, 43, 46) already earned; remaining '(Arcade/online only)' trophies are doable offline in Arcade. Game delisted from PSN Dec 2013 |
@@ -21,7 +21,7 @@
 
 ## Невыбитые трофеи
 
-### Основная игра — 18/47
+### Основная игра — 20/47
 
 | | Трофей | Описание | Категория | ~ч | Редкость | Заметка |
 |---|---|---|---|---|---|---|
@@ -34,7 +34,6 @@
 | 🥈 | Super Turbo Brawler | Earn 100,000 Player Points (PP). | офлайн | 6 | 10% | PP earned in all modes incl. offline Arcade; grind |
 | 🥉 | Brusin' Bruce | Land an Incredible Combo. (Arcade/online only) | офлайн | 0.3 | 51.8% | Doable offline in Arcade mode |
 | 🥈 | Charles in Charge | Land an Uncanny Combo. (Arcade/online only) | офлайн | 0.7 | 20.6% | Doable offline in Arcade mode |
-| 🥉 | Welcome to Avengers Academy! | Clear 80 missions in Mission mode. | офлайн | 3 | 5.5% |  |
 | 🥉 | Passed the Field Test | Clear 160 missions in Mission mode. | офлайн | 5 | 2.8% |  |
 | 🥈 | A New Avenger | Clear 320 missions in Mission mode. | офлайн | 15 | 0.7% | 320 of 360 missions; hardest part |
 | 🥇 | Comic Collector | Unlock all items in the Gallery. | офлайн | 1 | 2.1% | Gallery: endings, PP, missions |
@@ -47,7 +46,6 @@
 | 🥈 | Galactic Smasher | Perform 30 Crossover Combination Finishes. (Arcade/online only) | офлайн | 0.5 | 4.6% | Doable offline in Arcade mode |
 | 🥉 | Turn the Tables | Land a Team Aerial Counter in a match. (Arcade/online only) | офлайн | 0.2 | 23.1% | Doable offline in Arcade mode |
 | 🥈 | One Step Ahead | Land 50 First Attacks in a match. (Arcade/online only) | офлайн | 0.3 | 26.5% | Doable offline in Arcade mode |
-| 🥉 | Avengers Assemble! | Make a team composed of the Big 3 and win a match. (Arcade/online only) | офлайн | 0.2 | 10.5% | Doable offline in Arcade mode |
 | 🥉 | Badds to the Bone | Make a team of three who have altered their bodies, and win a match. (Arcade/online only) | офлайн | 0.2 | 4.1% | Doable offline in Arcade mode |
 | 🥉 | Darkstalkers | Make a team composed of those who dwell in the darkness, and win a match. (Arcade/online only) | офлайн | 0.2 | 6.2% | Doable offline in Arcade mode |
 | 🥉 | Weapon X | Make a team composed of Weapon-X test subjects, and win a match. (Arcade/online only) | офлайн | 0.2 | 7.7% | Doable offline in Arcade mode |
