@@ -1,31 +1,10 @@
 [
  {
-  "npCommunicationId": "NPWR21085_00",
-  "name": "Grand Theft Auto VI",
-  "platform": "PS5",
-  "npServiceName": "trophy2",
-  "progress": 20,
-  "defined": {
-   "bronze": 46,
-   "silver": 6,
-   "gold": 2,
-   "platinum": 1
-  },
-  "earned": {
-   "bronze": 14,
-   "silver": 0,
-   "gold": 0,
-   "platinum": 0
-  },
-  "lastUpdated": "2026-12-29T12:30:47Z",
-  "icon": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR21085_00/a71143e7-a67a-434e-b61d-38653cf9608f.png"
- },
- {
   "npCommunicationId": "NPWR01090_00",
   "name": "MARVEL VS. CAPCOM 3",
   "platform": "PS3",
   "npServiceName": "trophy",
-  "progress": 34,
+  "progress": 82,
   "defined": {
    "bronze": 33,
    "silver": 11,
@@ -33,13 +12,34 @@
    "platinum": 1
   },
   "earned": {
-   "bronze": 17,
-   "silver": 3,
+   "bronze": 33,
+   "silver": 11,
    "gold": 0,
    "platinum": 0
   },
-  "lastUpdated": "2026-12-29T12:04:33Z",
+  "lastUpdated": "2026-12-30T11:35:41Z",
   "icon": "https://image.api.playstation.com/trophy/np/NPWR01090_00_0030750786C6D32E42859035166173F8825A75334B/1E59600A556817D67554DFAE63DB85B419F37D7E.PNG"
+ },
+ {
+  "npCommunicationId": "NPWR21085_00",
+  "name": "Grand Theft Auto VI",
+  "platform": "PS5",
+  "npServiceName": "trophy2",
+  "progress": 21,
+  "defined": {
+   "bronze": 46,
+   "silver": 6,
+   "gold": 2,
+   "platinum": 1
+  },
+  "earned": {
+   "bronze": 15,
+   "silver": 0,
+   "gold": 0,
+   "platinum": 0
+  },
+  "lastUpdated": "2026-12-30T08:29:06Z",
+  "icon": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR21085_00/a71143e7-a67a-434e-b61d-38653cf9608f.png"
  },
  {
   "npCommunicationId": "NPWR04034_00",
