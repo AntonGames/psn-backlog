@@ -15,7 +15,7 @@
    "hidden": false,
    "earned": false,
    "earnedAt": null,
-   "rarity": 0.2
+   "rarity": 0.3
   },
   {
    "id": 1,
@@ -24,9 +24,9 @@
    "detail": "Arcade - Complete the Snake Way Course.",
    "group": "default",
    "hidden": false,
-   "earned": false,
-   "earnedAt": null,
-   "rarity": 31.3
+   "earned": true,
+   "earnedAt": "2027-01-01T09:13:51Z",
+   "rarity": 31.2
   },
   {
    "id": 2,
@@ -35,8 +35,8 @@
    "detail": "Arcade - Complete the Extreme Gravity Spaceship Course.",
    "group": "default",
    "hidden": false,
-   "earned": false,
-   "earnedAt": null,
+   "earned": true,
+   "earnedAt": "2027-01-01T09:31:03Z",
    "rarity": 18.8
   },
   {
@@ -48,7 +48,7 @@
    "hidden": false,
    "earned": false,
    "earnedAt": null,
-   "rarity": 15.5
+   "rarity": 15.4
   },
   {
    "id": 4,
@@ -156,8 +156,8 @@
    "detail": "Tournament - Emerge as champion.",
    "group": "default",
    "hidden": false,
-   "earned": false,
-   "earnedAt": null,
+   "earned": true,
+   "earnedAt": "2027-01-01T09:04:41Z",
    "rarity": 12.4
   },
   {
@@ -167,8 +167,8 @@
    "detail": "Practice - Complete all battle tutorials.",
    "group": "default",
    "hidden": false,
-   "earned": false,
-   "earnedAt": null,
+   "earned": true,
+   "earnedAt": "2027-01-01T10:26:38Z",
    "rarity": 7.5
   },
   {
@@ -178,9 +178,9 @@
    "detail": "Practice - Perform a combo that deals 5000 or more damage in Training Mode.",
    "group": "default",
    "hidden": false,
-   "earned": false,
-   "earnedAt": null,
-   "rarity": 24.6
+   "earned": true,
+   "earnedAt": "2027-01-01T08:50:10Z",
+   "rarity": 24.5
   },
   {
    "id": 16,
@@ -387,8 +387,8 @@
    "detail": "Complete a quest tutorial.",
    "group": "default",
    "hidden": false,
-   "earned": false,
-   "earnedAt": null,
+   "earned": true,
+   "earnedAt": "2027-01-01T08:43:33Z",
    "rarity": 64.5
   },
   {
@@ -398,8 +398,8 @@
    "detail": "Complete seven or more quest tutorials.",
    "group": "default",
    "hidden": false,
-   "earned": false,
-   "earnedAt": null,
+   "earned": true,
+   "earnedAt": "2027-01-01T08:56:28Z",
    "rarity": 31.9
   }
  ]

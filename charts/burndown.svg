@@ -1,20 +1,22 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 300" width="720" height="300" role="img" aria-label="Осталось часов в бэклоге: 4458 ч на 2026-12-31">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 300" width="720" height="300" role="img" aria-label="Осталось часов в бэклоге: 4433 ч на 2027-01-01">
 <style>.bg{fill:#fcfcfb}.t1{fill:#0b0b0b}.t2{fill:#52514e}.grid{stroke:#e4e3de}.pace{stroke:#8d8b84}.ln{stroke:#2a78d6}.dot{fill:#2a78d6;stroke:#fcfcfb}@media (prefers-color-scheme:dark){.bg{fill:#1a1a19}.t1{fill:#f0efec}.t2{fill:#c3c2b7}.grid{stroke:#3a3a37}.pace{stroke:#8f8e86}.ln{stroke:#3987e5}.dot{fill:#3987e5;stroke:#1a1a19}}text{font-family:-apple-system,Segoe UI,Roboto,Helvetica,Arial,sans-serif}</style>
 <rect class="bg" width="720" height="300" rx="8"/>
 <text class="t1" x="64" y="26" font-size="16" font-weight="600">Осталось часов в бэклоге</text>
 <text class="t2" x="64" y="44" font-size="12">пунктир — темп 20 ч в неделю от первой точки</text>
 <line class="grid" x1="64" x2="628" y1="260.0" y2="260.0" stroke-width="1"/>
-<text class="t2" x="56" y="264.0" font-size="11" text-anchor="end">4400</text>
-<line class="grid" x1="64" x2="628" y1="192.0" y2="192.0" stroke-width="1"/>
-<text class="t2" x="56" y="196.0" font-size="11" text-anchor="end">4600</text>
-<line class="grid" x1="64" x2="628" y1="124.0" y2="124.0" stroke-width="1"/>
-<text class="t2" x="56" y="128.0" font-size="11" text-anchor="end">4800</text>
+<text class="t2" x="56" y="264.0" font-size="11" text-anchor="end">4200</text>
+<line class="grid" x1="64" x2="628" y1="209.0" y2="209.0" stroke-width="1"/>
+<text class="t2" x="56" y="213.0" font-size="11" text-anchor="end">4400</text>
+<line class="grid" x1="64" x2="628" y1="158.0" y2="158.0" stroke-width="1"/>
+<text class="t2" x="56" y="162.0" font-size="11" text-anchor="end">4600</text>
+<line class="grid" x1="64" x2="628" y1="107.0" y2="107.0" stroke-width="1"/>
+<text class="t2" x="56" y="111.0" font-size="11" text-anchor="end">4800</text>
 <line class="grid" x1="64" x2="628" y1="56.0" y2="56.0" stroke-width="1"/>
 <text class="t2" x="56" y="60.0" font-size="11" text-anchor="end">5000</text>
 <text class="t2" x="64.0" y="286" font-size="11" text-anchor="start">09.11.26</text>
-<text class="t2" x="628.0" y="286" font-size="11" text-anchor="end">31.12.26</text>
-<line class="pace" x1="64.0" y1="98.2" x2="628.0" y2="148.7" stroke-width="1.5" stroke-dasharray="5 5"/>
-<polyline class="ln" fill="none" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" points="64.0,98.2 85.7,85.6 96.5,85.9 107.4,88.0 118.2,88.0 129.1,107.0 139.9,118.9 150.8,140.3 161.6,142.4 172.5,150.5 183.3,150.5 194.2,150.5 205.0,150.5 215.8,96.1 226.7,98.8 237.5,99.2 248.4,99.2 259.2,106.7 270.1,106.7 280.9,107.0 302.6,122.3 324.3,134.9 335.2,143.7 346.0,181.8 356.8,182.1 367.7,176.4 378.5,195.1 389.4,203.9 400.2,211.0 411.1,214.4 421.9,221.2 432.8,221.2 443.6,230.1 465.3,234.5 476.2,234.5 487.0,234.5 497.8,234.5 508.7,234.5 519.5,239.6 541.2,239.9 552.1,239.9 562.9,239.9 573.8,239.9 584.6,239.9 595.5,219.5 606.3,225.3 617.2,237.2 628.0,240.3"/>
-<circle class="dot" cx="628.0" cy="240.3" r="4.5" stroke-width="2"/>
-<text class="t1" x="638.0" y="232.3" font-size="13" font-weight="600">4458 ч</text>
+<text class="t2" x="628.0" y="286" font-size="11" text-anchor="end">01.01.27</text>
+<line class="pace" x1="64.0" y1="87.6" x2="628.0" y2="126.2" stroke-width="1.5" stroke-dasharray="5 5"/>
+<polyline class="ln" fill="none" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" points="64.0,87.6 85.3,78.2 95.9,78.4 106.6,80.0 117.2,80.0 127.8,94.2 138.5,103.2 149.1,119.2 159.8,120.8 170.4,126.9 181.1,126.9 191.7,126.9 202.3,126.9 213.0,86.1 223.6,88.1 234.3,88.4 244.9,88.4 255.5,94.0 266.2,94.0 276.8,94.2 298.1,105.7 319.4,115.2 330.0,121.8 340.7,150.3 351.3,150.6 362.0,146.3 372.6,160.3 383.2,166.9 393.9,172.3 404.5,174.8 415.2,179.9 425.8,179.9 436.5,186.6 457.7,189.9 468.4,189.9 479.0,189.9 489.7,189.9 500.3,189.9 510.9,193.7 532.2,194.0 542.9,194.0 553.5,194.0 564.2,194.0 574.8,194.0 585.4,178.7 596.1,183.0 606.7,191.9 617.4,194.2 628.0,200.6"/>
+<circle class="dot" cx="628.0" cy="200.6" r="4.5" stroke-width="2"/>
+<text class="t1" x="638.0" y="192.6" font-size="13" font-weight="600">4433 ч</text>
 </svg>

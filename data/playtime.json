@@ -1,10 +1,17 @@
 [
  {
+  "titleId": "CUSA08992_00",
+  "name": "DRAGON BALL FighterZ",
+  "category": "ps4_game",
+  "playDuration": "PT14H38M26S",
+  "lastPlayed": "2027-01-01T08:53:21.320000Z"
+ },
+ {
   "titleId": "PPSA01547_00",
   "name": "Grand Theft Auto VI",
   "category": "ps5_native_game",
-  "playDuration": "PT115H45M",
-  "lastPlayed": "2026-12-31T08:07:08.470000Z"
+  "playDuration": "PT115H45M1S",
+  "lastPlayed": "2027-01-01T08:46:55.600000Z"
  },
  {
   "titleId": "CUSA05459_00",
@@ -684,13 +691,6 @@
   "category": "ps4_game",
   "playDuration": "PT549H45M44S",
   "lastPlayed": "2023-12-09T17:55:28.450000Z"
- },
- {
-  "titleId": "CUSA08992_00",
-  "name": "DRAGON BALL FighterZ",
-  "category": "ps4_game",
-  "playDuration": "PT14H28M52S",
-  "lastPlayed": "2023-11-18T21:16:47.900000Z"
  },
  {
   "titleId": "PPSA13960_00",
