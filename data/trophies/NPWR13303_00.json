@@ -189,8 +189,8 @@
    "detail": "Practice - Complete 30 Different Combo Challenges.",
    "group": "default",
    "hidden": false,
-   "earned": false,
-   "earnedAt": null,
+   "earned": true,
+   "earnedAt": "2027-01-01T11:16:41Z",
    "rarity": 8.5
   },
   {
@@ -200,8 +200,8 @@
    "detail": "Practice - Complete 100 Different Combo Challenges.",
    "group": "default",
    "hidden": false,
-   "earned": false,
-   "earnedAt": null,
+   "earned": true,
+   "earnedAt": "2027-01-01T12:22:06Z",
    "rarity": 4.2
   },
   {

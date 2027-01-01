@@ -2,7 +2,7 @@
 
 <img src="https://image.api.playstation.com/trophy/np/NPWR13303_00_005E3482033946A86FE084989510004F525B9C2DD9/9C5B5BA05A8645EC48172B8A7274DA7AB11C3A91.PNG" height="96" alt="">
 
-**Прогресс:** 23/36 (55%) `██████░░░░` · **Платина:** ❌
+**Прогресс:** 25/36 (60%) `██████░░░░` · **Платина:** ❌
 
 | Параметр | Значение |
 |---|---|
@@ -21,7 +21,7 @@
 
 ## Невыбитые трофеи
 
-### Основная игра — 23/36
+### Основная игра — 25/36
 
 | | Трофей | Описание | Категория | ~ч | Редкость | Заметка |
 |---|---|---|---|---|---|---|
@@ -35,8 +35,6 @@
 | 🥇 | Link Level 40 | Story - Raise Link Level to 40. | офлайн |  | 5.5% | Android 21 + EXP Up skills in arc 3 |
 | 🥉 | Bye-Bye Buu | Story - Defeat Clone Kid Buu. | офлайн |  | 33.9% | Story |
 | 🥉 | Conversationalist | Story - Trigger a special conversation sequence. | офлайн |  | 53.5% | Story |
-| 🥉 | Don't Underestimate Earth! | Practice - Complete 30 Different Combo Challenges. | офлайн |  | 8.5% | Combo challenges |
-| 🥈 | The Power to Go Beyond the Super Saiyan! | Practice - Complete 100 Different Combo Challenges. | офлайн |  | 4.2% | Combo challenges |
 | 🥇 | Before Creation Comes Destruction... | Practice - Complete 200 Different Combo Challenges. | офлайн | 7 | 2.4% | 200 of 240 combo challenges (skip the #10s); unlock all characters first |
 
 ---

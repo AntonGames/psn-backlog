@@ -4,7 +4,7 @@
   "name": "DRAGON BALL FighterZ",
   "platform": "PS4",
   "npServiceName": "trophy",
-  "progress": 55,
+  "progress": 60,
   "defined": {
    "bronze": 20,
    "silver": 10,
@@ -12,12 +12,12 @@
    "platinum": 1
   },
   "earned": {
-   "bronze": 15,
-   "silver": 6,
+   "bronze": 16,
+   "silver": 7,
    "gold": 2,
    "platinum": 0
   },
-  "lastUpdated": "2027-01-01T10:26:40Z",
+  "lastUpdated": "2027-01-01T12:22:09Z",
   "icon": "https://image.api.playstation.com/trophy/np/NPWR13303_00_005E3482033946A86FE084989510004F525B9C2DD9/9C5B5BA05A8645EC48172B8A7274DA7AB11C3A91.PNG"
  },
  {
