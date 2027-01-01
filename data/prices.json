@@ -1,0 +1,79 @@
+{
+ "checked": "2027-01-01",
+ "limit": 492.0,
+ "met": false,
+ "best": {
+  "name": "Битва за Бруклин + Эхо Центрального парка",
+  "price": 2498.0
+ },
+ "lowest": {
+  "price": 2498.0,
+  "name": "Битва за Бруклин + Эхо Центрального парка",
+  "date": "2027-01-01"
+ },
+ "options": [
+  {
+   "name": "Битва за Бруклин + Эхо Центрального парка",
+   "price": 2498.0,
+   "base": 2498.0,
+   "items": [
+    {
+     "id": "EP0001-CUSA12630_00-BRKLYN0000000000",
+     "price": 999.0,
+     "base": 999.0,
+     "discount": null,
+     "until": null
+    },
+    {
+     "id": "EP0001-CUSA12630_00-TD2ECP0000000000",
+     "price": 1499.0,
+     "base": 1499.0,
+     "discount": null,
+     "until": null
+    }
+   ]
+  },
+  {
+   "name": "Коллекция «Нью-Йорк»",
+   "price": 3499.0,
+   "base": 3499.0,
+   "items": [
+    {
+     "id": "EP0001-CUSA12630_00-TCTD2NYC00000000",
+     "price": 3499.0,
+     "base": 3499.0,
+     "discount": null,
+     "until": null
+    }
+   ]
+  },
+  {
+   "name": "Legendary Edition",
+   "price": 2924.0,
+   "base": 4499.0,
+   "items": [
+    {
+     "id": "EP0001-CUSA12631_00-TCTD2LED00000000",
+     "price": 2924.0,
+     "base": 4499.0,
+     "discount": "-35%",
+     "until": "2027-01-08"
+    }
+   ]
+  },
+  {
+   "name": "Elite Edition",
+   "price": 3999.0,
+   "base": 3999.0,
+   "items": [
+    {
+     "id": "EP0001-CUSA12631_00-TCTD2EE000000000",
+     "price": 3999.0,
+     "base": 3999.0,
+     "discount": null,
+     "until": null
+    }
+   ]
+  }
+ ]
+}
