@@ -1,10 +1,31 @@
 [
  {
+  "npCommunicationId": "NPWR14881_00",
+  "name": "Jump Force",
+  "platform": "PS4",
+  "npServiceName": "trophy",
+  "progress": 22,
+  "defined": {
+   "bronze": 36,
+   "silver": 11,
+   "gold": 2,
+   "platinum": 1
+  },
+  "earned": {
+   "bronze": 12,
+   "silver": 2,
+   "gold": 0,
+   "platinum": 0
+  },
+  "lastUpdated": "2027-01-02T11:03:30Z",
+  "icon": "https://image.api.playstation.com/trophy/np/NPWR14881_00_00900EF47ABA41B0908847B3C9A73B7E6833F672CD/9FECCF38AADB6CF4F5B1DB013787609695E4BBF5.PNG"
+ },
+ {
   "npCommunicationId": "NPWR13303_00",
   "name": "DRAGON BALL FighterZ",
   "platform": "PS4",
   "npServiceName": "trophy",
-  "progress": 60,
+  "progress": 100,
   "defined": {
    "bronze": 20,
    "silver": 10,
@@ -12,13 +33,34 @@
    "platinum": 1
   },
   "earned": {
-   "bronze": 16,
-   "silver": 7,
+   "bronze": 20,
+   "silver": 10,
+   "gold": 5,
+   "platinum": 1
+  },
+  "lastUpdated": "2027-01-02T03:24:36Z",
+  "icon": "https://image.api.playstation.com/trophy/np/NPWR13303_00_005E3482033946A86FE084989510004F525B9C2DD9/9C5B5BA05A8645EC48172B8A7274DA7AB11C3A91.PNG"
+ },
+ {
+  "npCommunicationId": "NPWR21085_00",
+  "name": "Grand Theft Auto VI",
+  "platform": "PS5",
+  "npServiceName": "trophy2",
+  "progress": 21,
+  "defined": {
+   "bronze": 46,
+   "silver": 6,
    "gold": 2,
+   "platinum": 1
+  },
+  "earned": {
+   "bronze": 15,
+   "silver": 0,
+   "gold": 0,
    "platinum": 0
   },
-  "lastUpdated": "2027-01-01T12:22:09Z",
-  "icon": "https://image.api.playstation.com/trophy/np/NPWR13303_00_005E3482033946A86FE084989510004F525B9C2DD9/9C5B5BA05A8645EC48172B8A7274DA7AB11C3A91.PNG"
+  "lastUpdated": "2027-01-01T17:35:48Z",
+  "icon": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR21085_00/a71143e7-a67a-434e-b61d-38653cf9608f.png"
  },
  {
   "npCommunicationId": "NPWR17767_00",
@@ -40,27 +82,6 @@
   },
   "lastUpdated": "2027-01-01T08:28:50Z",
   "icon": "https://image.api.playstation.com/trophy/np/NPWR17767_00_0057C86A539632CCD552D7FA47055BD35A0F982F2A/8550C4F380A9E045969601769AC11A26FD624C56.PNG"
- },
- {
-  "npCommunicationId": "NPWR21085_00",
-  "name": "Grand Theft Auto VI",
-  "platform": "PS5",
-  "npServiceName": "trophy2",
-  "progress": 21,
-  "defined": {
-   "bronze": 46,
-   "silver": 6,
-   "gold": 2,
-   "platinum": 1
-  },
-  "earned": {
-   "bronze": 15,
-   "silver": 0,
-   "gold": 0,
-   "platinum": 0
-  },
-  "lastUpdated": "2026-12-31T07:48:07Z",
-  "icon": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR21085_00/a71143e7-a67a-434e-b61d-38653cf9608f.png"
  },
  {
   "npCommunicationId": "NPWR01090_00",
@@ -3799,27 +3820,6 @@
   },
   "lastUpdated": "2021-11-27T17:13:56Z",
   "icon": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR21255_00/27e507c2-6b2e-4cc1-ab44-e55d1cc33339.png"
- },
- {
-  "npCommunicationId": "NPWR14881_00",
-  "name": "Jump Force",
-  "platform": "PS4",
-  "npServiceName": "trophy",
-  "progress": 10,
-  "defined": {
-   "bronze": 36,
-   "silver": 11,
-   "gold": 2,
-   "platinum": 1
-  },
-  "earned": {
-   "bronze": 5,
-   "silver": 1,
-   "gold": 0,
-   "platinum": 0
-  },
-  "lastUpdated": "2021-11-23T20:12:17Z",
-  "icon": "https://image.api.playstation.com/trophy/np/NPWR14881_00_00900EF47ABA41B0908847B3C9A73B7E6833F672CD/9FECCF38AADB6CF4F5B1DB013787609695E4BBF5.PNG"
  },
  {
   "npCommunicationId": "NPWR21618_00",

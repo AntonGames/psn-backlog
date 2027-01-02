@@ -1,17 +1,31 @@
 [
  {
-  "titleId": "CUSA08992_00",
-  "name": "DRAGON BALL FighterZ",
+  "titleId": "CUSA11638_00",
+  "name": "JUMP FORCE",
   "category": "ps4_game",
-  "playDuration": "PT14H38M26S",
-  "lastPlayed": "2027-01-01T08:53:21.320000Z"
+  "playDuration": "PT18H12M21S",
+  "lastPlayed": "2027-01-02T08:15:59.740000Z"
+ },
+ {
+  "titleId": "CUSA04555_00",
+  "name": "DEAD OR ALIVE Xtreme 3 Fortune",
+  "category": "ps4_game",
+  "playDuration": "PT1H49M23S",
+  "lastPlayed": "2027-01-02T06:04:41.560000Z"
  },
  {
   "titleId": "PPSA01547_00",
   "name": "Grand Theft Auto VI",
   "category": "ps5_native_game",
-  "playDuration": "PT115H45M1S",
-  "lastPlayed": "2027-01-01T08:46:55.600000Z"
+  "playDuration": "PT117H18M41S",
+  "lastPlayed": "2027-01-01T18:55:22.340000Z"
+ },
+ {
+  "titleId": "CUSA08992_00",
+  "name": "DRAGON BALL FighterZ",
+  "category": "ps4_game",
+  "playDuration": "PT32H57M44S",
+  "lastPlayed": "2027-01-01T08:53:21.320000Z"
  },
  {
   "titleId": "CUSA05459_00",
@@ -1104,20 +1118,6 @@
   "category": "ps5_native_game",
   "playDuration": "PT17M8S",
   "lastPlayed": "2022-08-25T10:24:03.020000Z"
- },
- {
-  "titleId": "CUSA04555_00",
-  "name": "DEAD OR ALIVE Xtreme 3 Fortune",
-  "category": "ps4_game",
-  "playDuration": "PT1H48M3S",
-  "lastPlayed": "2022-08-19T00:24:17.840000Z"
- },
- {
-  "titleId": "CUSA11638_00",
-  "name": "JUMP FORCE",
-  "category": "ps4_game",
-  "playDuration": "PT16H4M57S",
-  "lastPlayed": "2022-08-14T22:30:19.830000Z"
  },
  {
   "titleId": "CUSA00867_00",

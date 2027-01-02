@@ -24,9 +24,9 @@
    "detail": "Cleared Chapter 1.",
    "group": "default",
    "hidden": false,
-   "earned": false,
-   "earnedAt": null,
-   "rarity": 51.2
+   "earned": true,
+   "earnedAt": "2027-01-02T07:35:50Z",
+   "rarity": 51.1
   },
   {
    "id": 2,
@@ -37,7 +37,7 @@
    "hidden": true,
    "earned": false,
    "earnedAt": null,
-   "rarity": 32.7
+   "rarity": 32.6
   },
   {
    "id": 3,
@@ -59,7 +59,7 @@
    "hidden": true,
    "earned": false,
    "earnedAt": null,
-   "rarity": 14.2
+   "rarity": 14.1
   },
   {
    "id": 5,
@@ -123,8 +123,8 @@
    "detail": "Cleared Free Mission on Easy one or more times.",
    "group": "default",
    "hidden": false,
-   "earned": false,
-   "earnedAt": null,
+   "earned": true,
+   "earnedAt": "2027-01-02T08:46:13Z",
    "rarity": 50.8
   },
   {
@@ -180,7 +180,7 @@
    "hidden": false,
    "earned": false,
    "earnedAt": null,
-   "rarity": 10
+   "rarity": 9.9
   },
   {
    "id": 16,
@@ -255,9 +255,9 @@
    "detail": "Raised an avatar above level 10 through battle.",
    "group": "default",
    "hidden": false,
-   "earned": false,
-   "earnedAt": null,
-   "rarity": 45.8
+   "earned": true,
+   "earnedAt": "2027-01-02T08:31:23Z",
+   "rarity": 45.7
   },
   {
    "id": 23,
@@ -277,9 +277,9 @@
    "detail": "Raised ten support characters above level 10 through battle.",
    "group": "default",
    "hidden": false,
-   "earned": false,
-   "earnedAt": null,
-   "rarity": 44.2
+   "earned": true,
+   "earnedAt": "2027-01-02T11:03:26Z",
+   "rarity": 44.1
   },
   {
    "id": 25,
@@ -301,7 +301,7 @@
    "hidden": false,
    "earned": false,
    "earnedAt": null,
-   "rarity": 15.5
+   "rarity": 15.4
   },
   {
    "id": 27,
@@ -486,8 +486,8 @@
    "detail": "Registered characters in all preset team slots.",
    "group": "default",
    "hidden": false,
-   "earned": false,
-   "earnedAt": null,
+   "earned": true,
+   "earnedAt": "2027-01-02T07:08:22Z",
    "rarity": 16.1
   },
   {
@@ -497,8 +497,8 @@
    "detail": "Used 10 or more One-Use Items.",
    "group": "default",
    "hidden": false,
-   "earned": false,
-   "earnedAt": null,
+   "earned": true,
+   "earnedAt": "2027-01-02T07:13:41Z",
    "rarity": 1.4
   },
   {
@@ -541,8 +541,8 @@
    "detail": "Used emotions 10 or more times",
    "group": "default",
    "hidden": false,
-   "earned": false,
-   "earnedAt": null,
+   "earned": true,
+   "earnedAt": "2027-01-02T06:53:37Z",
    "rarity": 16.5
   },
   {
@@ -552,8 +552,8 @@
    "detail": "Used emotions 100 or more times.",
    "group": "default",
    "hidden": false,
-   "earned": false,
-   "earnedAt": null,
+   "earned": true,
+   "earnedAt": "2027-01-02T06:56:21Z",
    "rarity": 1.4
   }
  ]
